@@ -1,9 +1,14 @@
-"""Общий контракт проекта pc-build-analyzer."""
+"""Общий контракт проекта pc-build-analyzer.
+
+Меняет только руководитель (см. ТЗ, раздел «Общие контракты»).
+Изменения от 05.12.2026 внесены задачей A4-01.
+"""
 
 from __future__ import annotations
+
 from dataclasses import dataclass, field
 from enum import Enum
-from typing import Optional
+from typing import Optional, Union
 
 
 class Severity(str, Enum):
@@ -20,18 +25,36 @@ class CPU:
     tdp: Optional[float] = None
     cores: Optional[int] = None
     threads: Optional[int] = None
-    memory_types: list[str] = field(default_factory=list)   # ["DDR4", "DDR5"]
-    perf_score: Optional[float] = None
+    memory_types: list[str] = field(default_factory=list)  # ["DDR4", "DDR5"]
+    has_igpu: bool = False
+    boost_ghz: Optional[float] = None
+    perf_single: Optional[float] = None  # индекс, 100 = Ryzen 5 7600
+    perf_multi: Optional[float] = None  # индекс, 100 = Ryzen 5 7600
     price: Optional[float] = None
+
+    # Совместимость со старым кодом (загрузчик, overrides, тесты): perf_score
+    # заменён на perf_single / perf_multi. Удалить, когда A1 переведёт загрузчик.
+    @property
+    def perf_score(self) -> Optional[float]:
+        """Устарело: синоним perf_single."""
+        return self.perf_single
+
+    @perf_score.setter
+    def perf_score(self, value: Optional[float]) -> None:
+        self.perf_single = value
 
 
 @dataclass
 class GPU:
     id: str
     name: str = ""
+    chipset: str = ""  # "GeForce RTX 4060"; по нему ищется индекс
     length_mm: Optional[float] = None
     tdp: Optional[float] = None
-    perf_score: Optional[float] = None
+    vram_gb: Optional[float] = None
+    pcie_8pin: int = 0  # число разъёмов 6+2 pin, которые требует карта
+    needs_12vhpwr: bool = False
+    perf_score: Optional[float] = None  # игровой индекс чипа, 100 = RTX 4060
     price: Optional[float] = None
 
 
@@ -40,10 +63,12 @@ class Motherboard:
     id: str
     name: str = ""
     socket: Optional[str] = None
-    form_factor: Optional[str] = None      # нормализованный: MICROATX, MINIITX, ATX
+    chipset: Optional[str] = None
+    form_factor: Optional[str] = None  # нормализованный: MICROATX, MINIITX, ATX
     ram_type: Optional[str] = None
     ram_slots: Optional[int] = None
     max_ram_gb: Optional[int] = None
+    m2_slots: Optional[int] = None
     price: Optional[float] = None
 
 
@@ -52,9 +77,10 @@ class RAM:
     id: str
     name: str = ""
     ram_type: Optional[str] = None
-    capacity_gb: Optional[int] = None      # весь комплект
-    modules: Optional[int] = None          # число планок в комплекте
+    capacity_gb: Optional[int] = None  # весь комплект
+    modules: Optional[int] = None  # число планок в комплекте
     speed_mhz: Optional[int] = None
+    cas_latency: Optional[int] = None
     price: Optional[float] = None
 
 
@@ -65,6 +91,8 @@ class PSU:
     wattage: Optional[float] = None
     efficiency: Optional[str] = None
     form_factor: Optional[str] = None
+    pcie_8pin: int = 0  # число разъёмов 6+2 pin
+    has_12vhpwr: bool = False
     price: Optional[float] = None
 
 
@@ -74,6 +102,8 @@ class Storage:
     name: str = ""
     type: Optional[str] = None
     capacity_gb: Optional[int] = None
+    form_factor: Optional[str] = None  # "M.2" / "2.5" / "3.5"
+    nvme: bool = False
     price: Optional[float] = None
 
 
@@ -81,8 +111,8 @@ class Storage:
 class Case:
     id: str
     name: str = ""
-    case_type: Optional[str] = None                         # "ATX Mid Tower", только для показа
-    form_factor: list[str] = field(default_factory=list)    # поддерживаемые платы, нормализованные
+    case_type: Optional[str] = None  # "ATX Mid Tower", только для показа
+    form_factor: list[str] = field(default_factory=list)  # поддерживаемые платы, нормализованные
     psu_form_factors: list[str] = field(default_factory=list)
     max_gpu_length_mm: Optional[float] = None
     max_cooler_height_mm: Optional[float] = None
@@ -97,8 +127,11 @@ class Cooler:
     height_mm: Optional[float] = None
     water_cooled: Optional[bool] = None
     radiator_mm: Optional[int] = None
-    tdp_rating: Optional[float] = None
+    tdp_rating: Optional[float] = None  # в OpenDB нет, только из manual_overrides
     price: Optional[float] = None
+
+
+Component = Union[CPU, GPU, Motherboard, RAM, PSU, Storage, Case, Cooler]
 
 
 @dataclass
@@ -126,11 +159,13 @@ class Build:
     storage: list[Storage] = field(default_factory=list)
     case: Optional[Case] = None
     cooler: Optional[Cooler] = None
-    currency: str = ""
+    currency: str = "RUB"
     load_warnings: list[Issue] = field(default_factory=list)
 
-    def _all(self) -> list:
-        singles = [self.cpu, self.gpu, self.motherboard, self.psu, self.case, self.cooler]
+    def _all(self) -> list[Component]:
+        singles: list[Optional[Component]] = [
+            self.cpu, self.gpu, self.motherboard, self.psu, self.case, self.cooler,
+        ]
         return [c for c in singles if c is not None] + list(self.ram) + list(self.storage)
 
     @property
@@ -140,9 +175,10 @@ class Build:
     @property
     def total_price(self) -> Optional[float]:
         """Сумма цен; None, если цена неизвестна хотя бы у одного компонента."""
-        if self.missing_prices:
+        prices = [c.price for c in self._all()]
+        if any(p is None for p in prices):
             return None
-        return sum(c.price for c in self._all())
+        return sum(p for p in prices if p is not None)
 
     @property
     def known_price(self) -> float:
@@ -163,6 +199,7 @@ class Build:
 
     @property
     def estimated_power_draw(self) -> float:
+        """Устарело: удаляется после сдачи A2-01, расчёт — compat.estimate_power."""
         cpu_tdp = self.cpu.tdp if self.cpu and self.cpu.tdp else 0.0
         gpu_tdp = self.gpu.tdp if self.gpu and self.gpu.tdp else 0.0
         return cpu_tdp + gpu_tdp + 50
@@ -173,7 +210,8 @@ class AnalysisResult:
     build: Build
     issues: list[Issue] = field(default_factory=list)
     balance_notes: list[BalanceNote] = field(default_factory=list)
-    score: Optional[float] = None
+    scores: dict[str, float] = field(default_factory=dict)  # сценарий → оценка
+    bottleneck: Optional[str] = None
     total_price: Optional[float] = None
     power_draw: float = 0.0
 
