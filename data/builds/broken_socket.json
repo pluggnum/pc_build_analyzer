@@ -9,7 +9,9 @@
     "case": "MSI MAG FORGE 112R ATX Mid Tower Black Tempered Glass Side Panel",
     "cooler": "Deepcool AG400 Air 150mm Black / Silver"
   },
-  "_expected_error": "SOCKET_MISMATCH",
+  "_expected_codes": [
+    "SOCKET_MISMATCH"
+  ],
   "_note": "gaming_1080p, но CPU Intel i5-12400F (LGA1700) на плате AM4. Ровно одна ошибка.",
   "cpu": "19fbd8f2-a226-4b83-9e5d-683db638d337",
   "motherboard": "4a13a1c0-15ed-46a9-9a60-6b88699bfde5",

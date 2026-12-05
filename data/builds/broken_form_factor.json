@@ -9,7 +9,9 @@
     "case": "MSI MAG PANO M100R PZ Micro ATX Mid Tower Black Tempered Glass",
     "cooler": "Deepcool AK400 Performance CPU Cooler"
   },
-  "_expected_error": "FORM_FACTOR",
+  "_expected_codes": [
+    "FORM_FACTOR"
+  ],
   "_note": "gaming_4k с ATX-платой в корпусе MSI MAG PANO M100R PZ (только Micro ATX / Mini-ITX). GPU 304 ≤ 390 мм, кулер 155 ≤ 175 мм. Ровно одна ошибка.",
   "cpu": "7ab840c3-8c52-4ced-a65c-7b0922ca479e",
   "motherboard": "7dd67ac0-df01-4c9a-83e8-dacabc3c1ef4",

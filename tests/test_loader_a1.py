@@ -29,6 +29,7 @@ def test_cpu_new_fields():
         "y",
     )
     assert none.has_igpu is False and none.boost_ghz is None
+    assert opendb.parse_cpu({}, "z").has_igpu is None  # нет ключа — нет данных
 
 
 def test_gpu_connectors_and_memory():
@@ -47,7 +48,38 @@ def test_gpu_connectors_and_memory():
     )
     assert g.chipset == "GeForce RTX 4060 Ti 8 GB" and g.vram_gb == 8
     assert g.pcie_8pin == 2 and g.needs_12vhpwr
-    assert opendb.parse_gpu({}, "e").pcie_8pin == 0
+    empty = opendb.parse_gpu({}, "e")
+    assert empty.pcie_8pin is None and empty.needs_12vhpwr is None and empty.chipset is None
+
+
+ZERO_PC = {"pcie_8_pin": 0, "pcie_6_pin": 0, "pcie_12VHPWR": 0, "pcie_12V_2x6": 0}
+
+
+@pytest.mark.parametrize(
+    "tdp,expected",
+    [(75, (0, False)), (50, (0, False)), (115, (None, None)), (None, (None, None))],
+)
+def test_gpu_zero_connectors(tdp, expected):
+    g = opendb.parse_gpu({"tdp": tdp, "power_connectors": ZERO_PC}, "g")
+    assert (g.pcie_8pin, g.needs_12vhpwr) == expected
+
+
+@pytest.mark.parametrize(
+    "conn,watt,expected",
+    [
+        ({"eps_8_pin": 1, "pcie_6_plus_2_pin": 4, "pcie_12vhpwr": 1}, 850, (4, True)),
+        ({"eps_8_pin": 1, "pcie_6_plus_2_pin": 2, "pcie_12vhpwr": 0}, 550, (2, False)),
+        ({"eps_8_pin": 0, "pcie_6_plus_2_pin": 2, "pcie_12vhpwr": 0}, 550, (None, None)),
+        ({"eps_8_pin": 1, "pcie_6_plus_2_pin": 0, "pcie_12vhpwr": 0}, 450, (None, None)),
+        ({"eps_8_pin": 1, "pcie_6_plus_2_pin": 0, "pcie_12vhpwr": 1}, 1000, (None, True)),
+        ({"eps_8_pin": 1, "pcie_6_plus_2_pin": 0, "pcie_12vhpwr": 0}, 300, (0, False)),
+        ({"eps_8_pin": 1}, 500, (None, None)),
+        (None, 500, (None, None)),
+    ],
+)
+def test_psu_zero_connectors(conn, watt, expected):
+    p = opendb.parse_psu({"wattage": watt, "connectors": conn}, "p")
+    assert (p.pcie_8pin, p.has_12vhpwr) == expected
 
 
 def test_board_ram_psu_storage_fields():
@@ -58,13 +90,18 @@ def test_board_ram_psu_storage_fields():
     assert opendb.parse_motherboard({}, "m0").m2_slots is None
     assert opendb.parse_ram({"cas_latency": 30}, "r").cas_latency == 30
     p = opendb.parse_psu(
-        {"form_factor": "Mini-ITX", "connectors": {"pcie_6_plus_2_pin": 4, "pcie_12vhpwr": 1}}, "p"
+        {
+            "form_factor": "Mini-ITX",
+            "connectors": {"eps_8_pin": 1, "pcie_6_plus_2_pin": 4, "pcie_12vhpwr": 1},
+        },
+        "p",
     )
     assert p.form_factor == "FLEXATX" and p.pcie_8pin == 4 and p.has_12vhpwr
     s = opendb.parse_storage({"form_factor": "M.2-2280", "nvme": True}, "s")
     assert s.form_factor == "M.2" and s.nvme
     assert opendb.parse_storage({"form_factor": '2.5"'}, "s2").form_factor == "2.5"
     assert opendb.parse_storage({"form_factor": "mSATA"}, "s3").form_factor is None
+    assert opendb.parse_storage({}, "s4").nvme is None
 
 
 @pytest.mark.parametrize(
@@ -165,8 +202,10 @@ def test_generic_override_fields():
     apply_override(s, {"nvme": True, "capacity_gb": None}, w)
     assert s.nvme is True
     cpu = CPU(id="c")
-    apply_override(cpu, {"perf_score": 90}, w)  # устаревший синоним
-    assert cpu.perf_single == 90
+    w.clear()
+    apply_override(cpu, {"perf_score": 90, "perf_multi": 120}, w)  # синоним больше не принимается
+    assert cpu.perf_single is None and cpu.perf_multi == 120
+    assert [i.code for i in w] == ["OVERRIDE_UNKNOWN_FIELD"]
 
 
 def test_overrides_currency_and_errors(tmp_path):

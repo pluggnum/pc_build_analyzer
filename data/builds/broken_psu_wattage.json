@@ -9,7 +9,9 @@
     "case": "Silverstone FARA 511Z ATX Mid Tower Black Tempered Glass Side Panel",
     "cooler": "ID-Cooling FROZN A620 PRO SE"
   },
-  "_expected_error": "PSU_WATTAGE",
+  "_expected_codes": [
+    "PSU_WATTAGE"
+  ],
   "_note": "workstation с RX 9070 XT Sapphire Pulse (304 Вт, 2×8-pin) и БП Deepcool PF450 (450 Вт, 2 разъёма 6+2): CPU 170 + GPU 304 = 474 Вт уже больше 450 без остальных компонентов. Ровно одна ошибка. Видеокарта без цены.",
   "cpu": "ee2ac384-a2d9-4324-88af-d4765e604bcf",
   "motherboard": "559dd16f-e58d-4214-bc52-df59fd890ded",

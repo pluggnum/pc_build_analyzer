@@ -9,7 +9,9 @@
     "case": "Zalman CUBIX-G Micro-ATX PC Case Black",
     "cooler": "Deepcool AG400 Air 150mm Black / Silver"
   },
-  "_expected_error": "GPU_LENGTH",
+  "_expected_codes": [
+    "GPU_LENGTH"
+  ],
   "_note": "gaming_1080p в корпусе Zalman CUBIX-G (до 280 мм) с RX 9070 XT Gigabyte Gaming OC (288 мм, 3×8-pin, БП 650 Вт с 4 разъёмами). Ровно одна ошибка. Корпус без цены: KNS его не продаёт.",
   "cpu": "04984638-674b-4384-8866-a7b20d55f8b4",
   "motherboard": "4a13a1c0-15ed-46a9-9a60-6b88699bfde5",

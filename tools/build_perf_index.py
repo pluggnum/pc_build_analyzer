@@ -1,7 +1,8 @@
 """Сборка data/perf_index.json из data/perf_sources.json.
 
 Запуск из корня репозитория:
-    python -m tools.build_perf_index            # пишет data/perf_index.json и reports/perf_index_check.md
+    python -m tools.build_perf_index            # пишет data/perf_index.json
+                                                # и reports/perf_index_check.md
     python -m tools.build_perf_index --check    # только сверка, файлы не пишет
 
 Шкала: 100 = эталон (CPU — AMD Ryzen 5 7600, GPU — GeForce RTX 4060).
@@ -26,6 +27,7 @@ OUT_REPORT = ROOT / "reports" / "perf_index_check.md"
 CPU_BASELINE = "AMD Ryzen 5 7600"
 GPU_BASELINE = "GeForce RTX 4060"
 CHECK_ANCHOR_CPU = "AMD Ryzen 5 7600X"  # есть и в PassMark, и в Tom's Hardware
+GAMING_ANCHOR_CPU = "AMD Ryzen 5 7600X"
 RESOLUTIONS = ("1080p", "1440p", "4k")
 DIVERGENCE_LIMIT = 0.15
 
@@ -70,11 +72,39 @@ def build_cpu(src: dict[str, Any]) -> tuple[dict[str, Any], list[str]]:
             entry["estimate_method"] = est["method"]
             estimated_names.append(name)
         entry["perf_single"] = _r(single / base_single * 100)
+        entry["perf_gaming"] = None
         out[name] = entry
+
+    # Игровой индекс по Tom's Hardware. 7600 в таблице TH нет: якорь — 7600X,
+    # его положение относительно 7600 оценено по PassMark Single Thread.
+    gaming = {k: v for k, v in src.get("th_cpu_gaming", {}).items() if not k.startswith("_")}
+    if gaming:
+        anchor = gaming[GAMING_ANCHOR_CPU]
+        anchor_vs_base = out[GAMING_ANCHOR_CPU]["perf_single"] / 100
+        url_g = src["sources"]["th_cpu_gaming"]["urls"][0]
+        for name, pct in gaming.items():
+            if name not in out:
+                raise ValueError(f"{name}: есть в игровом рейтинге TH, нет в PassMark")
+            e = out[name]
+            e["perf_gaming"] = _r(pct / anchor * anchor_vs_base * 100)
+            e["raw"]["th_gaming_1080p_pct"] = pct
+            e["perf_gaming_source"] = "tomshardware-2026"
+            e["urls"] = [*e["urls"], url_g]
+        base = out[CPU_BASELINE]
+        base["perf_gaming"] = 100.0
+        base["estimated"] = True
+        base["estimated_fields"] = [*base.get("estimated_fields", []), "perf_gaming"]
+        base["estimate_method"] = (
+            "эталон шкалы; в игровом рейтинге TH модели нет, положение 7600X "
+            f"относительно 7600 взято по PassMark Single Thread (×{anchor_vs_base:.3f})"
+        )
+        estimated_names.append(CPU_BASELINE + " (perf_gaming)")
     return out, estimated_names
 
 
-def _normalize(rows: dict[str, list[float | None]], base: str) -> dict[str, dict[str, float | None]]:
+def _normalize(
+    rows: dict[str, list[float | None]], base: str
+) -> dict[str, dict[str, float | None]]:
     b = rows[base]
     res: dict[str, dict[str, float | None]] = {}
     for name, vals in rows.items():
@@ -112,10 +142,23 @@ def bridge_factors(
     return factors
 
 
+def _gpu_entry(res: dict[str, float | None], extra: dict[str, Any]) -> dict[str, Any]:
+    """perf_1080p / perf_1440p / perf_4k + perf_gaming (= 1440p, для совместимости)."""
+    return {
+        "perf_1080p": res["1080p"],
+        "perf_1440p": res["1440p"],
+        "perf_4k": res["4k"],
+        "perf_gaming": res["1440p"],
+        **extra,
+    }
+
+
 def build_gpu(src: dict[str, Any]) -> tuple[dict[str, Any], list[str]]:
     cur = _normalize(src["gpu_2026"], GPU_BASELINE)
     leg = _normalize(src["gpu_legacy"], GPU_BASELINE)
-    suspect_src = {k: v for k, v in src.get("gpu_2026_suspect", {}).items() if not k.startswith("_")}
+    suspect_src = {
+        k: v for k, v in src.get("gpu_2026_suspect", {}).items() if not k.startswith("_")
+    }
     suspect = {k: v["fields"] for k, v in suspect_src.items()}
     bf = bridge_factors(cur, leg, suspect)
     url_cur = src["sources"]["th_gpu_2026"]["urls"][0]
@@ -124,29 +167,26 @@ def build_gpu(src: dict[str, Any]) -> tuple[dict[str, Any], list[str]]:
     out: dict[str, Any] = {}
     estimated_names: list[str] = []
     for name, by_res in cur.items():
-        entry: dict[str, Any] = {
-            "perf_gaming": None,
-            "by_resolution": dict(by_res),
-            "source": "tomshardware-2026",
-            "url": url_cur,
-            "estimated": False,
-        }
+        res = dict(by_res)
+        entry: dict[str, Any] = {"source": "tomshardware-2026", "url": url_cur, "estimated": False}
         if name in suspect:
             fields = suspect[name]
+            rejected = {}
             for r in fields:
                 lv = leg.get(name, {}).get(r)
                 if lv is None:
                     raise ValueError(f"{name} {r}: нет legacy-значения для замены")
-                entry["by_resolution"][r] = _r(lv * bf[r])
+                rejected[f"perf_{r}"] = res[r]
+                res[r] = _r(lv * bf[r])
             entry["estimated"] = True
-            entry["estimated_fields"] = [f"by_resolution.{r}" for r in fields]
+            entry["estimated_fields"] = [f"perf_{r}" for r in fields]
+            entry["rejected_source_values"] = rejected
             entry["estimate_method"] = (
                 f"значение TH 2026 отброшено ({suspect_src[name]['reason']}); "
                 f"взято legacy × коэффициент моста"
             )
             estimated_names.append(name)
-        entry["perf_gaming"] = entry["by_resolution"]["1440p"]
-        out[name] = entry
+        out[name] = _gpu_entry(res, entry)
     for name, by_res in leg.items():
         if name in out:
             continue
@@ -159,20 +199,24 @@ def build_gpu(src: dict[str, Any]) -> tuple[dict[str, Any], list[str]]:
                     filled[r] = _r(by_res[nb] * bf[r])
                     break
         method = (
-            "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы "
+            "таблица legacy 2022–2024 (другой стенд и игры), "
+            "нормирована на RTX 4060 той же таблицы "
             "и приведена к шкале 2026 медианным коэффициентом по общим картам: "
             + ", ".join(f"{r} ×{bf[r]:.2f}" for r in RESOLUTIONS)
         )
         if missing:
-            method += f"; {', '.join(missing)} — нет в таблице, взята позиция с соседнего разрешения"
-        out[name] = {
-            "perf_gaming": filled["1440p"],
-            "by_resolution": filled,
-            "source": "tomshardware-legacy",
-            "url": url_leg,
-            "estimated": True,
-            "estimate_method": method,
-        }
+            method += (
+                f"; {', '.join(missing)} — нет в таблице, взята позиция с соседнего разрешения"
+            )
+        out[name] = _gpu_entry(
+            filled,
+            {
+                "source": "tomshardware-legacy",
+                "url": url_leg,
+                "estimated": True,
+                "estimate_method": method,
+            },
+        )
         estimated_names.append(name)
     return dict(sorted(out.items())), estimated_names
 
@@ -189,23 +233,36 @@ def check_cpu(src: dict[str, Any], cpu: dict[str, Any]) -> list[str]:
         raw = cpu[name]["raw"]
         for kind, t, ta, p, pa in (
             ("multi", t_multi, a_multi, raw["passmark_cpu_mark"], pm_a["passmark_cpu_mark"]),
-            ("single", t_single, a_single, raw["passmark_single_thread"], pm_a["passmark_single_thread"]),
+            (
+                "single",
+                t_single,
+                a_single,
+                raw["passmark_single_thread"],
+                pm_a["passmark_single_thread"],
+            ),
         ):
             if t is None or p is None:
                 continue
             th_rel, pm_rel = t / ta, p / pa
             diff = pm_rel / th_rel - 1
             if abs(diff) > DIVERGENCE_LIMIT:
-                lines.append(f"| {name} | {kind} | PassMark {pm_rel*100:.0f} vs TH {th_rel*100:.0f} | {diff:+.0%} |")
+                lines.append(
+                    f"| {name} | {kind} | PassMark {pm_rel * 100:.0f} "
+                    f"vs TH {th_rel * 100:.0f} | {diff:+.0%} |"
+                )
     return lines
 
 
 def check_gpu(src: dict[str, Any]) -> list[str]:
     cur = _normalize(src["gpu_2026"], GPU_BASELINE)
     leg = _normalize(src["gpu_legacy"], GPU_BASELINE)
-    suspect = {k: v["fields"] for k, v in src.get("gpu_2026_suspect", {}).items() if not k.startswith("_")}
+    suspect = {
+        k: v["fields"] for k, v in src.get("gpu_2026_suspect", {}).items() if not k.startswith("_")
+    }
     bf = bridge_factors(cur, leg, suspect)
-    lines = [f"| коэффициенты моста | {', '.join(f'{r} ×{bf[r]:.2f}' for r in RESOLUTIONS)} | — | — |"]
+    lines = [
+        f"| коэффициенты моста | {', '.join(f'{r} ×{bf[r]:.2f}' for r in RESOLUTIONS)} | — | — |"
+    ]
     for name in sorted(set(cur) & set(leg)):
         for r in RESOLUTIONS:
             c, lv = cur[name][r], leg[name][r]
@@ -214,7 +271,10 @@ def check_gpu(src: dict[str, Any]) -> list[str]:
             diff = c / (lv * bf[r]) - 1
             if abs(diff) > DIVERGENCE_LIMIT:
                 mark = " (заменено)" if r in suspect.get(name, []) else ""
-                lines.append(f"| {name} | {r}{mark} | 2026: {c:.0f} vs legacy×мост: {lv * bf[r]:.0f} | {diff:+.0%} |")
+                lines.append(
+                    f"| {name} | {r}{mark} | 2026: {c:.0f} "
+                    f"vs legacy×мост: {lv * bf[r]:.0f} | {diff:+.0%} |"
+                )
     return lines
 
 
@@ -231,13 +291,20 @@ def main() -> None:
 
     index = {
         "_meta": {
-            "version": 1,
+            "version": 2,
             "retrieved": src["retrieved"],
             "baseline": {"cpu": CPU_BASELINE, "gpu": GPU_BASELINE},
             "scale": "100 = эталон; больше — быстрее",
             "cpu_source": "PassMark (CPU Mark → perf_multi, Single Thread → perf_single)",
-            "gpu_source": "Tom's Hardware GPU Hierarchy 2026 (растеризация); TechPowerUp недоступен",
-            "gpu_perf_gaming": "= by_resolution['1440p']",
+            "gpu_source": (
+                "Tom's Hardware GPU Hierarchy 2026 (растеризация); TechPowerUp недоступен"
+            ),
+            "gpu_fields": (
+                "perf_1080p, perf_1440p, perf_4k; perf_gaming = perf_1440p (временно, до A4-03)"
+            ),
+            "cpu_perf_gaming": (
+                "игровой индекс TH 1080p, есть у ~30 моделей; якорь 7600X → 7600 по PassMark ST"
+            ),
             "built_by": "tools/build_perf_index.py из data/perf_sources.json",
         },
         "cpu": cpu,
@@ -247,9 +314,11 @@ def main() -> None:
     report = [
         "# Проверка perf_index.json",
         "",
-        f"Дата снимка источников: {src['retrieved']}. CPU: {len(cpu)} моделей, GPU: {len(gpu)} чипов.",
+        f"Дата снимка источников: {src['retrieved']}. "
+        f"CPU: {len(cpu)} моделей, GPU: {len(gpu)} чипов.",
         "",
-        f"## CPU: PassMark против Tom's Hardware (якорь {CHECK_ANCHOR_CPU}, порог {DIVERGENCE_LIMIT:.0%})",
+        f"## CPU: PassMark против Tom's Hardware "
+        f"(якорь {CHECK_ANCHOR_CPU}, порог {DIVERGENCE_LIMIT:.0%})",
         "",
         "| CPU | метрика | значения | расхождение |",
         "|---|---|---|---|",
@@ -271,7 +340,9 @@ def main() -> None:
 
     print("\n".join(report))
     if not args.check:
-        OUT_INDEX.write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        OUT_INDEX.write_text(
+            json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
         OUT_REPORT.parent.mkdir(exist_ok=True)
         OUT_REPORT.write_text("\n".join(report), encoding="utf-8")
 

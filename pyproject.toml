@@ -50,13 +50,6 @@ select = ["E", "F", "W", "I", "B"]
 [tool.ruff.lint.isort]
 known-first-party = ["src", "tools"]
 
-[tool.ruff.lint.per-file-ignores]
-# Долг кода, написанного до A4-01 (зона A1). Убрать после чистки: запрос в docs/reports/A4-01.md.
-"src/loader/*.py" = ["E501", "I001", "W292"]
-"tests/test_loader.py" = ["E501", "I001", "W292", "W293"]
-"tests/test_smoke_real_db.py" = ["I001", "W292"]
-"tools/*.py" = ["E402", "E501", "W292"]
-
 # --- mypy -------------------------------------------------------------------
 [tool.mypy]
 python_version = "3.12"

@@ -9,7 +9,9 @@
     "case": "MSI MAG FORGE 112R ATX Mid Tower Black Tempered Glass Side Panel",
     "cooler": "Deepcool AG400 Air 150mm Black / Silver"
   },
-  "_expected_error": "MEMORY_TYPE",
+  "_expected_codes": [
+    "MEMORY_TYPE"
+  ],
   "_note": "gaming_1080p, но комплект DDR5 на плате DDR4. Ровно одна ошибка.",
   "cpu": "04984638-674b-4384-8866-a7b20d55f8b4",
   "motherboard": "4a13a1c0-15ed-46a9-9a60-6b88699bfde5",

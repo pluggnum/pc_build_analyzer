@@ -167,8 +167,9 @@ def load_catalog(
             try:
                 data = json.loads(fp.read_text(encoding="utf-8"))
             except (json.JSONDecodeError, UnicodeDecodeError) as e:
-                cat.warnings.append(Issue(Severity.WARNING, "BAD_JSON",
-                                          f"{key}/{fp.name}: {e}", [cid]))
+                cat.warnings.append(
+                    Issue(Severity.WARNING, "BAD_JSON", f"{key}/{fp.name}: {e}", [cid])
+                )
                 continue
             if not isinstance(data, dict):
                 continue
@@ -188,8 +189,9 @@ def load_catalog(
         "root": str(root),
         "perf_index": str(perf_path) if perf_path else None,
         "prices": str(price_path) if price_path else None,
-        "priced": sum(1 for v in cat.components.values() for c in v.values()
-                      if c.price is not None),
+        "priced": sum(
+            1 for v in cat.components.values() for c in v.values() if c.price is not None
+        ),
     }
     if cache_file is not None:
         cache_file.parent.mkdir(parents=True, exist_ok=True)

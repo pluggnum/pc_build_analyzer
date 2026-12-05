@@ -9,6 +9,7 @@
     "case": "MSI MAG FORGE 112R ATX Mid Tower Black Tempered Glass Side Panel",
     "cooler": "Deepcool AG400 Air 150mm Black / Silver"
   },
+  "_expected_codes": [],
   "_scenario": "gaming_1080p",
   "_note": "Игры 1080p: Ryzen 5 5600 + RTX 5060. Ошибок быть не должно.",
   "cpu": "04984638-674b-4384-8866-a7b20d55f8b4",

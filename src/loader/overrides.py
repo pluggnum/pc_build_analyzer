@@ -3,9 +3,11 @@
 Приоритет источников при загрузке компонента:
 open-db → perf_index.json → prices.json → manual_overrides.json (ручное побеждает).
 
-manual_overrides.json: {"_meta": {...}, "<opendb_id>": {"<поле модели>": значение, "_source": "..."}}.
+manual_overrides.json:
+    {"_meta": {...}, "<opendb_id>": {"<поле модели>": значение, "_source": "..."}}
 Можно задать любое поле модели компонента, кроме id. Ключи с "_" — служебные.
-Цена в правках — только в рублях; perf_score принимается как устаревший синоним.
+Цена в правках — только в рублях. Индексы CPU — perf_single / perf_multi
+(синоним perf_score не принимается).
 """
 
 from __future__ import annotations
@@ -24,7 +26,6 @@ OVERRIDE_INVALID = "OVERRIDE_INVALID"
 OVERRIDE_UNKNOWN_FIELD = "OVERRIDE_UNKNOWN_FIELD"
 OVERRIDE_CURRENCY = "OVERRIDE_CURRENCY"
 CURRENCY = "RUB"
-_DEPRECATED = {"perf_score"}  # у CPU это свойство-синоним perf_single
 
 
 def _read(path: Path) -> dict[str, Any]:
@@ -42,8 +43,11 @@ def load_overrides(path: str | Path) -> tuple[dict[str, Any], list[Issue]]:
     warnings: list[Issue] = []
     p = Path(path)
     if not p.exists():
-        warnings.append(Issue(Severity.WARNING, "OVERRIDES_FILE_MISSING",
-                              f"Файл переопределений не найден: {p}"))
+        warnings.append(
+            Issue(
+                Severity.WARNING, "OVERRIDES_FILE_MISSING", f"Файл переопределений не найден: {p}"
+            )
+        )
         return {"_meta": {}}, warnings
     raw = _read(p)
     meta_raw = raw.get("_meta")
@@ -54,14 +58,22 @@ def load_overrides(path: str | Path) -> tuple[dict[str, Any], list[Issue]]:
         if cid.startswith("_"):
             continue
         if not isinstance(data, dict):
-            warnings.append(Issue(Severity.WARNING, OVERRIDE_INVALID,
-                                  f"{cid}: запись должна быть объектом", [cid]))
+            warnings.append(
+                Issue(
+                    Severity.WARNING, OVERRIDE_INVALID, f"{cid}: запись должна быть объектом", [cid]
+                )
+            )
             continue
         entry = {k: v for k, v in data.items() if not k.startswith("_")}
         if "price" in entry and currency != CURRENCY:
-            warnings.append(Issue(Severity.WARNING, OVERRIDE_CURRENCY,
-                                  f"{cid}: цена в {currency} проигнорирована, нужны {CURRENCY}",
-                                  [cid]))
+            warnings.append(
+                Issue(
+                    Severity.WARNING,
+                    OVERRIDE_CURRENCY,
+                    f"{cid}: цена в {currency} проигнорирована, нужны {CURRENCY}",
+                    [cid],
+                )
+            )
             entry.pop("price")
         clean[cid] = entry
     return clean, warnings
@@ -110,19 +122,29 @@ def apply_override(comp: object, data: dict[str, Any], warnings: list[Issue]) ->
     cid = getattr(comp, "id", "?")
     types = _field_types(comp)
     for key, value in data.items():
-        if key in _DEPRECATED and isinstance(comp, (CPU, GPU)):
-            key_type = "Optional[float]"
-        elif key in types and key != "id":
+        if key in types and key != "id":
             key_type = types[key]
         else:
-            warnings.append(Issue(Severity.WARNING, OVERRIDE_UNKNOWN_FIELD,
-                                  f"{cid}: у {type(comp).__name__} нет поля '{key}'", [cid]))
+            warnings.append(
+                Issue(
+                    Severity.WARNING,
+                    OVERRIDE_UNKNOWN_FIELD,
+                    f"{cid}: у {type(comp).__name__} нет поля '{key}'",
+                    [cid],
+                )
+            )
             continue
         if key == "name" and not value:
             continue
         if not _check(value, key_type):
-            warnings.append(Issue(Severity.WARNING, OVERRIDE_INVALID,
-                                  f"{cid}: {key}={value!r} не подходит под {key_type}", [cid]))
+            warnings.append(
+                Issue(
+                    Severity.WARNING,
+                    OVERRIDE_INVALID,
+                    f"{cid}: {key}={value!r} не подходит под {key_type}",
+                    [cid],
+                )
+            )
             continue
         if isinstance(value, int) and not isinstance(value, bool) and "float" in key_type:
             value = float(value)
@@ -132,13 +154,25 @@ def apply_override(comp: object, data: dict[str, Any], warnings: list[Issue]) ->
 def missing_warnings(comp: object, warnings: list[Issue]) -> None:
     cid = getattr(comp, "id", "?")
     if getattr(comp, "price", None) is None:
-        warnings.append(Issue(Severity.WARNING, PRICE_MISSING,
-                              f"{cid}: нет цены в prices.json", [cid]))
-    perf = (comp.perf_single if isinstance(comp, CPU)
-            else comp.perf_score if isinstance(comp, GPU) else 0.0)
+        warnings.append(
+            Issue(Severity.WARNING, PRICE_MISSING, f"{cid}: нет цены в prices.json", [cid])
+        )
+    perf = (
+        comp.perf_single
+        if isinstance(comp, CPU)
+        else comp.perf_score
+        if isinstance(comp, GPU)
+        else 0.0
+    )
     if perf is None:
-        warnings.append(Issue(Severity.WARNING, PERF_MISSING,
-                              f"{cid}: нет индекса производительности в perf_index.json", [cid]))
+        warnings.append(
+            Issue(
+                Severity.WARNING,
+                PERF_MISSING,
+                f"{cid}: нет индекса производительности в perf_index.json",
+                [cid],
+            )
+        )
 
 
 def apply_overrides(build: Build, overrides: dict[str, Any]) -> None:

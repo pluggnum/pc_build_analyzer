@@ -37,8 +37,15 @@ REPORTS = ROOT / "reports"
 REQUIRED: dict[str, list[str]] = {
     "cpu": ["socket", "tdp", "cores", "threads", "memory_types", "boost_ghz"],
     "gpu": ["chipset", "length_mm", "tdp", "vram_gb"],
-    "motherboard": ["socket", "form_factor", "ram_type", "ram_slots", "max_ram_gb",
-                    "chipset", "m2_slots"],
+    "motherboard": [
+        "socket",
+        "form_factor",
+        "ram_type",
+        "ram_slots",
+        "max_ram_gb",
+        "chipset",
+        "m2_slots",
+    ],
     "ram": ["ram_type", "capacity_gb", "modules", "speed_mhz", "cas_latency"],
     "psu": ["wattage", "form_factor"],
     "storage": ["capacity_gb", "form_factor"],
@@ -51,15 +58,25 @@ CONDITIONAL = {
 }
 # Поле модели -> путь в JSON open-db (для разделения «null в данных» / «парсер не понял»).
 RAW_PATH = {
-    "case": {"psu_form_factors": "supported_power_supply_form_factors",
-             "max_gpu_length_mm": "max_video_card_length",
-             "max_cooler_height_mm": "max_cpu_cooler_height",
-             "form_factor": "supported_motherboard_form_factors"},
-    "cooler": {"height_mm": "height", "radiator_mm": "radiator_size",
-               "supported_sockets": "cpu_sockets", "water_cooled": "water_cooled"},
+    "case": {
+        "psu_form_factors": "supported_power_supply_form_factors",
+        "max_gpu_length_mm": "max_video_card_length",
+        "max_cooler_height_mm": "max_cpu_cooler_height",
+        "form_factor": "supported_motherboard_form_factors",
+    },
+    "cooler": {
+        "height_mm": "height",
+        "radiator_mm": "radiator_size",
+        "supported_sockets": "cpu_sockets",
+        "water_cooled": "water_cooled",
+    },
     "gpu": {"length_mm": "length", "tdp": "tdp", "vram_gb": "memory", "chipset": "chipset"},
-    "cpu": {"socket": "socket", "tdp": "specifications.tdp", "cores": "cores.total",
-            "boost_ghz": "clocks.performance.boost"},
+    "cpu": {
+        "socket": "socket",
+        "tdp": "specifications.tdp",
+        "cores": "cores.total",
+        "boost_ghz": "clocks.performance.boost",
+    },
     "motherboard": {"m2_slots": "m2_slots", "chipset": "chipset", "max_ram_gb": "memory.max"},
     "ram": {"cas_latency": "cas_latency", "modules": "modules.quantity"},
     "psu": {"form_factor": "form_factor"},
@@ -106,8 +123,11 @@ def cmd_find(args: argparse.Namespace) -> None:
         d = asdict(comp)  # type: ignore[call-overload]
         if not all(t in f"{comp.name} {comp.id}".lower() for t in tokens):
             continue
-        if args.ok and any(_empty(d.get(f)) for f in REQUIRED[args.category]
-                           if (args.category, f) not in CONDITIONAL and f != "tdp_rating"):
+        if args.ok and any(
+            _empty(d.get(f))
+            for f in REQUIRED[args.category]
+            if (args.category, f) not in CONDITIONAL and f != "tdp_rating"
+        ):
             continue
         if any(not _match(d.get(k), v) for k, v in where.items()):
             continue
@@ -162,7 +182,9 @@ def cmd_coverage(args: argparse.Namespace) -> None:
                 if lost:
                     split += f"  {dict(lost_vals.most_common(3))}"
             name = f"{f} ({label})" if label else f
-            print(f"    {name:22} {_pct(have, len(pool)):>14} {_pct(whave, len(wpool)):>14}   {split}")
+            print(
+                f"    {name:22} {_pct(have, len(pool)):>14} {_pct(whave, len(wpool)):>14}   {split}"
+            )
 
 
 def _pct(a: int, n: int) -> str:
@@ -191,13 +213,19 @@ def cmd_working(args: argparse.Namespace) -> None:
 
 def cmd_perf_missing(args: argparse.Namespace) -> None:
     cat = _catalog(args)
-    cpus = [c for c in cat.items("cpu") if isinstance(c, CPU)
-            and c.socket in WORKING_SOCKETS and c.perf_single is None]
+    cpus = [
+        c
+        for c in cat.items("cpu")
+        if isinstance(c, CPU) and c.socket in WORKING_SOCKETS and c.perf_single is None
+    ]
     print(f"CPU актуальных сокетов без индекса: {len(cpus)}")
     for c in sorted(cpus, key=lambda c: c.name):
         print(f"  {c.socket}  {c.name}")
-    chips = Counter((g.chipset, g.vram_gb) for g in cat.items("gpu")
-                    if isinstance(g, GPU) and g.perf_score is None)
+    chips = Counter(
+        (g.chipset, g.vram_gb)
+        for g in cat.items("gpu")
+        if isinstance(g, GPU) and g.perf_score is None
+    )
     print(f"\nЧипы GPU без индекса: {len(chips)} (карт: {sum(chips.values())})")
     for (chip, vram), n in chips.most_common():
         print(f"  {n:4}  {chip} ({vram} ГБ)")
@@ -225,14 +253,22 @@ def cmd_prices(args: argparse.Namespace) -> None:
 
 
 COMMANDS = {
-    "find": cmd_find, "show": cmd_show, "coverage": cmd_coverage, "sockets": cmd_sockets,
-    "working": cmd_working, "perf-missing": cmd_perf_missing, "prices": cmd_prices,
+    "find": cmd_find,
+    "show": cmd_show,
+    "coverage": cmd_coverage,
+    "sockets": cmd_sockets,
+    "working": cmd_working,
+    "perf-missing": cmd_perf_missing,
+    "prices": cmd_prices,
 }
 
 
 def main(argv: list[str] | None = None) -> None:
-    ap = argparse.ArgumentParser(prog="python -m tools.db", description=__doc__,
-                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap = argparse.ArgumentParser(
+        prog="python -m tools.db",
+        description=__doc__,
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+    )
     ap.add_argument("--db", default="data/open-db")
     ap.add_argument("--overrides", default="data/manual_overrides.json")
     ap.add_argument("--no-cache", action="store_true")

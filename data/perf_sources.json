@@ -32,6 +32,12 @@
       "urls": [
         "https://tomshardware.com/reviews/cpu-hierarchy,4312.html"
       ]
+    },
+    "th_cpu_gaming": {
+      "title": "Tom's Hardware CPU Benchmarks Hierarchy 2026, 1080p Gaming Score (RTX 5090, обновлена 2026-11-20)",
+      "urls": [
+        "https://tomshardware.com/reviews/cpu-hierarchy,4312.html"
+      ]
     }
   },
   "cpu": {
@@ -1638,5 +1644,38 @@
       ],
       "reason": "1440p 14.9% почти равно 4K 13.1% и на 28% ниже legacy"
     }
+  },
+  "th_cpu_gaming": {
+    "_comment": "Игровой рейтинг TH 1080p, % от Ryzen 7 9850X3D. Ryzen 5 7600 в таблице нет: якорь — 7600X, его отношение к 7600 взято по PassMark Single Thread (оценка).",
+    "AMD Ryzen 7 9850X3D": 100.0,
+    "AMD Ryzen 7 9800X3D": 97.0,
+    "AMD Ryzen 9 9950X3D": 95.7,
+    "AMD Ryzen 9 9900X3D": 86.9,
+    "AMD Ryzen 7 7800X3D": 85.6,
+    "AMD Ryzen 9 7950X3D": 83.9,
+    "AMD Ryzen 5 7600X3D": 80.6,
+    "Intel Core i9-14900K": 78.2,
+    "Intel Core Ultra 7 270K Plus": 77.5,
+    "AMD Ryzen 9 7900X3D": 77.1,
+    "AMD Ryzen 9 9950X": 76.9,
+    "Intel Core i9-13900K": 76.8,
+    "Intel Core i7-14700K": 76.4,
+    "Intel Core i7-13700K": 75.8,
+    "AMD Ryzen 9 9900X": 73.9,
+    "Intel Core Ultra 5 250K Plus": 73.3,
+    "Intel Core i5-14600K": 72.8,
+    "AMD Ryzen 5 9600X": 72.6,
+    "Intel Core Ultra 9 285K": 71.8,
+    "AMD Ryzen 9 7950X": 71.0,
+    "Intel Core i5-13600K": 70.9,
+    "AMD Ryzen 7 7700X": 70.6,
+    "Intel Core Ultra 7 265K": 70.3,
+    "AMD Ryzen 9 7900X": 69.2,
+    "AMD Ryzen 5 7600X": 67.3,
+    "Intel Core Ultra 5 245K": 67.1,
+    "Intel Core i7-12700K": 65.8,
+    "Intel Core Ultra 5 225": 62.5,
+    "Intel Core i5-12600K": 60.8,
+    "Intel Core i5-14400": 58.0
   }
 }

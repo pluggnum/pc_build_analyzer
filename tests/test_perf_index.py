@@ -13,7 +13,8 @@ def test_baselines_are_100():
     gpu = INDEX["gpu"][INDEX["_meta"]["baseline"]["gpu"]]
     assert cpu["perf_single"] == cpu["perf_multi"] == 100.0
     assert gpu["perf_gaming"] == 100.0
-    assert set(gpu["by_resolution"].values()) == {100.0}
+    assert gpu["perf_1080p"] == gpu["perf_1440p"] == gpu["perf_4k"] == 100.0
+    assert cpu["perf_gaming"] == 100.0
 
 
 @pytest.mark.parametrize("kind", ["cpu", "gpu"])
@@ -25,6 +26,15 @@ def test_every_entry_has_source_or_estimate(kind):
             assert e.get("estimate_method"), name
 
 
+def test_cpu_gaming_index():
+    c = INDEX["cpu"]
+    with_gaming = [n for n, e in c.items() if e["perf_gaming"] is not None]
+    assert len(with_gaming) >= 30
+    # X3D в играх выше, чем по однопотоку PassMark
+    assert c["AMD Ryzen 7 9800X3D"]["perf_gaming"] > c["AMD Ryzen 7 9800X3D"]["perf_single"]
+    assert c["AMD Ryzen 7 7800X3D"]["perf_gaming"] > c["AMD Ryzen 7 7700X"]["perf_gaming"]
+
+
 def test_cpu_values_complete_and_positive():
     for name, e in INDEX["cpu"].items():
         assert e["socket"] in {"AM4", "AM5", "LGA1700", "LGA1851"}, name
@@ -33,9 +43,13 @@ def test_cpu_values_complete_and_positive():
 
 def test_gpu_values_complete_and_positive():
     for name, e in INDEX["gpu"].items():
-        assert set(e["by_resolution"]) == {"1080p", "1440p", "4k"}, name
-        assert all(v and v > 0 for v in e["by_resolution"].values()), name
-        assert e["perf_gaming"] == e["by_resolution"]["1440p"], name
+        res = [e["perf_1080p"], e["perf_1440p"], e["perf_4k"]]
+        assert all(v and v > 0 for v in res), name
+        assert e["perf_gaming"] == e["perf_1440p"], name
+        for f in e.get("estimated_fields", []):
+            assert f in e, (name, f)
+        if "rejected_source_values" in e:
+            assert e["estimated"] and set(e["rejected_source_values"]) <= set(e["estimated_fields"])
 
 
 @pytest.mark.parametrize(

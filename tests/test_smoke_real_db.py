@@ -49,8 +49,10 @@ def test_correct_builds_are_fully_priced(name):
 def test_build_files_have_ten_plus_and_expected_errors():
     files = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in BUILDS.glob("*.json")}
     assert len(files) >= 10
-    broken = {k: v["_expected_error"] for k, v in files.items() if "_expected_error" in v}
-    assert set(broken.values()) == {
+    assert all("_expected_codes" in v for v in files.values())
+    broken = {k: tuple(v["_expected_codes"]) for k, v in files.items() if k.startswith("broken_")}
+    assert all(len(codes) == 1 for codes in broken.values())
+    assert {c[0] for c in broken.values()} == {
         "SOCKET_MISMATCH",
         "MEMORY_TYPE",
         "GPU_LENGTH",

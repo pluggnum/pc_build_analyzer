@@ -8,6 +8,7 @@
     "case": "MSI MAG PANO M100R PZ Micro ATX Mid Tower Black Tempered Glass",
     "cooler": "Deepcool AG400 Air 150mm Black / Silver"
   },
+  "_expected_codes": [],
   "_scenario": "office",
   "_note": "Офис: APU без видеокарты, 16 ГБ DDR4, NVMe. Ошибок быть не должно.",
   "cpu": "b9d94d66-3b82-42bc-ab7a-e2e14c2e94a7",

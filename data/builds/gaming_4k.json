@@ -9,6 +9,7 @@
     "case": "MSI MPG VELOX 100R ATX Mid Tower Black Tempered Glass",
     "cooler": "Deepcool AK400 Performance CPU Cooler"
   },
+  "_expected_codes": [],
   "_scenario": "gaming_4k",
   "_note": "Игры 4K: Ryzen 7 9800X3D + RTX 5080, БП с 12V-2x6. Ошибок быть не должно.",
   "cpu": "7ab840c3-8c52-4ced-a65c-7b0922ca479e",

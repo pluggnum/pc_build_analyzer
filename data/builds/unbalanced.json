@@ -9,6 +9,7 @@
     "case": "Montech TG3 ATX Mid Tower Black",
     "cooler": "NZXT T120 Black"
   },
+  "_expected_codes": [],
   "_expected_issues": [
     "CPU (perf 15) сильно слабее GPU (perf 100): узкое место процессора",
     "8 ГБ RAM при топовой видеокарте: мало памяти",
@@ -16,10 +17,14 @@
   ],
   "cpu": "11c8a8b2-048a-4492-ba06-f2b5c8c1de60",
   "motherboard": "4e60b344-dc71-4622-8a2c-dcd137f7ec19",
-  "ram": ["25a99d0a-c9b8-4989-97a8-5cab59cea1fc"],
+  "ram": [
+    "25a99d0a-c9b8-4989-97a8-5cab59cea1fc"
+  ],
   "gpu": "d745581d-1ace-4a84-8129-4774f9988d1a",
   "psu": "e87217a4-0bcf-4534-a971-469f0c5a31c7",
-  "storage": ["8b0eaa63-006e-4c5c-b9aa-d4b0b29ebea1"],
+  "storage": [
+    "8b0eaa63-006e-4c5c-b9aa-d4b0b29ebea1"
+  ],
   "case": "86816bd7-32e5-4493-a219-c70e72d4dec6",
   "cooler": "4711e542-d394-4e7c-9043-2fbe45afc6cc"
 }
