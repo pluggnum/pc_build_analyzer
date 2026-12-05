@@ -13,7 +13,17 @@ from src.api.schemas import (
     OptimizeRequest,
 )
 from src.loader.base import load_build
-from src.models import CPU, GPU, RAM, AnalysisResult, Build, Issue, Severity, Storage
+from src.models import (
+    CPU,
+    GPU,
+    RAM,
+    AnalysisResult,
+    Build,
+    CompatReport,
+    Issue,
+    Severity,
+    Storage,
+)
 
 FX = Path(__file__).parent / "fixtures"
 client = TestClient(app)
@@ -90,14 +100,26 @@ def test_analysis_result_out_roundtrip():
     assert out.build.total_price == 30.0 and out.build.currency == "RUB"
 
 
-def test_compat_report_out_ok_flag():
+def test_compat_report_out_from_report():
     warn = Issue(Severity.WARNING, "PSU_WATTAGE", "запас < 20%")
-    err = Issue(Severity.ERROR, "GPU_LENGTH", "не влезет")
-    assert CompatReportOut.from_issues([warn]).ok
-    assert not CompatReportOut.from_issues([warn, err], power_draw_w=500).ok
+    err = Issue(Severity.ERROR, "GPU_LENGTH", "не влезет", ["g"])
+    out = CompatReportOut.from_report(CompatReport(issues=[warn]))
+    assert out.status == "warning" and out.ok
+    out = CompatReportOut.from_report(CompatReport(issues=[warn, err], power_draw_w=500))
+    assert out.status == "error" and not out.ok and out.power_draw_w == 500
+    assert [i.code for i in out.issues] == ["PSU_WATTAGE", "GPU_LENGTH"]
+    assert out.model_dump()["issues"][1]["component_ids"] == ["g"]
+    assert CompatReportOut.from_report(CompatReport()).status == "ok"
+
+
+def test_compat_report_out_in_openapi():
+    schema = client.get("/openapi.json").json()["components"]["schemas"]["CompatReportOut"]
+    assert {"status", "ok", "issues", "power_draw_w"} <= set(schema["properties"])
+    assert schema["properties"]["status"]["enum"] == ["error", "warning", "ok"]
 
 
 def test_build_out_lists():
     b = Build(ram=[RAM(id="r1", modules=2)], storage=[Storage(id="s1", nvme=True)])
     out = BuildOut.from_build(b)
     assert out.ram[0].modules == 2 and out.storage[0].nvme
+    assert BuildOut.from_build(Build(storage=[Storage(id="s2")])).storage[0].nvme is None
