@@ -1,0 +1,1911 @@
+{
+ "_meta": {
+  "currency": "RUB",
+  "region": "Москва",
+  "date": "2026-12-05",
+  "rules": "Новый товар, в наличии, Москва. Цена — текущая цена магазина без клубной скидки и без зачёркнутой старой цены. Если у одного товара в open-db несколько записей (дубли, OEM/BOX), цена ставится всем.",
+  "source": "Ручной снимок каталога KNS.ru (Москва) от 05.12.2026, страницы категорий; см. url у каждой позиции. Парсеры не используются.",
+  "positions_by_category": {
+   "cpu": 60,
+   "motherboard": 44,
+   "psu": 16,
+   "storage": 21,
+   "cooler": 12,
+   "case": 14,
+   "gpu": 13,
+   "ram": 18
+  }
+ },
+ "items": {
+  "a9a7af26-c01f-4e07-b4d1-fcb6ce43c01d": {
+   "category": "case",
+   "price": 4884,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/korpus-deepcool-matrexx-55-mesh/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool Matrexx 55 Mesh",
+   "opendb_name": "DeepCool MATREXX 55 MESH"
+  },
+  "c441c0c3-f558-470b-a1d2-b40f53787162": {
+   "category": "case",
+   "price": 11199,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/korpus-deepcool-ch560-black/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool CH560 Black",
+   "opendb_name": "Deepcool CH560 ATX Mid Tower Black Tempered Glass Side Panel"
+  },
+  "8d796556-959f-45cf-a848-c3dd673d202f": {
+   "category": "case",
+   "price": 9641,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/korpus-deepcool-ck560-r-ck560-bkaae4-g-1/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool CK560 Black",
+   "opendb_name": "Deepcool CK560 ATX Mid Tower Black Tempered Glass Side Panel"
+  },
+  "ebabe3d7-5028-43c5-9182-9de3cfff2d31": {
+   "category": "case",
+   "price": 5305,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/korpus-msi-mag-forge-100m/",
+   "date": "2026-12-05",
+   "store_name": "MSI MAG Forge 100M",
+   "opendb_name": "MSI MAG FORGE 100M ATX Mid Tower Black with Tempered Glass Side Panel and USB 3.2 Gen 1 Type-A Front Panel"
+  },
+  "35173187-dd93-4c98-a6c8-12749c7f0b69": {
+   "category": "case",
+   "price": 6020,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/korpus-msi-mag-forge-100r/",
+   "date": "2026-12-05",
+   "store_name": "MSI MAG Forge 100R",
+   "opendb_name": "MSI MAG FORGE 100R ATX Mid Tower Black Tempered Glass Side Panel USB 3.2 Gen 1 Type-A"
+  },
+  "06c0c7c2-68c5-463d-80d6-91eb109394ea": {
+   "category": "case",
+   "price": 5936,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/korpus-msi-mag-forge-112r/",
+   "date": "2026-12-05",
+   "store_name": "MSI MAG Forge 112R",
+   "opendb_name": "MSI MAG FORGE 112R ATX Mid Tower Black Tempered Glass Side Panel"
+  },
+  "5913647f-a2be-4ae5-af40-f233620311c9": {
+   "category": "case",
+   "price": 5936,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/korpus-msi-mag-forge-112r/",
+   "date": "2026-12-05",
+   "store_name": "MSI MAG Forge 112R",
+   "opendb_name": "MSI MAG FORGE 112R ATX Mid Tower Black with Tempered Glass Side Panel w/750 W Power Supply"
+  },
+  "263bc684-4a40-4490-a590-add3203c401d": {
+   "category": "case",
+   "price": 5094,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/korpus-msi-mag-forge-120a-airflow/",
+   "date": "2026-12-05",
+   "store_name": "MSI MAG Forge 120A Airflow",
+   "opendb_name": "MSI MAG FORGE 120A AIRFLOW ATX Mid Tower Black Tempered Glass Side Panel, USB 3.2 Gen 1 Type-A"
+  },
+  "091e47d6-a671-4078-a18b-4d6e73175321": {
+   "category": "case",
+   "price": 11578,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/korpus-msi-mag-pano-100r-pz-black/",
+   "date": "2026-12-05",
+   "store_name": "MSI MAG Pano 100R PZ Black",
+   "opendb_name": "MSI MAG PANO 100R PZ ATX Mid Tower Black with Tempered Glass Side Panel and USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A"
+  },
+  "554ba1bb-99c6-4fd0-9ed2-a467d965d303": {
+   "category": "case",
+   "price": 12293,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/korpus-msi-mag-pano-100r-pz-white/",
+   "date": "2026-12-05",
+   "store_name": "MSI MAG Pano 100R PZ White",
+   "opendb_name": "MSI MAG PANO 100R PZ ATX Mid Tower White Tempered Glass Side Panel and USB 3.2 Gen 2 Type-C USB 3.2 Gen 1 Type-A"
+  },
+  "a5343ff8-1984-4861-8e2e-22f599628010": {
+   "category": "case",
+   "price": 8294,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/korpus-msi-mag-pano-m100r-pz/",
+   "date": "2026-12-05",
+   "store_name": "MSI MAG Pano M100R PZ Black",
+   "opendb_name": "MSI MAG PANO M100R PZ Micro ATX Mid Tower Black Tempered Glass"
+  },
+  "ca96d961-6d33-4350-aade-64f26cf1b0b1": {
+   "category": "case",
+   "price": 9725,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/korpus-msi-mag-pano-m100r-pz-white/",
+   "date": "2026-12-05",
+   "store_name": "MSI MAG Pano M100R PZ White",
+   "opendb_name": "MSI MAG PANO M100R PZ Micro ATX Mid Tower White with Tempered Glass Side Panel"
+  },
+  "8d7c3017-cb5c-4ed4-8c59-73aa3152ed42": {
+   "category": "case",
+   "price": 7494,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/korpus-msi-mpg-velox-100r/",
+   "date": "2026-12-05",
+   "store_name": "MSI MPG Velox 100R",
+   "opendb_name": "MSI MPG VELOX 100R ATX Mid Tower Black Tempered Glass"
+  },
+  "dcb0469d-7e72-4b6f-a7a6-5fb53da3ba79": {
+   "category": "case",
+   "price": 8673,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/korpus-silverstone-fara-511z-sst-fa511z-bg/",
+   "date": "2026-12-05",
+   "store_name": "SilverStone Fara 511Z",
+   "opendb_name": "Silverstone FARA 511Z ATX Mid Tower Black Tempered Glass Side Panel"
+  },
+  "c39c2c00-815d-4036-8dbd-596530ffeb2a": {
+   "category": "case",
+   "price": 9136,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/korpus-silverstone-fara-512z-sst-fa512z-bg/",
+   "date": "2026-12-05",
+   "store_name": "SilverStone Fara 512Z",
+   "opendb_name": "Silverstone FARA 512Z ATX Mid Tower Black with Tempered Glass Side Panel and USB 3.2 Gen 2 Type-C USB 3.2 Gen 1 Type-A"
+  },
+  "fb655074-42f7-4940-bac9-ce9fb00c804f": {
+   "category": "cooler",
+   "price": 1749,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/kuler-deepcool-ag400/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool AG400",
+   "opendb_name": "Deepcool AG400 Air 150mm Black / Silver"
+  },
+  "55036bf4-06d3-4b03-b08f-6e2abbd0d9b4": {
+   "category": "cooler",
+   "price": 2218,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/kuler-deepcool-ak400/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool AK400",
+   "opendb_name": "Deepcool AK400 Performance CPU Cooler"
+  },
+  "98cebea0-b80c-418c-93cb-da0bb8a484eb": {
+   "category": "cooler",
+   "price": 3711,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/kuler-deepcool-as500-r-as500-bknlmn-g/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool AS500",
+   "opendb_name": "Deepcool AS500 Air 164mm 70.81 CFM Black / Silver"
+  },
+  "c1ac4f2e-054d-48c8-8a9d-dc1b90006603": {
+   "category": "cooler",
+   "price": 768,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/kuler-deepcool-iceedge-mini-fs-v2-0/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool Ice Edge Mini FS V2.0",
+   "opendb_name": "Deepcool Ice Edge Mini FS V2.0 Air 130mm 25.13 CFM"
+  },
+  "401dec03-4f78-4019-84fa-80b60256cdba": {
+   "category": "cooler",
+   "price": 768,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/kuler-deepcool-theta-20-pwm/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool Theta 20 PWM",
+   "opendb_name": "Deepcool THETA 20 PWM 42.76 CFM Air 60mm Black / Silver"
+  },
+  "1cb940a1-2904-4718-b027-cf00bb097252": {
+   "category": "cooler",
+   "price": 1706,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/kuler-id-cooling-is-40-xt-black/",
+   "date": "2026-12-05",
+   "store_name": "ID-Cooling IS-40-XT Black",
+   "opendb_name": "ID-COOLING IS-40-XT Air 47mm Black"
+  },
+  "5a001234-1232-4210-958c-2e1c6da75686": {
+   "category": "cooler",
+   "price": 4436,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/kuler-id-cooling-se-207-xt-advanced/",
+   "date": "2026-12-05",
+   "store_name": "ID-Cooling SE-207-XT Advanced",
+   "opendb_name": "ID-COOLING SE-207-XT ADVANCED Air 82.5 CFM 154mm"
+  },
+  "1bd28a92-0525-408c-9e0e-bc4df2ac98f6": {
+   "category": "cooler",
+   "price": 2175,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/kuler-id-cooling-se-214-xt/",
+   "date": "2026-12-05",
+   "store_name": "ID-Cooling SE-214-XT",
+   "opendb_name": "ID-COOLING SE-214-XT Air 150mm 64.8 CFM"
+  },
+  "793f9a8a-ae71-451e-a298-2a9cc3342975": {
+   "category": "cooler",
+   "price": 1407,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/kuler-id-cooling-se-214-xt-basic/",
+   "date": "2026-12-05",
+   "store_name": "ID-Cooling SE-214-XT Basic",
+   "opendb_name": "ID-COOLING SE-214-XT BASIC Air 150mm 76.16 CFM Gray / Silver"
+  },
+  "b799e725-9d16-4721-b0a9-0f8d2d029d1e": {
+   "category": "cooler",
+   "price": 2218,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/kuler-id-cooling-se-224-xts-argb/",
+   "date": "2026-12-05",
+   "store_name": "ID-Cooling SE-224-XTS ARGB",
+   "opendb_name": "ID-COOLING SE-224-XTS Air 151mm ARGB Black"
+  },
+  "e7bc5ee9-5c0b-4b85-a40f-b5d6a904df68": {
+   "category": "cooler",
+   "price": 1706,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/kuler-id-cooling-se-224-xts/",
+   "date": "2026-12-05",
+   "store_name": "ID-Cooling SE-224-XTS",
+   "opendb_name": "ID-COOLING SE-224-XTS Air 151mm Black"
+  },
+  "f25ed339-c1b9-4bac-b918-b69d7c990867": {
+   "category": "cooler",
+   "price": 3071,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/kuler-id-cooling-frozn-a620-pro-se/",
+   "date": "2026-12-05",
+   "store_name": "ID-Cooling Frozn A620 Pro SE",
+   "opendb_name": "ID-Cooling FROZN A620 PRO SE"
+  },
+  "bf36a706-491a-45e8-ba4a-8529d3ef91e9": {
+   "category": "cpu",
+   "price": 9851,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-5-5500-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 5 5500",
+   "opendb_name": "AMD Ryzen 5 5500"
+  },
+  "d0a9a88a-e191-44de-8678-ad32c2d2e4bb": {
+   "category": "cpu",
+   "price": 19198,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-5-5500gt-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 5 5500GT",
+   "opendb_name": "AMD Ryzen 5 5500GT"
+  },
+  "04984638-674b-4384-8866-a7b20d55f8b4": {
+   "category": "cpu",
+   "price": 11746,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-5-5600-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 5 5600",
+   "opendb_name": "AMD Ryzen 5 5600"
+  },
+  "b9d94d66-3b82-42bc-ab7a-e2e14c2e94a7": {
+   "category": "cpu",
+   "price": 23029,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-5-5600gt-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 5 5600GT",
+   "opendb_name": "AMD Ryzen 5 5600GT"
+  },
+  "3796bb7f-b124-4628-9592-cb2b3bf47e08": {
+   "category": "cpu",
+   "price": 12209,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-5-5600x-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 5 5600X",
+   "opendb_name": "AMD Ryzen 5 5600X"
+  },
+  "ea28e46f-dc70-4547-9701-eca335890462": {
+   "category": "cpu",
+   "price": 12883,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-5-7500f-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 5 7500F",
+   "opendb_name": "AMD Ryzen 5 7500F"
+  },
+  "115d2821-5d45-41b8-b4c9-aa3f95215fab": {
+   "category": "cpu",
+   "price": 12883,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-5-7500f-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 5 7500F",
+   "opendb_name": "AMD Ryzen 5 7500F OEM/Tray"
+  },
+  "6b03b443-7b22-491c-b301-7e2a285359df": {
+   "category": "cpu",
+   "price": 19198,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-5-7600-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 5 7600",
+   "opendb_name": "AMD Ryzen 5 7600"
+  },
+  "fe2cf1aa-c66e-43ec-a55b-997584228dd1": {
+   "category": "cpu",
+   "price": 16419,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-5-7600x-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 5 7600X",
+   "opendb_name": "AMD Ryzen 5 7600X"
+  },
+  "cc0a0e08-bc25-4539-af92-952cced58623": {
+   "category": "cpu",
+   "price": 18229,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-5-9600x-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 5 9600X",
+   "opendb_name": "AMD Ryzen 5 9600X"
+  },
+  "8fc4b00d-bab9-40e6-b277-bc8d77bea153": {
+   "category": "cpu",
+   "price": 21892,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-7-5700g-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 7 5700G",
+   "opendb_name": "AMD Ryzen 7 5700G"
+  },
+  "e88d12fe-6384-4d97-befc-3a0ec16a9e5b": {
+   "category": "cpu",
+   "price": 15409,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-7-5700x-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 7 5700X",
+   "opendb_name": "AMD Ryzen 7 5700X"
+  },
+  "ab2ec942-57d3-436a-b041-30103c882842": {
+   "category": "cpu",
+   "price": 18819,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-7-7700-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 7 7700",
+   "opendb_name": "AMD Ryzen 7 7700"
+  },
+  "ab4fadad-e3a1-41ff-82fd-e16e5af8a324": {
+   "category": "cpu",
+   "price": 18819,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-7-7700-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 7 7700",
+   "opendb_name": "AMD Ryzen 7 7700"
+  },
+  "09086e21-4979-41ba-a451-3f8bb1c9cc55": {
+   "category": "cpu",
+   "price": 24460,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-7-9700x-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 7 9700X",
+   "opendb_name": "AMD Ryzen 7 9700X"
+  },
+  "7ab840c3-8c52-4ced-a65c-7b0922ca479e": {
+   "category": "cpu",
+   "price": 42058,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-7-9800x3d-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 7 9800X3D",
+   "opendb_name": "AMD Ryzen 7 9800X3D"
+  },
+  "eda463d1-d4b6-4f1a-96dd-0416efe84381": {
+   "category": "cpu",
+   "price": 38606,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-9-7900x-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 9 7900X",
+   "opendb_name": "AMD Ryzen 9 7900X"
+  },
+  "4fb54223-132b-42ac-b668-4be50bb6df71": {
+   "category": "cpu",
+   "price": 59361,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-9-7950x3d-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 9 7950X3D",
+   "opendb_name": "AMD Ryzen 9 7950X3D"
+  },
+  "b6f5b046-0856-4ef3-9689-5d75ddc92608": {
+   "category": "cpu",
+   "price": 37932,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-9-9900x-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 9 9900X",
+   "opendb_name": "AMD Ryzen 9 9900X"
+  },
+  "8fcefb4e-6fa9-4b70-8fa7-5679a9e15e9c": {
+   "category": "cpu",
+   "price": 51025,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-9-9900x3d-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 9 9900X3D",
+   "opendb_name": "AMD Ryzen 9 9900X3D"
+  },
+  "ee2ac384-a2d9-4324-88af-d4765e604bcf": {
+   "category": "cpu",
+   "price": 46647,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-9-9950x-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 9 9950X",
+   "opendb_name": "AMD Ryzen 9 9950X"
+  },
+  "7e2631f6-7672-4930-9c02-728bab88198f": {
+   "category": "cpu",
+   "price": 12883,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-amd-ryzen-5-7500f-oem/",
+   "date": "2026-12-05",
+   "store_name": "AMD Ryzen 5 7500F",
+   "opendb_name": "AMD Ryzen™ 5 7500F"
+  },
+  "77d5724f-dbd3-463f-aa65-055860a2810d": {
+   "category": "cpu",
+   "price": 9449,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-celeron-g6900-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Celeron G6900",
+   "opendb_name": "Intel Celeron G6900"
+  },
+  "cbbbe76c-fdcf-49bf-8aa9-f04962e659f3": {
+   "category": "cpu",
+   "price": 18812,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-ultra-5-225-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core Ultra 5 225",
+   "opendb_name": "Intel Core Ultra 5 225"
+  },
+  "2a6bfb8f-72ee-4a6b-9f03-a6b92c6893b5": {
+   "category": "cpu",
+   "price": 13314,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-ultra-5-225f-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core Ultra 5 225F",
+   "opendb_name": "Intel Core Ultra 5 225F"
+  },
+  "7cbf59b4-fe0b-4941-8d69-51bb87d8fe51": {
+   "category": "cpu",
+   "price": 21131,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-ultra-5-245k-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core Ultra 5 245K",
+   "opendb_name": "Intel Core Ultra 5 245K"
+  },
+  "6ac6af9c-ce11-4466-bdc2-781547645907": {
+   "category": "cpu",
+   "price": 18812,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-ultra-5-245kf-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core Ultra 5 245KF",
+   "opendb_name": "Intel Core Ultra 5 245KF"
+  },
+  "42bf3737-1201-40d1-bfd8-7bf606507deb": {
+   "category": "cpu",
+   "price": 24911,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-ultra-5-250k-plus-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core Ultra 5 250K Plus",
+   "opendb_name": "Intel Core Ultra 5 250K Plus"
+  },
+  "a0415d5e-2c30-4133-873e-92a5f37ae9da": {
+   "category": "cpu",
+   "price": 23880,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-ultra-5-250kf-plus-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core Ultra 5 250KF Plus",
+   "opendb_name": "Intel Core Ultra 5 250KF Plus"
+  },
+  "4d8d9d6b-723c-40ee-b1e9-e6665c58ae75": {
+   "category": "cpu",
+   "price": 32427,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-ultra-7-265k-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core Ultra 7 265K",
+   "opendb_name": "Intel Core Ultra 7 265K"
+  },
+  "f5b522d1-aeea-4809-ab0b-b57aec6ba58e": {
+   "category": "cpu",
+   "price": 31053,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-ultra-7-265kf-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core Ultra 7 265KF",
+   "opendb_name": "Intel Core Ultra 7 265KF"
+  },
+  "9b2f142a-6a8f-46bd-a0aa-4b842a20fa18": {
+   "category": "cpu",
+   "price": 37839,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-ultra-7-270k-plus-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core Ultra 7 270K Plus",
+   "opendb_name": "Intel Core Ultra 7 270K Plus"
+  },
+  "d71a770f-6ff6-4174-97c8-d7995a70e339": {
+   "category": "cpu",
+   "price": 63351,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-ultra-9-285-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core Ultra 9 285",
+   "opendb_name": "Intel Core Ultra 9 285"
+  },
+  "e2cf2532-8c57-4ec2-96fb-4aaa846c8ca6": {
+   "category": "cpu",
+   "price": 54203,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-ultra-9-285k-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core Ultra 9 285K",
+   "opendb_name": "Intel Core Ultra 9 285K"
+  },
+  "63e78ef0-3723-44e2-b64d-ae7ef297cc46": {
+   "category": "cpu",
+   "price": 12670,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i3-12100-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i3 12100",
+   "opendb_name": "Intel Core i3 12100"
+  },
+  "11c8a8b2-048a-4492-ba06-f2b5c8c1de60": {
+   "category": "cpu",
+   "price": 10823,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i3-12100f-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i3 12100F",
+   "opendb_name": "Intel Core i3 12100F"
+  },
+  "e16a10af-3e6e-4d60-8f7b-96f054281fa6": {
+   "category": "cpu",
+   "price": 11210,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i3-13100f-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i3 13100F",
+   "opendb_name": "Intel Core i3 13100F"
+  },
+  "ff4b4766-4f58-4c17-915e-9881c50ed032": {
+   "category": "cpu",
+   "price": 16622,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i5-12400-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i5 12400",
+   "opendb_name": "Intel Core i5 12400"
+  },
+  "19fbd8f2-a226-4b83-9e5d-683db638d337": {
+   "category": "cpu",
+   "price": 13272,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i5-12400f-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i5 12400F",
+   "opendb_name": "Intel Core i5 12400F"
+  },
+  "34711b7b-a952-4b0d-a251-3774b3406e3d": {
+   "category": "cpu",
+   "price": 36593,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i5-12500-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i5 12500",
+   "opendb_name": "Intel Core i5 12500"
+  },
+  "c14d84a3-7c13-4611-a367-7e034693266f": {
+   "category": "cpu",
+   "price": 23408,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i5-12600k-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i5 12600K",
+   "opendb_name": "Intel Core i5 12600K"
+  },
+  "0800f2cd-ce39-4a64-b400-5d1e5d26e7cd": {
+   "category": "cpu",
+   "price": 18254,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i5-12600kf-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i5 12600KF",
+   "opendb_name": "Intel Core i5 12600KF"
+  },
+  "b20e3cca-2a76-407d-9a2b-a8d191215899": {
+   "category": "cpu",
+   "price": 18211,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i5-13400-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i5 13400",
+   "opendb_name": "Intel Core i5 13400"
+  },
+  "22546c6c-9af1-4646-a9af-0ede3444c6b7": {
+   "category": "cpu",
+   "price": 16106,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i5-13400f-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i5 13400F",
+   "opendb_name": "Intel Core i5 13400F"
+  },
+  "af402682-92b0-4c17-9228-19b9b5c6dcdd": {
+   "category": "cpu",
+   "price": 17438,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i5-14400-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i5 14400",
+   "opendb_name": "Intel Core i5 14400"
+  },
+  "0240f7db-68e5-4aac-9438-41d2f12ec15a": {
+   "category": "cpu",
+   "price": 15419,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i5-14400f-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i5 14400F",
+   "opendb_name": "Intel Core i5 14400F"
+  },
+  "61524df0-3c26-49c3-b7db-b056ad3d3028": {
+   "category": "cpu",
+   "price": 26887,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i5-14600k-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i5 14600K",
+   "opendb_name": "Intel Core i5 14600K"
+  },
+  "54157058-0ff5-4208-9466-5ce1e985ca7a": {
+   "category": "cpu",
+   "price": 27703,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i5-14600kf-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i5 14600KF",
+   "opendb_name": "Intel Core i5 14600KF"
+  },
+  "868feebe-9c5d-47c2-b0e9-4aa78708b574": {
+   "category": "cpu",
+   "price": 31525,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i7-12700-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i7 12700",
+   "opendb_name": "Intel Core i7 12700"
+  },
+  "82e101d8-9816-4a6e-9d5a-7090e6933eea": {
+   "category": "cpu",
+   "price": 30108,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i7-12700f-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i7 12700F",
+   "opendb_name": "Intel Core i7 12700F"
+  },
+  "41a8238b-049f-46db-a304-0c8ece1a8d73": {
+   "category": "cpu",
+   "price": 31525,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i7-12700k-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i7 12700K",
+   "opendb_name": "Intel Core i7 12700K"
+  },
+  "ef051311-c91d-425d-a91c-585ea31b63fd": {
+   "category": "cpu",
+   "price": 27273,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i7-12700kf-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i7 12700KF",
+   "opendb_name": "Intel Core i7 12700KF"
+  },
+  "ebb0e539-2265-4e3f-bb05-960429116b4b": {
+   "category": "cpu",
+   "price": 31783,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i7-13700f-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i7 13700F",
+   "opendb_name": "Intel Core i7 13700F"
+  },
+  "28155df9-8c91-4150-8786-96b8c54c309c": {
+   "category": "cpu",
+   "price": 46858,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i7-13700k-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i7 13700K",
+   "opendb_name": "Intel Core i7 13700K"
+  },
+  "4c755ff5-c35b-433b-a2fb-66e65d2ac68e": {
+   "category": "cpu",
+   "price": 37796,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i7-14700-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i7 14700",
+   "opendb_name": "Intel Core i7 14700"
+  },
+  "c2900762-11b6-49bc-a728-566b56db3638": {
+   "category": "cpu",
+   "price": 35606,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i7-14700f-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i7 14700F",
+   "opendb_name": "Intel Core i7 14700F"
+  },
+  "622e7110-ebf4-4040-93f6-5b37e82ff02e": {
+   "category": "cpu",
+   "price": 41704,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i7-14700k-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i7 14700K",
+   "opendb_name": "Intel Core i7 14700K"
+  },
+  "402c2508-a75c-4f4d-9d09-778349ae72bb": {
+   "category": "cpu",
+   "price": 39686,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i7-14700kf-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i7 14700KF",
+   "opendb_name": "Intel Core i7 14700KF"
+  },
+  "a0535313-5457-4b3a-8ff3-a7550e458406": {
+   "category": "cpu",
+   "price": 41318,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i9-12900k-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i9 12900K",
+   "opendb_name": "Intel Core i9 12900K"
+  },
+  "310fc3af-a1f1-4923-8f2f-5f835020fac1": {
+   "category": "cpu",
+   "price": 43380,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i9-13900kf-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i9 13900KF",
+   "opendb_name": "Intel Core i9 13900KF"
+  },
+  "163d1e0a-ea5a-45d7-8c43-eaff7e78107b": {
+   "category": "cpu",
+   "price": 54632,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i9-14900-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i9 14900",
+   "opendb_name": "Intel Core i9 14900"
+  },
+  "e80823a0-6dd5-47d0-b69b-852e92acf964": {
+   "category": "cpu",
+   "price": 53258,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i9-14900k-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i9 14900K",
+   "opendb_name": "Intel Core i9-14900K"
+  },
+  "536e31d4-f1a4-4936-897a-8866bcfb01e6": {
+   "category": "cpu",
+   "price": 48061,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/processor-intel-core-i9-14900kf-oem/",
+   "date": "2026-12-05",
+   "store_name": "Intel Core i9 14900KF",
+   "opendb_name": "Intel Core i9-14900KF"
+  },
+  "c455db13-cfcf-4131-bd37-77394f20084e": {
+   "category": "gpu",
+   "price": 114891,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/videokarta-asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc/",
+   "date": "2026-12-05",
+   "store_name": "ASRock RX 9060 XT Challenger 16GB OC",
+   "opendb_name": "ASRock AMD Radeon RX 9060 XT Challenger 16GB OC"
+  },
+  "71f5e6de-05c0-4673-a76a-e56a92f28d65": {
+   "category": "gpu",
+   "price": 249232,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/videokarta-asus-nvidia-geforce-rtx-5070-ti-16gb-prime-rtx5070ti-o16g/",
+   "date": "2026-12-05",
+   "store_name": "ASUS PRIME RTX 5070 Ti OC",
+   "opendb_name": "ASUS PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC Edition"
+  },
+  "d376adb0-99d5-46fc-8353-b359ce20ba78": {
+   "category": "gpu",
+   "price": 332590,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/videokarta-asus-nvidia-geforce-rtx-5080-16gb-proart-rtx5080-o16g/",
+   "date": "2026-12-05",
+   "store_name": "ASUS ProArt RTX 5080 OC",
+   "opendb_name": "ASUS ProArt GeForce RTX 5080 16GB GDDR7 OC Edition"
+  },
+  "daf3c80e-9368-440e-a309-a7cde364a84b": {
+   "category": "gpu",
+   "price": 366396,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/videokarta-asus-nvidia-geforce-rtx-5080-16gb-rog-astral-rtx5080-o16g-gaming/",
+   "date": "2026-12-05",
+   "store_name": "ASUS ROG Astral RTX 5080 OC",
+   "opendb_name": "Asus ROG Astral OC GeForce RTX 5080 16 GB GDDR7"
+  },
+  "fc6eeb41-80fe-4c1b-8a5e-c535337bb9fb": {
+   "category": "gpu",
+   "price": 317855,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/videokarta-asus-nvidia-geforce-rtx-5080-16gb-tuf-rtx5080-o16g-gaming/",
+   "date": "2026-12-05",
+   "store_name": "ASUS TUF RTX 5080 OC",
+   "opendb_name": "Asus TUF GAMING OC Edition GeForce RTX 5080 16 GB"
+  },
+  "ea73b464-ac14-41d5-aca4-2b1e576e1bbc": {
+   "category": "gpu",
+   "price": 71233,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/videokarta-gigabyte-nvidia-geforce-rtx-5060-8gb-gv-n5060oc-8gl-1-0/",
+   "date": "2026-12-05",
+   "store_name": "Gigabyte RTX 5060 OC Low Profile",
+   "opendb_name": "GIGABYTE GeForce RTX 5060 OC Low Profile 8G GDDR7"
+  },
+  "bae0e6c1-bedc-4bae-ae25-0951e43cfe0b": {
+   "category": "gpu",
+   "price": 216226,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/videokarta-gigabyte-nvidia-geforce-rtx-5070-ti-16gb-gv-n507tgaming-oc-16gd-1-0/",
+   "date": "2026-12-05",
+   "store_name": "Gigabyte RTX 5070 Ti GAMING OC",
+   "opendb_name": "GIGABYTE GeForce RTX 5070 Ti GAMING OC 16G"
+  },
+  "c8beb2d1-0917-4057-8aa0-26024e48df6d": {
+   "category": "gpu",
+   "price": 134888,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/videokarta-gigabyte-amd-radeon-rx-9070-xt-16gb-gv-r9070xtgaming-oc-16gd/",
+   "date": "2026-12-05",
+   "store_name": "Gigabyte RX 9070 XT GAMING OC",
+   "opendb_name": "Gigabyte Radeon RX 9070 XT GAMING OC 16G GDDR6"
+  },
+  "9f95bf73-aeeb-407d-8f87-62ff72f9c027": {
+   "category": "gpu",
+   "price": 71233,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/videokarta-msi-nvidia-geforce-rtx-5060-8g-inspire-itx-oc/",
+   "date": "2026-12-05",
+   "store_name": "MSI RTX 5060 8G INSPIRE ITX OC",
+   "opendb_name": "MSI GeForce RTX 5060 8G INSPIRE ITX OC GDDR7"
+  },
+  "c67069d0-2b4d-4f2e-9c4f-68acada1ca30": {
+   "category": "gpu",
+   "price": 120743,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/videokarta-msi-nvidia-geforce-rtx-5060-ti-16g-shadow-2x-oc-plus/",
+   "date": "2026-12-05",
+   "store_name": "MSI RTX 5060 Ti 16G SHADOW 2X OC PLUS",
+   "opendb_name": "MSI GeForce RTX 5060 Ti 16G SHADOW 2X OC PLUS GDDR7"
+  },
+  "00aa8a90-e101-4068-889c-98e6957fb178": {
+   "category": "gpu",
+   "price": 138467,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/videokarta-msi-nvidia-geforce-rtx-5070-12g-shadow-2x-oc/",
+   "date": "2026-12-05",
+   "store_name": "MSI RTX 5070 12G SHADOW 2X OC",
+   "opendb_name": "MSI GeForce RTX 5070 12G SHADOW 2X OC GDDR7"
+  },
+  "a4381fce-f845-45f7-b51d-c6d493c30c1d": {
+   "category": "gpu",
+   "price": 170926,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/videokarta-palit-nvidia-geforce-rtx-5070-gamingpro-s-oc-12gb-ne75070t19k9-gb2050u/",
+   "date": "2026-12-05",
+   "store_name": "Palit RTX 5070 GamingPro-S OC",
+   "opendb_name": "Palit GeForce RTX 5070 GamingPro-S OC"
+  },
+  "966d7f22-0d01-41ac-b685-d50d1d9072de": {
+   "category": "gpu",
+   "price": 72117,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/videokarta-palit-nvidia-geforce-rtx-5060-infinity-2-oc-v1-8gb-ne75060v19p1-gb2051l/",
+   "date": "2026-12-05",
+   "store_name": "Palit RTX 5060 Infinity 2 OC",
+   "opendb_name": "Palit GeForce RTX™ 5060 Infinity 2 OC"
+  },
+  "eb69638a-40e5-4e10-b550-e6780e11ec32": {
+   "category": "motherboard",
+   "price": 10912,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asrock-b550m-pro4/",
+   "date": "2026-12-05",
+   "store_name": "ASRock B550M Pro4",
+   "opendb_name": "ASRock B550M Pro4 AM4 DDR4 Micro ATX"
+  },
+  "3190abcf-4bf4-4ae4-b06d-0c29dd1d8120": {
+   "category": "motherboard",
+   "price": 5789,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-prime-a520m-k/",
+   "date": "2026-12-05",
+   "store_name": "ASUS Prime A520M-K",
+   "opendb_name": "ASUS AMD A520 PRIME A520M-K AM4 DDR4 Micro ATX"
+  },
+  "808dd422-e5bc-4138-a0ae-f82fd19b1048": {
+   "category": "motherboard",
+   "price": 11370,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-prime-b550-plus/",
+   "date": "2026-12-05",
+   "store_name": "ASUS Prime B550-Plus",
+   "opendb_name": "ASUS PRIME B550-PLUS AM4 ATX"
+  },
+  "39abfe36-9ead-4db7-bf8d-8960f6c7250e": {
+   "category": "motherboard",
+   "price": 10288,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-prime-b550m-a/",
+   "date": "2026-12-05",
+   "store_name": "ASUS Prime B550M-A",
+   "opendb_name": "ASUS PRIME B550M-A AM4 DDR4 mATX"
+  },
+  "4a13a1c0-15ed-46a9-9a60-6b88699bfde5": {
+   "category": "motherboard",
+   "price": 9038,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-prime-b550m-k/",
+   "date": "2026-12-05",
+   "store_name": "ASUS Prime B550M-K",
+   "opendb_name": "ASUS PRIME B550M-K"
+  },
+  "f439ad5f-9326-46b2-8905-9efa1e80bdae": {
+   "category": "motherboard",
+   "price": 8871,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-prime-b550m-k-argb/",
+   "date": "2026-12-05",
+   "store_name": "ASUS Prime B550M-K ARGB",
+   "opendb_name": "ASUS PRIME B550M-K ARGB"
+  },
+  "e3b1fceb-32d7-43f3-83c1-2c0156bd6c61": {
+   "category": "motherboard",
+   "price": 9538,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-prime-b650m-k/",
+   "date": "2026-12-05",
+   "store_name": "ASUS Prime B650M-K",
+   "opendb_name": "ASUS PRIME B650M-K"
+  },
+  "7dd67ac0-df01-4c9a-83e8-dacabc3c1ef4": {
+   "category": "motherboard",
+   "price": 28697,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-prime-x870-p/",
+   "date": "2026-12-05",
+   "store_name": "ASUS Prime X870-P",
+   "opendb_name": "ASUS PRIME X870-P"
+  },
+  "d3c50205-17dc-4e5d-90d1-e1ebd8898543": {
+   "category": "motherboard",
+   "price": 20450,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-rog-strix-b550-a-gaming/",
+   "date": "2026-12-05",
+   "store_name": "ASUS ROG Strix B550-A Gaming",
+   "opendb_name": "ASUS ROG STRIX B550-A GAMING AM4 DDR4 ATX"
+  },
+  "5f4c5834-24f9-490c-bc2e-bb16cf417c9c": {
+   "category": "motherboard",
+   "price": 38235,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-rog-strix-b850-e-gaming-wifi/",
+   "date": "2026-12-05",
+   "store_name": "ASUS ROG Strix B850-E Gaming WiFi",
+   "opendb_name": "ASUS ROG STRIX B850-E GAMING WIFI"
+  },
+  "0eb293d4-4eeb-4111-adf7-7fa3d83dac92": {
+   "category": "motherboard",
+   "price": 47689,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-rog-strix-x870-f-gaming-wifi/",
+   "date": "2026-12-05",
+   "store_name": "ASUS ROG Strix X870-F Gaming WiFi",
+   "opendb_name": "ASUS ROG STRIX X870-F GAMING WIFI"
+  },
+  "1f27a31a-be45-440a-91cd-992a7203c518": {
+   "category": "motherboard",
+   "price": 60684,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-rog-strix-x870e-e-gaming-wifi/",
+   "date": "2026-12-05",
+   "store_name": "ASUS ROG Strix X870E-E Gaming WiFi",
+   "opendb_name": "ASUS ROG STRIX X870E-E GAMING WIFI"
+  },
+  "5cd1f8dc-b0e4-4f49-b97e-ff2d3a826957": {
+   "category": "motherboard",
+   "price": 60684,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-rog-strix-x870e-e-gaming-wifi/",
+   "date": "2026-12-05",
+   "store_name": "ASUS ROG Strix X870E-E Gaming WiFi",
+   "opendb_name": "ASUS ROG STRIX X870E-E GAMING WIFI"
+  },
+  "762b328c-a41f-4ac2-805a-6e01e77410b4": {
+   "category": "motherboard",
+   "price": 18159,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-tuf-gaming-b550-plus-wifi-ii/",
+   "date": "2026-12-05",
+   "store_name": "ASUS TUF Gaming B550-Plus WiFi II",
+   "opendb_name": "ASUS TUF GAMING B550-PLUS WIFI II AM4 DDR4 ATX"
+  },
+  "320488a7-b309-490d-80da-235d999eff79": {
+   "category": "motherboard",
+   "price": 15994,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-tuf-gaming-b550m-plus/",
+   "date": "2026-12-05",
+   "store_name": "ASUS TUF Gaming B550M-Plus",
+   "opendb_name": "ASUS TUF GAMING B550M-PLUS"
+  },
+  "5e60ab94-d44f-4354-aa6f-6947863cd8bd": {
+   "category": "motherboard",
+   "price": 22908,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-tuf-gaming-b850-plus-wifi/",
+   "date": "2026-12-05",
+   "store_name": "ASUS TUF Gaming B850-Plus WiFi",
+   "opendb_name": "ASUS TUF GAMING B850-PLUS WIFI"
+  },
+  "6993f214-44d2-4700-abeb-a9001cf15252": {
+   "category": "motherboard",
+   "price": 34153,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-rog-strix-x570-i-gaming/",
+   "date": "2026-12-05",
+   "store_name": "ASUS ROG Strix X570-I Gaming",
+   "opendb_name": "ASUS X570 ROG STRIX X570-I GAMING DDR4 MINI ITX"
+  },
+  "dead55e8-c9c8-4a91-a9e4-a399cb22cbea": {
+   "category": "motherboard",
+   "price": 5789,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-prime-a520m-r/",
+   "date": "2026-12-05",
+   "store_name": "ASUS Prime A520M-R",
+   "opendb_name": "Asus A520 PRIME A520M-R DDR4 Micro ATX"
+  },
+  "de54212b-ea18-410d-8c10-8323fb182731": {
+   "category": "motherboard",
+   "price": 12203,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-tuf-gaming-b450-plus-ii/",
+   "date": "2026-12-05",
+   "store_name": "ASUS TUF Gaming B450-Plus II",
+   "opendb_name": "Asus B450 TUF GAMING PLUS II DDR4 ATX"
+  },
+  "7b688013-3fa7-4fcd-9809-04fe664fde3b": {
+   "category": "motherboard",
+   "price": 68722,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-rog-crosshair-x870e-hero/",
+   "date": "2026-12-05",
+   "store_name": "ASUS ROG Crosshair X870E Hero",
+   "opendb_name": "Asus ROG CROSSHAIR X870E HERO WIFI DDR5 ATX"
+  },
+  "7b6e1a53-b66d-4e19-b414-239ecc42ec1a": {
+   "category": "motherboard",
+   "price": 20908,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-rog-strix-b550-f-gaming-wifi-ii/",
+   "date": "2026-12-05",
+   "store_name": "ASUS ROG Strix B550-F Gaming WiFi II",
+   "opendb_name": "Asus ROG STRIX B550-F GAMING WIFI II"
+  },
+  "f241c390-2b35-4916-82fe-dde384574031": {
+   "category": "motherboard",
+   "price": 36694,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-tuf-gaming-x870-plus-wifi/",
+   "date": "2026-12-05",
+   "store_name": "ASUS TUF Gaming X870-Plus WiFi",
+   "opendb_name": "Asus TUF GAMING X870 PLUS WIFI AM5 DDR5 ATX"
+  },
+  "559dd16f-e58d-4214-bc52-df59fd890ded": {
+   "category": "motherboard",
+   "price": 54978,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-asus-proart-x870e-creator-wifi/",
+   "date": "2026-12-05",
+   "store_name": "ASUS ProArt X870E-Creator WiFi",
+   "opendb_name": "Asus X870E ProArt CREATOR WIFI AM5 DDR5 ATX"
+  },
+  "b90a04b3-ee24-439e-91aa-167bc902670b": {
+   "category": "motherboard",
+   "price": 15410,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-gigabyte-b550-aorus-elite-v2/",
+   "date": "2026-12-05",
+   "store_name": "GigaByte B550 Aorus Elite V2",
+   "opendb_name": "GIGABYTE B550 AORUS ELITE V2 AM4 DDR4 ATX"
+  },
+  "7e9ba390-1085-4f21-8d7d-acc454875af2": {
+   "category": "motherboard",
+   "price": 6331,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-gigabyte-a520m-ds3h-v2/",
+   "date": "2026-12-05",
+   "store_name": "GigaByte A520M DS3H V2",
+   "opendb_name": "Gigabyte A520M DS3H V2 DDR4 Micro ATX"
+  },
+  "b7de6d33-c41a-4327-b0fa-1209541e0e2b": {
+   "category": "motherboard",
+   "price": 9996,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-gigabyte-b550-eagle/",
+   "date": "2026-12-05",
+   "store_name": "GigaByte B550 Eagle",
+   "opendb_name": "Gigabyte B550 EAGLE AM4 DDR4 ATX"
+  },
+  "219d0e8f-7b93-4c1e-9034-aba66a54e4dc": {
+   "category": "motherboard",
+   "price": 10371,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-gigabyte-b550-gaming-x-v2/",
+   "date": "2026-12-05",
+   "store_name": "GigaByte B550 Gaming X V2",
+   "opendb_name": "Gigabyte B550 GAMING X V2 DDR4 ATX"
+  },
+  "53041278-b67f-4b54-a06e-d8a5b637b19f": {
+   "category": "motherboard",
+   "price": 11079,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-gigabyte-b550m-aorus-elite/",
+   "date": "2026-12-05",
+   "store_name": "GigaByte B550M Aorus Elite",
+   "opendb_name": "Gigabyte B550M AORUS ELITE (rev.1.3)"
+  },
+  "5da5abf8-8423-4d00-9ad0-fbcdfa3e79bc": {
+   "category": "motherboard",
+   "price": 9371,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-gigabyte-b550m-ds3h-r2/",
+   "date": "2026-12-05",
+   "store_name": "GigaByte B550M DS3H R2",
+   "opendb_name": "Gigabyte B550M DS3H R2 AM4 DDR4 Micro ATX"
+  },
+  "cbed70e6-dd42-480d-9385-cee4b9c05fd0": {
+   "category": "motherboard",
+   "price": 8038,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-gigabyte-b550m-k/",
+   "date": "2026-12-05",
+   "store_name": "GigaByte B550M K",
+   "opendb_name": "Gigabyte B550M K AM4 DDR4 Micro ATX"
+  },
+  "9847a0cb-bdfd-49a7-ad03-03d8320166f0": {
+   "category": "motherboard",
+   "price": 12203,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-gigabyte-b650m-d3hp-ax/",
+   "date": "2026-12-05",
+   "store_name": "Gigabyte B650M D3HP AX",
+   "opendb_name": "Gigabyte B650M D3HP AX AM5 DDR5 Micro ATX"
+  },
+  "3e8a49cf-2203-4ee7-89f8-a8a8386f7fb3": {
+   "category": "motherboard",
+   "price": 24532,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-gigabyte-b850-aorus-elite-wifi7-ice/",
+   "date": "2026-12-05",
+   "store_name": "Gigabyte B850 Aorus Elite WIFI7 ICE",
+   "opendb_name": "Gigabyte B850 AORUS ELITE WIFI7 ICE DDR5 ATX"
+  },
+  "e93007a9-8364-4b25-95d1-7846e923580b": {
+   "category": "motherboard",
+   "price": 13869,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-gigabyte-b850m-d3hp/",
+   "date": "2026-12-05",
+   "store_name": "Gigabyte B850M D3HP",
+   "opendb_name": "Gigabyte B850M D3HP AM5 DDR5 Micro ATX"
+  },
+  "839bb41a-b642-442e-abf9-d9a00eb9f7ec": {
+   "category": "motherboard",
+   "price": 15327,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-gigabyte-b850m-force/",
+   "date": "2026-12-05",
+   "store_name": "Gigabyte B850M Force",
+   "opendb_name": "Gigabyte B850M FORCE AM5 DDR5 Micro ATX"
+  },
+  "53b2330a-bf69-4ce9-8d3b-aabcfd07218c": {
+   "category": "motherboard",
+   "price": 13953,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-gigabyte-b850m-force-wifi6e/",
+   "date": "2026-12-05",
+   "store_name": "Gigabyte B850M Force WIFI6E",
+   "opendb_name": "Gigabyte B850M FORCE WIFI6E AM5 DDR5 Micro ATX"
+  },
+  "4908ca77-5a92-4784-8632-249ef7302173": {
+   "category": "motherboard",
+   "price": 29655,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-gigabyte-x870-aorus-elite-wifi7/",
+   "date": "2026-12-05",
+   "store_name": "Gigabyte X870 Aorus Elite WIFI7",
+   "opendb_name": "Gigabyte X870 AORUS ELITE WIFI7 AM5 DDR5 ATX"
+  },
+  "c723ce2c-0244-4691-bdf7-b35d009a5d14": {
+   "category": "motherboard",
+   "price": 24907,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-gigabyte-x870-gaming-x-wifi7/",
+   "date": "2026-12-05",
+   "store_name": "Gigabyte X870 Gaming X WIFI7",
+   "opendb_name": "Gigabyte X870 GAMING X WIFI7 AM5 DDR5 ATX"
+  },
+  "dc9a038e-50b1-4786-8897-779d81880bc7": {
+   "category": "motherboard",
+   "price": 4165,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-msi-a520m-a-pro/",
+   "date": "2026-12-05",
+   "store_name": "MSI A520M-A Pro",
+   "opendb_name": "MSI A520M-A PRO DDR4 Micro ATX"
+  },
+  "aab6da00-a3f4-48e5-bebf-ebc3181ac91f": {
+   "category": "motherboard",
+   "price": 4165,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-msi-a520m-a-pro/",
+   "date": "2026-12-05",
+   "store_name": "MSI A520M-A Pro",
+   "opendb_name": "MSI A520M-A PRO Micro ATX AM4"
+  },
+  "01c7e802-799d-4ed2-87b4-08b8e572fe52": {
+   "category": "motherboard",
+   "price": 12620,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-msi-b550-a-pro/",
+   "date": "2026-12-05",
+   "store_name": "MSI B550-A Pro",
+   "opendb_name": "MSI B550-A PRO (CEC)"
+  },
+  "4b3e292e-4a0d-4261-85d4-5fb64e0af75e": {
+   "category": "motherboard",
+   "price": 12620,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-msi-b550-a-pro/",
+   "date": "2026-12-05",
+   "store_name": "MSI B550-A Pro",
+   "opendb_name": "MSI B550-A PRO AM4 DDR4 ATX"
+  },
+  "a03ae0c0-7920-447c-855d-16b40d52270c": {
+   "category": "motherboard",
+   "price": 15077,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-msi-pro-b650-s-wifi/",
+   "date": "2026-12-05",
+   "store_name": "MSI Pro B650-S WiFi",
+   "opendb_name": "MSI B650 PRO-S WIFI AM5 DDR5 ATX"
+  },
+  "72179621-b156-4aaf-a070-d0ca8360d17d": {
+   "category": "motherboard",
+   "price": 13661,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-msi-b840-gaming-plus-wifi/",
+   "date": "2026-12-05",
+   "store_name": "MSI B840 Gaming Plus WiFi",
+   "opendb_name": "MSI B840 GAMING PLUS WIFI AM5 DDR5 ATX"
+  },
+  "b6abf5f9-b567-4556-9bc5-682292c97883": {
+   "category": "motherboard",
+   "price": 17201,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-msi-b850-gaming-plus-wifi6e/",
+   "date": "2026-12-05",
+   "store_name": "MSI B850 Gaming Plus WiFi6E",
+   "opendb_name": "MSI B850 GAMING PLUS WIFI6E AM5 DDR5 ATX"
+  },
+  "91f4a046-1319-4c62-931d-37487db3dc27": {
+   "category": "motherboard",
+   "price": 34694,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-msi-mpg-b850-edge-ti-wifi/",
+   "date": "2026-12-05",
+   "store_name": "MSI MPG B850 Edge Ti WiFi",
+   "opendb_name": "MSI B850 MPG EDGE TI WIFI AM5 DDR5 ATX"
+  },
+  "265100d3-3431-4719-ba34-c163ae796cc2": {
+   "category": "motherboard",
+   "price": 26156,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-msi-mag-b850-tomahawk-wifi/",
+   "date": "2026-12-05",
+   "store_name": "MSI MAG B850 Tomahawk WIFI",
+   "opendb_name": "MSI MAG B850 TOMAHAWK WIFI"
+  },
+  "a92ab6e3-574d-40dd-a6ae-10f491e7e693": {
+   "category": "motherboard",
+   "price": 54645,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/materinskaya-plata-msi-mpg-x870e-carbon-wifi/",
+   "date": "2026-12-05",
+   "store_name": "MSI MPG X870E Carbon WiFi",
+   "opendb_name": "MSI MPG X870E CARBON WIFI"
+  },
+  "71a4d390-f819-4935-ae5e-7ee26a90b27d": {
+   "category": "psu",
+   "price": 6179,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/blok-pitaniya-deepcool-750w-pl750/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool PL750D 750W",
+   "opendb_name": "750W DeepCool PL750D 80 Plus Bronze PSU"
+  },
+  "d3ade2c0-6436-45a2-819a-890461737326": {
+   "category": "psu",
+   "price": 2846,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/blok-pitaniya-deepcool-350w-pf350/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool PF350 350W",
+   "opendb_name": "Deepcool PF350 Black 230V ATX 350W Non-Modular 80+ Certified"
+  },
+  "fc3c427f-7349-4743-aa39-3e4771dc5bb7": {
+   "category": "psu",
+   "price": 2886,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/blok-pitaniya-deepcool-400w-pf400/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool PF400 400W",
+   "opendb_name": "Deepcool PF400 Black 230V ATX 400W Non-Modular 80+ Certified"
+  },
+  "b1cc596d-5cf5-45a1-9d85-fc46e22f6e6e": {
+   "category": "psu",
+   "price": 3171,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/blok-pitaniya-deepcool-450w-pf450/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool PF450 450W",
+   "opendb_name": "Deepcool PF450 Black 230V ATX 450W Non-Modular 80+"
+  },
+  "2fa3007a-446b-4cf7-a0e0-fbe3f1f34678": {
+   "category": "psu",
+   "price": 3455,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/blok-pitaniya-deepcool-500w-pf500/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool PF500 500W",
+   "opendb_name": "Deepcool PF500 230V Black ATX 500W Non-Modular 80+ Certified"
+  },
+  "8082c5e1-babb-4d8f-9388-c2c7fc0f2102": {
+   "category": "psu",
+   "price": 3537,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/blok-pitaniya-deepcool-550w-pf550/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool PF550 550W",
+   "opendb_name": "Deepcool PF550 Black 230V 550W Non-Modular 80+ Certified"
+  },
+  "a4930301-0e34-4a59-9dc4-d9b74764a399": {
+   "category": "psu",
+   "price": 3821,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/blok-pitaniya-deepcool-600w-pf600/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool PF600 600W",
+   "opendb_name": "Deepcool PF600 Black 230V ATX 600W Non-Modular 80+ Certified"
+  },
+  "004c110f-4e42-4037-b095-de793ee31610": {
+   "category": "psu",
+   "price": 4187,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/blok-pitaniya-deepcool-650w-pf650/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool PF650 650W",
+   "opendb_name": "Deepcool PF650 Black 230V ATX 650W Non-Modular 80+ Certified"
+  },
+  "f0e5c813-acc3-425a-839d-7aa350343850": {
+   "category": "psu",
+   "price": 4431,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/blok-pitaniya-deepcool-700w-pf700/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool PF700 700W",
+   "opendb_name": "Deepcool PF700 Black 230V ATX 700W Non-Modular 80+ Certified"
+  },
+  "ba0e4047-b88a-42a6-8cbd-e6a50cb9cc2c": {
+   "category": "psu",
+   "price": 4553,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/blok-pitaniya-deepcool-750w-pf750/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool PF750 750W",
+   "opendb_name": "Deepcool PF750 Black 230V ATX 750W Non-Modular 80+"
+  },
+  "695d6787-eca0-4ac3-8164-b2974a4f7ef0": {
+   "category": "psu",
+   "price": 6423,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/blok-pitaniya-deepcool-700w-pk700d/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool PK700D 700W",
+   "opendb_name": "Deepcool PK700D Black 700W Non-Modular 80+ Bronze Certified ATX"
+  },
+  "894f9bb1-d9c0-4ff6-982d-984599f4d123": {
+   "category": "psu",
+   "price": 6179,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/blok-pitaniya-deepcool-750w-pl750/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool PL750D 750W",
+   "opendb_name": "Deepcool PL750D Black 750W Non-Modular 80+ Bronze Certified"
+  },
+  "62d615ea-75ca-4232-8dee-279ea88abc60": {
+   "category": "psu",
+   "price": 8618,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/blok-pitaniya-deepcool-650w-pn650m/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool PN650M 650W",
+   "opendb_name": "Deepcool PN650M ATX 650W Fully Modular 80+ Gold Certified"
+  },
+  "768bee4c-cc08-4068-ab0d-dfb9fbbce17c": {
+   "category": "psu",
+   "price": 7683,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/blok-pitaniya-deepcool-750w-pn750d-gamerstorm-r-pn750d-fc0b-wgeu-v2/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool PN750D 750W",
+   "opendb_name": "Deepcool PN750D Black ATX 750W Non-Modular 80+ Gold Certified"
+  },
+  "597f41a1-3f42-425d-90b2-084afb837273": {
+   "category": "psu",
+   "price": 9106,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/blok-pitaniya-deepcool-750w-pn750m-v2-gen-5/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool PN750M 750W",
+   "opendb_name": "Deepcool PN750M ATX 750W Fully Modular 80+ Gold Certified"
+  },
+  "4fc09dac-7be9-438c-af25-13a41d6a364e": {
+   "category": "psu",
+   "price": 9065,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/blok-pitaniya-deepcool-850w-pn850d-gamerstorm/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool PN850D 850W",
+   "opendb_name": "Deepcool PN850D Black 850W Non-Modular 80+ Gold Certified ATX"
+  },
+  "64b9c413-19b9-487f-ab50-7f633eb142f1": {
+   "category": "psu",
+   "price": 9959,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/blok-pitaniya-deepcool-850w-pn850m/",
+   "date": "2026-12-05",
+   "store_name": "Deepcool PN850M 850W",
+   "opendb_name": "Deepcool PN850M 850W Fully Modular 80+ Gold Certified"
+  },
+  "17b68d64-6eb1-4b38-b35a-3fc33a54613d": {
+   "category": "ram",
+   "price": 15788,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-adata-xpg-spectrix-d35g-rgb-ax4u32008g16a-dtbkd35g/",
+   "date": "2026-12-05",
+   "store_name": "ADATA XPG Spectrix D35G RGB DDR4-3200 16GB (2x8GB)",
+   "opendb_name": "ADATA XPG SPECTRIX D35G RGB Black DDR4-3200 CL16 16GB (2x8GB)"
+  },
+  "c7c35e8b-849f-447e-accf-381c7d5575a1": {
+   "category": "ram",
+   "price": 35069,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-kingston-fury-beast-kf552c40bb-16/",
+   "date": "2026-12-05",
+   "store_name": "Kingston FURY Beast DDR5-5200 CL40 16GB (1x16GB) KF552C40BB-16",
+   "opendb_name": "Kingston FURY Beast 16GB (1x16GB) DDR5 5200 CL40 Black"
+  },
+  "1693ade8-baa6-4635-86ec-ef3af308cbe4": {
+   "category": "ram",
+   "price": 24628,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-kingston-fury-beast-black-kf432c16bbk2-16/",
+   "date": "2026-12-05",
+   "store_name": "Kingston FURY Beast DDR4-3200 CL16 16GB (2x8GB) KF432C16BBK2/16",
+   "opendb_name": "Kingston FURY Beast 16GB (2x8GB) DDR4 3200 CL16 Black"
+  },
+  "33179b2b-f6ee-4591-bfe4-f8b9e5c1e6a5": {
+   "category": "ram",
+   "price": 32459,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-kingston-fury-beast-black-kf436c17bbk2-16/",
+   "date": "2026-12-05",
+   "store_name": "Kingston FURY Beast DDR4-3600 CL17 16GB (2x8GB) KF436C17BBK2/16",
+   "opendb_name": "Kingston FURY Beast Black DDR4-3600 CL17 16GB (2x8GB)"
+  },
+  "08a64465-db81-48e6-85c6-014997efb242": {
+   "category": "ram",
+   "price": 18734,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-kingston-fury-beast-kf552c40bb-8/",
+   "date": "2026-12-05",
+   "store_name": "Kingston FURY Beast DDR5-5200 CL40 8GB KF552C40BB-8",
+   "opendb_name": "Kingston FURY Beast Black DDR5-5200 CL40 8GB (1x8GB)"
+  },
+  "77c458cd-c20e-4a92-9194-d1a07f1c1753": {
+   "category": "ram",
+   "price": 34606,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-kingston-fury-beast-kf556c36bbe-16/",
+   "date": "2026-12-05",
+   "store_name": "Kingston FURY Beast DDR5-5600 CL36 16GB (1x16GB) KF556C36BBE-16",
+   "opendb_name": "Kingston FURY Beast Black DDR5-5600 CL36 16GB (1x16GB)"
+  },
+  "59ceb0dc-0b8b-4aa8-868f-e8d60ae8466d": {
+   "category": "ram",
+   "price": 68118,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-kingston-fury-beast-kf556c40bbk2-32/",
+   "date": "2026-12-05",
+   "store_name": "Kingston FURY Beast DDR5-5600 CL40 32GB (2x16GB) KF556C40BBK2-32",
+   "opendb_name": "Kingston FURY Beast Black DDR5-5600 CL40 32GB (2x16GB)"
+  },
+  "5b6f37a2-a243-40cc-81b3-b729a7f9b278": {
+   "category": "ram",
+   "price": 68118,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-kingston-fury-beast-kf556c40bbk2-32/",
+   "date": "2026-12-05",
+   "store_name": "Kingston FURY Beast DDR5-5600 CL40 32GB (2x16GB) KF556C40BBK2-32",
+   "opendb_name": "Kingston FURY Beast Black DDR5-5600 CL40 32GB (2x16GB)"
+  },
+  "b1998e13-edc0-420e-b3e9-75e309bd5ee3": {
+   "category": "ram",
+   "price": 25723,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-kingston-fury-beast-black-kf432c16bb2ak2-16/",
+   "date": "2026-12-05",
+   "store_name": "Kingston FURY Beast RGB DDR4-3200 CL16 16GB (2x8GB) KF432C16BB2AK2/16",
+   "opendb_name": "Kingston FURY Beast RGB Black DDR4-3200 CL16 16GB (2x8GB)"
+  },
+  "6c973b53-a2d7-48cb-90cf-011692ccd500": {
+   "category": "ram",
+   "price": 36501,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-kingston-fury-beast-rgb-kf436c17bb2ak2-16/",
+   "date": "2026-12-05",
+   "store_name": "Kingston FURY Beast RGB DDR4-3600 CL17 16GB (2x8GB) KF436C17BB2AK2/16",
+   "opendb_name": "Kingston FURY Beast RGB Black DDR4-3600 CL17 16GB (2x8GB)"
+  },
+  "6faefd32-7cef-4d00-b9c9-eb1fab25340b": {
+   "category": "ram",
+   "price": 36501,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-kingston-fury-beast-rgb-kf436c17bb2ak2-16/",
+   "date": "2026-12-05",
+   "store_name": "Kingston FURY Beast RGB DDR4-3600 CL17 16GB (2x8GB) KF436C17BB2AK2/16",
+   "opendb_name": "Kingston FURY Beast RGB Black DDR4-3600 CL17 16GB (2x8GB)"
+  },
+  "7a8c2a54-da48-4d6e-914d-82a6be1b866b": {
+   "category": "ram",
+   "price": 39321,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-kingston-fury-beast-rgb-kf556c40bbak2-16/",
+   "date": "2026-12-05",
+   "store_name": "Kingston FURY Beast RGB DDR5-5600 CL40 16GB (2x8GB) KF556C40BBAK2-16",
+   "opendb_name": "Kingston FURY Beast RGB Black DDR5-5600 CL40 16GB (2x8GB)"
+  },
+  "5797b339-df74-4607-810e-5cfebc3ec770": {
+   "category": "ram",
+   "price": 25723,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-kingston-fury-beast-black-kf432c16bb2ak2-16/",
+   "date": "2026-12-05",
+   "store_name": "Kingston FURY Beast RGB DDR4-3200 CL16 16GB (2x8GB) KF432C16BB2AK2/16",
+   "opendb_name": "Kingston FURY Beast RGB DDR4-3200 CL16 16GB (2x8GB)"
+  },
+  "44cb3d2f-e0c5-4d45-a674-1bea2cc667e1": {
+   "category": "ram",
+   "price": 62392,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-kingston-fury-beast-rgb-kf552c40bbak2-32/",
+   "date": "2026-12-05",
+   "store_name": "Kingston FURY Beast RGB DDR5-5200 CL40 32GB (2x16GB) KF552C40BBAK2-32",
+   "opendb_name": "Kingston FURY Beast RGB DDR5-5200 CL40 32GB (2x16GB)"
+  },
+  "1713b724-b8eb-4193-bfbc-96934d286e9f": {
+   "category": "ram",
+   "price": 62561,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-kingston-fury-beast-rgb-kf556c36bbeak2-32/",
+   "date": "2026-12-05",
+   "store_name": "Kingston FURY Beast RGB DDR5-5600 CL36 32GB (2x16GB) KF556C36BBEAK2-32",
+   "opendb_name": "Kingston FURY Beast RGB DDR5-5600 CL36 32GB (2x16GB)"
+  },
+  "36982782-f8d6-4299-a143-c440fff28b03": {
+   "category": "ram",
+   "price": 71654,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-kingston-fury-beast-white-rgb-kf560c36bwe2ak2-32/",
+   "date": "2026-12-05",
+   "store_name": "Kingston FURY Beast White RGB DDR5-6000 CL36 32GB (2x16GB) KF560C36BWE2AK2-32",
+   "opendb_name": "Kingston FURY Beast RGB White DDR5-6000 CL36 32GB (2x16GB)"
+  },
+  "03278174-479d-45ee-a6c2-61b6dd9bb6db": {
+   "category": "ram",
+   "price": 28712,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-kingston-fury-renegade-black-kf432c16rb2k2-16/",
+   "date": "2026-12-05",
+   "store_name": "Kingston FURY Renegade DDR4-3200 CL16 16GB (2x8GB) KF432C16RB2K2/16",
+   "opendb_name": "Kingston FURY Renegade Black DDR4-3200 CL16 16GB (2x8GB)"
+  },
+  "9a919ca9-d4a2-4041-b91f-e8c2c2aea702": {
+   "category": "ram",
+   "price": 25597,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-kingston-fury-renegade-rgb-black-kf432c16rb2ak2-16/",
+   "date": "2026-12-05",
+   "store_name": "Kingston FURY Renegade RGB DDR4-3200 CL16 16GB (2x8GB) KF432C16RB2AK2/16",
+   "opendb_name": "Kingston Fury Renegade RGB DDR4-3200 CL16 16GB (2x8GB)"
+  },
+  "ebf37fc3-fd42-4ed5-950c-14d79f69fdac": {
+   "category": "ram",
+   "price": 16293,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-patriot-signature-line-psd416g3200k/",
+   "date": "2026-12-05",
+   "store_name": "Patriot Signature DDR4-3200 16GB (2x8GB) PSD416G3200K",
+   "opendb_name": "Patriot Signature Line DDR4-3200 CL19 16GB (2x8GB)"
+  },
+  "aa2c1d7b-917d-4604-b869-c57d196a6dc3": {
+   "category": "ram",
+   "price": 15451,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-patriot-viper-steel-pvs416g360c8k/",
+   "date": "2026-12-05",
+   "store_name": "Patriot Viper Steel DDR4-3600 16GB (2x8GB) PVS416G360C8K",
+   "opendb_name": "Patriot Viper Steel Gray DDR4-3600 CL18 16GB (2x8GB)"
+  },
+  "a26d1f31-6cf7-4682-a2db-abebb7bfbcc1": {
+   "category": "ram",
+   "price": 15366,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/operativnaya-pamyat-patriot-pvs416g320c6k/",
+   "date": "2026-12-05",
+   "store_name": "Patriot Viper Steel DDR4-3200 16GB (2x8GB) PVS416G320C6K",
+   "opendb_name": "Patriot Viper Steel Silver / Black DDR4-3200 CL16 16GB (2x8GB)"
+  },
+  "b29df1bb-c983-45f0-a77f-1cabb287985c": {
+   "category": "storage",
+   "price": 36248,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-adata-legend-960-max-2tb-aleg-960m-2tcs/",
+   "date": "2026-12-05",
+   "store_name": "ADATA Legend 960 Max 2TB",
+   "opendb_name": "ADATA LEGEND 960 MAX 2TB SSD M.2-2280 PCIe 4.0 x4 NVMe"
+  },
+  "a4cc56f5-c567-4c67-a64d-755e6e88ea76": {
+   "category": "storage",
+   "price": 9894,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-adata-legend-710-515gb-aleg-710-512gcs/",
+   "date": "2026-12-05",
+   "store_name": "ADATA Legend 710 512GB",
+   "opendb_name": "ADATA Legend 710 512GB M.2 SSD PCIe 3.0 NVMe"
+  },
+  "a5613689-23bc-4aee-bd9c-3a4459eb12e1": {
+   "category": "storage",
+   "price": 36922,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-adata-legend-960-2tb-aleg-960-2tcs/",
+   "date": "2026-12-05",
+   "store_name": "ADATA Legend 960 2TB",
+   "opendb_name": "ADATA Legend 960 2TB M.2-2280 SSD PCIe 4.0 X4 NVME"
+  },
+  "d205e623-b922-4144-8c6a-24af6db883ec": {
+   "category": "storage",
+   "price": 71823,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-adata-legend-960-4tb-aleg-960-4tcs/",
+   "date": "2026-12-05",
+   "store_name": "ADATA Legend 960 4TB",
+   "opendb_name": "ADATA Legend 960 4TB M.2-2280 SSD PCIe 4.0 NVMe"
+  },
+  "24b434b0-af5d-487d-8330-c14904487f53": {
+   "category": "storage",
+   "price": 36459,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-a-data-xpg-blade-s70-2tb-agammixs70b-2t-cs/",
+   "date": "2026-12-05",
+   "store_name": "ADATA XPG Gammix S70 Blade 2TB",
+   "opendb_name": "ADATA XPG GAMMIX S70 Blade 2TB SSD M.2-2280 PCIe 4.0 X4 NVMe"
+  },
+  "d984543a-ee3d-4380-8ce6-d6aa5493c641": {
+   "category": "storage",
+   "price": 70012,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-adata-xpg-gammix-s70-blade-4tb-agammixs70b-4t-cs/",
+   "date": "2026-12-05",
+   "store_name": "ADATA XPG Gammix S70 Blade 4TB",
+   "opendb_name": "ADATA XPG GAMMIX S70 Blade 4 TB M.2-2280 PCIe 4.0 X4 NVME"
+  },
+  "4fba24af-e981-4ec9-95ad-4667a52a4393": {
+   "category": "storage",
+   "price": 16251,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-a-data-asx8200pnp-512gt-c/",
+   "date": "2026-12-05",
+   "store_name": "ADATA XPG SX8200 Pro 512GB",
+   "opendb_name": "ADATA XPG SX8200 Pro 512GB SSD M.2 PCIe 3.0 NVMe"
+  },
+  "d1252af6-5f85-4ec2-804a-b8a4ae323bbf": {
+   "category": "storage",
+   "price": 15198,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-apacer-as2280p4-1tb-ap1tbas2280p4x-1/",
+   "date": "2026-12-05",
+   "store_name": "Apacer AS2280P4 1TB",
+   "opendb_name": "Apacer AS2280P4 1TB M.2-2280 SSD PCIe 3.0 X4 NVMe"
+  },
+  "f9425a41-efc9-4751-9d04-180f22d2482d": {
+   "category": "storage",
+   "price": 32585,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-crucial-p3-plus-2tb-ct2000p3pssd8/",
+   "date": "2026-12-05",
+   "store_name": "Crucial P3 Plus 2TB",
+   "opendb_name": "Crucial P3 Plus 2TB M.2-2280 SSD PCIe 4.0 NVMe"
+  },
+  "6c2b000c-b6fa-471a-abe6-0a059f5f173d": {
+   "category": "storage",
+   "price": 10820,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-kingston-nv3-500gb-snv3s-500g/",
+   "date": "2026-12-05",
+   "store_name": "Kingston NV3 500GB",
+   "opendb_name": "Kingston NV3 500GB SSD M.2-2280 PCIe 4.0 X4 NVMe"
+  },
+  "036ace82-80b8-4408-bde3-359bc999ee80": {
+   "category": "storage",
+   "price": 16377,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-kingston-nv3-1tb-snv3s-1000g/",
+   "date": "2026-12-05",
+   "store_name": "Kingston NV3 1TB",
+   "opendb_name": "Kingston NV3 PCIe 4.0 NVMe SSD 2280 1TB"
+  },
+  "9c206877-3866-4764-ae52-ab010e2b5ebf": {
+   "category": "storage",
+   "price": 15661,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-netac-nv3000-1tb-nt01nv3000-1t0-e4x/",
+   "date": "2026-12-05",
+   "store_name": "Netac NV3000 1TB",
+   "opendb_name": "Netac NV3000 1TB SSD M.2-2280 PCIe 3.0 x4 NVMe"
+  },
+  "64a18251-883f-4da9-895e-d8ed506c7fa6": {
+   "category": "storage",
+   "price": 17892,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-netac-nv5000-1tb-nt01nv5000-1t0-e4x/",
+   "date": "2026-12-05",
+   "store_name": "Netac NV5000 1TB",
+   "opendb_name": "Netac NV5000 1TB SSD M.2-2280 PCIe 4.0 X4 NVMe"
+  },
+  "30f96a83-c996-42f5-a8f2-e9d7cf5f99c1": {
+   "category": "storage",
+   "price": 17766,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-netac-nv5000-n-1tb-nt01nv5000n-1t0-e4x/",
+   "date": "2026-12-05",
+   "store_name": "Netac NV5000-N 1TB",
+   "opendb_name": "Netac NV5000-N 1TB SSD M.2 PCIe 4.0 NVMe"
+  },
+  "55b348ab-6aa8-4928-aabb-045119493f23": {
+   "category": "storage",
+   "price": 5473,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-patriot-p300-256gb-p300p256gm28/",
+   "date": "2026-12-05",
+   "store_name": "Patriot P300 256GB",
+   "opendb_name": "Patriot P300 256GB M.2-2280 SSD PCIe 3.0 X4 NVMe"
+  },
+  "8bdfdd80-28cd-4cdf-8168-9a4a39a59438": {
+   "category": "storage",
+   "price": 5473,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-patriot-p300-256gb-p300p256gm28/",
+   "date": "2026-12-05",
+   "store_name": "Patriot P300 256GB",
+   "opendb_name": "Patriot P300 256GB SSD M.2-2280 PCIe 3.0 X4 NVMe"
+  },
+  "2bff6313-85a3-42bf-b556-40fee1387ea3": {
+   "category": "storage",
+   "price": 27070,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-samsung-9100-pro-1tb-mz-vap1t0bw/",
+   "date": "2026-12-05",
+   "store_name": "Samsung 9100 PRO 1TB",
+   "opendb_name": "Samsung 9100 PRO 1TB M.2-2280 SSD PCIe 5.0 x4 NVMe"
+  },
+  "5df93e6f-46a8-48d9-b796-f3521af75c1a": {
+   "category": "storage",
+   "price": 49678,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-samsung-9100-pro-2tb-mz-vap2t0bw/",
+   "date": "2026-12-05",
+   "store_name": "Samsung 9100 PRO 2TB",
+   "opendb_name": "Samsung 9100 PRO 2TB SSD M.2 PCIe 5.0 NVMe"
+  },
+  "e697ea3f-d39a-4065-86cc-3f227952d6bf": {
+   "category": "storage",
+   "price": 125921,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-samsung-9100-pro-4tb-mz-vap4t0bw/",
+   "date": "2026-12-05",
+   "store_name": "Samsung 9100 PRO 4TB",
+   "opendb_name": "Samsung 9100 PRO 4TB M.2-2280 SSD PCIe 5.0 NVMe"
+  },
+  "18e3b4f5-7f63-4cf9-a266-141344d2cd82": {
+   "category": "storage",
+   "price": 44626,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-samsung-990-pro-2tb-mz-v9p2t0bw/",
+   "date": "2026-12-05",
+   "store_name": "Samsung 990 PRO 2TB",
+   "opendb_name": "Samsung 990 Pro 2TB SSD M.2-2280 PCIe 4.0 x4 NVMe"
+  },
+  "d99e2186-facb-4b00-9919-a2abbd8e256b": {
+   "category": "storage",
+   "price": 90936,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-samsung-990-pro-4tb-mz-v9p4t0bw/",
+   "date": "2026-12-05",
+   "store_name": "Samsung 990 PRO 4TB",
+   "opendb_name": "Samsung 990 Pro 4TB M.2 SSD PCIe 4.0 NVMe"
+  },
+  "ee5aed61-5a7c-4f99-981f-0914d0d6ba72": {
+   "category": "storage",
+   "price": 18650,
+   "store": "KNS",
+   "url": "https://www.kns.ru/product/ssd-disk-wd-blue-sn5100-1tb-wds100t5b0e/",
+   "date": "2026-12-05",
+   "store_name": "WD Blue SN5100 1TB",
+   "opendb_name": "SanDisk WD Blue SN5100 1TB SSD M.2-2280 PCIe 4.0 x4 NVMe"
+  }
+ }
+}

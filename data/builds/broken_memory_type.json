@@ -1,0 +1,26 @@
+{
+  "_names": {
+    "cpu": "AMD Ryzen 5 5600",
+    "motherboard": "ASUS PRIME B550M-K",
+    "ram": "Kingston FURY Beast Black DDR5-5600 CL40 32GB (2x16GB)",
+    "gpu": "Palit GeForce RTX™ 5060 Infinity 2 OC",
+    "psu": "Deepcool PF650 Black 230V ATX 650W Non-Modular 80+ Certified",
+    "storage": "Kingston NV3 PCIe 4.0 NVMe SSD 2280 1TB",
+    "case": "MSI MAG FORGE 112R ATX Mid Tower Black Tempered Glass Side Panel",
+    "cooler": "Deepcool AG400 Air 150mm Black / Silver"
+  },
+  "_expected_error": "MEMORY_TYPE",
+  "_note": "gaming_1080p, но комплект DDR5 на плате DDR4. Ровно одна ошибка.",
+  "cpu": "04984638-674b-4384-8866-a7b20d55f8b4",
+  "motherboard": "4a13a1c0-15ed-46a9-9a60-6b88699bfde5",
+  "ram": [
+    "59ceb0dc-0b8b-4aa8-868f-e8d60ae8466d"
+  ],
+  "gpu": "966d7f22-0d01-41ac-b685-d50d1d9072de",
+  "psu": "004c110f-4e42-4037-b095-de793ee31610",
+  "storage": [
+    "036ace82-80b8-4408-bde3-359bc999ee80"
+  ],
+  "case": "06c0c7c2-68c5-463d-80d6-91eb109394ea",
+  "cooler": "fb655074-42f7-4940-bac9-ce9fb00c804f"
+}

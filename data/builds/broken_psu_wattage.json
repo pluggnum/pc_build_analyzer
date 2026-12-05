@@ -1,0 +1,28 @@
+{
+  "_names": {
+    "cpu": "AMD Ryzen 9 9950X",
+    "motherboard": "Asus X870E ProArt CREATOR WIFI AM5 DDR5 ATX",
+    "ram": "Kingston FURY Beast Black DDR5-5600 CL40 32GB (2x16GB) + Kingston FURY Beast Black DDR5-5600 CL40 32GB (2x16GB)",
+    "gpu": "Sapphire PULSE Radeon RX 9070 XT 16GB GDDR6",
+    "psu": "Deepcool PF450 Black 230V ATX 450W Non-Modular 80+",
+    "storage": "Samsung 990 Pro 2TB SSD M.2-2280 PCIe 4.0 x4 NVMe + Samsung 990 Pro 2TB SSD M.2-2280 PCIe 4.0 x4 NVMe",
+    "case": "Silverstone FARA 511Z ATX Mid Tower Black Tempered Glass Side Panel",
+    "cooler": "ID-Cooling FROZN A620 PRO SE"
+  },
+  "_expected_error": "PSU_WATTAGE",
+  "_note": "workstation с RX 9070 XT Sapphire Pulse (304 Вт, 2×8-pin) и БП Deepcool PF450 (450 Вт, 2 разъёма 6+2): CPU 170 + GPU 304 = 474 Вт уже больше 450 без остальных компонентов. Ровно одна ошибка. Видеокарта без цены.",
+  "cpu": "ee2ac384-a2d9-4324-88af-d4765e604bcf",
+  "motherboard": "559dd16f-e58d-4214-bc52-df59fd890ded",
+  "ram": [
+    "59ceb0dc-0b8b-4aa8-868f-e8d60ae8466d",
+    "59ceb0dc-0b8b-4aa8-868f-e8d60ae8466d"
+  ],
+  "gpu": "689f5aea-b1fc-4d0c-9162-568f6e9aeb73",
+  "psu": "b1cc596d-5cf5-45a1-9d85-fc46e22f6e6e",
+  "storage": [
+    "18e3b4f5-7f63-4cf9-a266-141344d2cd82",
+    "18e3b4f5-7f63-4cf9-a266-141344d2cd82"
+  ],
+  "case": "dcb0469d-7e72-4b6f-a7a6-5fb53da3ba79",
+  "cooler": "f25ed339-c1b9-4bac-b918-b69d7c990867"
+}

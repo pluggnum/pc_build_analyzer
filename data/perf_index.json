@@ -1,0 +1,4207 @@
+{
+  "_meta": {
+    "version": 1,
+    "retrieved": "2026-12-05",
+    "baseline": {
+      "cpu": "AMD Ryzen 5 7600",
+      "gpu": "GeForce RTX 4060"
+    },
+    "scale": "100 = эталон; больше — быстрее",
+    "cpu_source": "PassMark (CPU Mark → perf_multi, Single Thread → perf_single)",
+    "gpu_source": "Tom's Hardware GPU Hierarchy 2026 (растеризация); TechPowerUp недоступен",
+    "gpu_perf_gaming": "= by_resolution['1440p']",
+    "built_by": "tools/build_perf_index.py из data/perf_sources.json"
+  },
+  "cpu": {
+    "AMD Athlon 200GE": {
+      "socket": "AM4",
+      "perf_single": 46.0,
+      "perf_multi": 15.2,
+      "raw": {
+        "passmark_cpu_mark": 4098,
+        "passmark_single_thread": null
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": true,
+      "estimated_fields": [
+        "perf_single"
+      ],
+      "estimate_method": "240GE 1965 × 3.2/3.5 ГГц"
+    },
+    "AMD Athlon 220GE": {
+      "socket": "AM4",
+      "perf_single": 48.9,
+      "perf_multi": 16.5,
+      "raw": {
+        "passmark_cpu_mark": 4444,
+        "passmark_single_thread": null
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": true,
+      "estimated_fields": [
+        "perf_single"
+      ],
+      "estimate_method": "240GE 1965 × 3.4/3.5 ГГц"
+    },
+    "AMD Athlon 240GE": {
+      "socket": "AM4",
+      "perf_single": 50.3,
+      "perf_multi": 16.9,
+      "raw": {
+        "passmark_cpu_mark": 4566,
+        "passmark_single_thread": 1965
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Athlon 3000G": {
+      "socket": "AM4",
+      "perf_single": 49.8,
+      "perf_multi": 16.4,
+      "raw": {
+        "passmark_cpu_mark": 4432,
+        "passmark_single_thread": 1946
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Athlon 300GE": {
+      "socket": "AM4",
+      "perf_single": 48.3,
+      "perf_multi": 15.9,
+      "raw": {
+        "passmark_cpu_mark": 4284,
+        "passmark_single_thread": 1888
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Athlon 320GE": {
+      "socket": "AM4",
+      "perf_single": 48.8,
+      "perf_multi": 16.3,
+      "raw": {
+        "passmark_cpu_mark": 4393,
+        "passmark_single_thread": 1905
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Athlon Gold 3150G": {
+      "socket": "AM4",
+      "perf_single": 56.6,
+      "perf_multi": 25.7,
+      "raw": {
+        "passmark_cpu_mark": 6922,
+        "passmark_single_thread": 2212
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Athlon Silver 3050GE": {
+      "socket": "AM4",
+      "perf_single": 48.9,
+      "perf_multi": 16.9,
+      "raw": {
+        "passmark_cpu_mark": 4545,
+        "passmark_single_thread": null
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": true,
+      "estimated_fields": [
+        "perf_single"
+      ],
+      "estimate_method": "Athlon 220GE (Zen, 3.4 ГГц), та же оценка"
+    },
+    "AMD Ryzen 3 1200": {
+      "socket": "AM4",
+      "perf_single": 49.3,
+      "perf_multi": 23.3,
+      "raw": {
+        "passmark_cpu_mark": 6270,
+        "passmark_single_thread": 1926
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 3 1300X": {
+      "socket": "AM4",
+      "perf_single": 54.3,
+      "perf_multi": 25.7,
+      "raw": {
+        "passmark_cpu_mark": 6927,
+        "passmark_single_thread": 2121
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 3 2200G": {
+      "socket": "AM4",
+      "perf_single": 52.1,
+      "perf_multi": 24.8,
+      "raw": {
+        "passmark_cpu_mark": 6698,
+        "passmark_single_thread": 2035
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 3 2200GE": {
+      "socket": "AM4",
+      "perf_single": 49.3,
+      "perf_multi": 22.1,
+      "raw": {
+        "passmark_cpu_mark": 5966,
+        "passmark_single_thread": 1927
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 3 2300X": {
+      "socket": "AM4",
+      "perf_single": 59.7,
+      "perf_multi": 28.1,
+      "raw": {
+        "passmark_cpu_mark": 7573,
+        "passmark_single_thread": 2334
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 3 3100": {
+      "socket": "AM4",
+      "perf_single": 61.7,
+      "perf_multi": 42.7,
+      "raw": {
+        "passmark_cpu_mark": 11500,
+        "passmark_single_thread": 2410
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 3 3200G": {
+      "socket": "AM4",
+      "perf_single": 55.8,
+      "perf_multi": 25.8,
+      "raw": {
+        "passmark_cpu_mark": 6966,
+        "passmark_single_thread": 2180
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 3 3200GE": {
+      "socket": "AM4",
+      "perf_single": 56.0,
+      "perf_multi": 26.3,
+      "raw": {
+        "passmark_cpu_mark": 7091,
+        "passmark_single_thread": 2186
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 3 3300X": {
+      "socket": "AM4",
+      "perf_single": 68.3,
+      "perf_multi": 46.6,
+      "raw": {
+        "passmark_cpu_mark": 12577,
+        "passmark_single_thread": 2669
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 3 4100": {
+      "socket": "AM4",
+      "perf_single": 64.8,
+      "perf_multi": 40.9,
+      "raw": {
+        "passmark_cpu_mark": 11033,
+        "passmark_single_thread": 2531
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 3 4300G": {
+      "socket": "AM4",
+      "perf_single": 62.7,
+      "perf_multi": 37.4,
+      "raw": {
+        "passmark_cpu_mark": 10088,
+        "passmark_single_thread": 2450
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 3 4300GE": {
+      "socket": "AM4",
+      "perf_single": 64.9,
+      "perf_multi": 41.3,
+      "raw": {
+        "passmark_cpu_mark": 11148,
+        "passmark_single_thread": 2536
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 3 5300G": {
+      "socket": "AM4",
+      "perf_single": 78.2,
+      "perf_multi": 48.2,
+      "raw": {
+        "passmark_cpu_mark": 13005,
+        "passmark_single_thread": 3055
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 3 5300GE": {
+      "socket": "AM4",
+      "perf_single": 78.6,
+      "perf_multi": 47.3,
+      "raw": {
+        "passmark_cpu_mark": 12762,
+        "passmark_single_thread": 3071
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 3 8300G": {
+      "socket": "AM5",
+      "perf_single": 96.9,
+      "perf_multi": 52.0,
+      "raw": {
+        "passmark_cpu_mark": 14019,
+        "passmark_single_thread": 3787
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 1400": {
+      "socket": "AM4",
+      "perf_single": 48.4,
+      "perf_multi": 28.7,
+      "raw": {
+        "passmark_cpu_mark": 7748,
+        "passmark_single_thread": 1890
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 1500X": {
+      "socket": "AM4",
+      "perf_single": 53.9,
+      "perf_multi": 33.6,
+      "raw": {
+        "passmark_cpu_mark": 9063,
+        "passmark_single_thread": 2106
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 1600": {
+      "socket": "AM4",
+      "perf_single": 52.8,
+      "perf_multi": 45.4,
+      "raw": {
+        "passmark_cpu_mark": 12239,
+        "passmark_single_thread": 2063
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 1600X": {
+      "socket": "AM4",
+      "perf_single": 56.0,
+      "perf_multi": 48.2,
+      "raw": {
+        "passmark_cpu_mark": 12986,
+        "passmark_single_thread": 2189
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 2400G": {
+      "socket": "AM4",
+      "perf_single": 54.7,
+      "perf_multi": 32.3,
+      "raw": {
+        "passmark_cpu_mark": 8704,
+        "passmark_single_thread": 2139
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 2400GE": {
+      "socket": "AM4",
+      "perf_single": 52.4,
+      "perf_multi": 26.4,
+      "raw": {
+        "passmark_cpu_mark": 7112,
+        "passmark_single_thread": 2046
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 2500X": {
+      "socket": "AM4",
+      "perf_single": 59.3,
+      "perf_multi": 34.8,
+      "raw": {
+        "passmark_cpu_mark": 9377,
+        "passmark_single_thread": 2317
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 2600": {
+      "socket": "AM4",
+      "perf_single": 57.2,
+      "perf_multi": 48.6,
+      "raw": {
+        "passmark_cpu_mark": 13115,
+        "passmark_single_thread": 2233
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 2600X": {
+      "socket": "AM4",
+      "perf_single": 60.8,
+      "perf_multi": 51.4,
+      "raw": {
+        "passmark_cpu_mark": 13856,
+        "passmark_single_thread": 2377
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 3350G": {
+      "socket": "AM4",
+      "perf_single": 56.9,
+      "perf_multi": 32.9,
+      "raw": {
+        "passmark_cpu_mark": 8864,
+        "passmark_single_thread": 2224
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 3350GE": {
+      "socket": "AM4",
+      "perf_single": 57.9,
+      "perf_multi": 33.4,
+      "raw": {
+        "passmark_cpu_mark": 9012,
+        "passmark_single_thread": 2263
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 3400G": {
+      "socket": "AM4",
+      "perf_single": 58.9,
+      "perf_multi": 33.9,
+      "raw": {
+        "passmark_cpu_mark": 9144,
+        "passmark_single_thread": 2303
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 3400GE": {
+      "socket": "AM4",
+      "perf_single": 57.5,
+      "perf_multi": 32.0,
+      "raw": {
+        "passmark_cpu_mark": 8639,
+        "passmark_single_thread": 2246
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 3500": {
+      "socket": "AM4",
+      "perf_single": 63.8,
+      "perf_multi": 47.3,
+      "raw": {
+        "passmark_cpu_mark": 12746,
+        "passmark_single_thread": 2493
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 3500X": {
+      "socket": "AM4",
+      "perf_single": 64.0,
+      "perf_multi": 48.8,
+      "raw": {
+        "passmark_cpu_mark": 13159,
+        "passmark_single_thread": 2501
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 3600": {
+      "socket": "AM4",
+      "perf_single": 65.4,
+      "perf_multi": 65.4,
+      "raw": {
+        "passmark_cpu_mark": 17643,
+        "passmark_single_thread": 2557
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 3600X": {
+      "socket": "AM4",
+      "perf_single": 67.7,
+      "perf_multi": 67.2,
+      "raw": {
+        "passmark_cpu_mark": 18108,
+        "passmark_single_thread": 2645
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 3600XT": {
+      "socket": "AM4",
+      "perf_single": 70.3,
+      "perf_multi": 68.6,
+      "raw": {
+        "passmark_cpu_mark": 18498,
+        "passmark_single_thread": 2746
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 4400G": {
+      "socket": "AM4",
+      "perf_single": 69.4,
+      "perf_multi": 63.6,
+      "raw": {
+        "passmark_cpu_mark": 17160,
+        "passmark_single_thread": 2711
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 4500": {
+      "socket": "AM4",
+      "perf_single": 66.1,
+      "perf_multi": 59.0,
+      "raw": {
+        "passmark_cpu_mark": 15912,
+        "passmark_single_thread": 2584
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 4600G": {
+      "socket": "AM4",
+      "perf_single": 67.8,
+      "perf_multi": 59.0,
+      "raw": {
+        "passmark_cpu_mark": 15913,
+        "passmark_single_thread": 2647
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 4600GE": {
+      "socket": "AM4",
+      "perf_single": 67.3,
+      "perf_multi": 58.5,
+      "raw": {
+        "passmark_cpu_mark": 15762,
+        "passmark_single_thread": 2628
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 5500": {
+      "socket": "AM4",
+      "perf_single": 78.4,
+      "perf_multi": 71.4,
+      "raw": {
+        "passmark_cpu_mark": 19245,
+        "passmark_single_thread": 3062
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 5500F": {
+      "socket": "AM4",
+      "perf_single": 78.4,
+      "perf_multi": 75.4,
+      "raw": {
+        "passmark_cpu_mark": 20330,
+        "passmark_single_thread": null
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": true,
+      "estimated_fields": [
+        "perf_single"
+      ],
+      "estimate_method": "= Ryzen 5 5500 (тот же Cezanne 6C, 4.2 ГГц boost)"
+    },
+    "AMD Ryzen 5 5500GT": {
+      "socket": "AM4",
+      "perf_single": 78.8,
+      "perf_multi": 70.7,
+      "raw": {
+        "passmark_cpu_mark": 19071,
+        "passmark_single_thread": 3079
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 5500X3D": {
+      "socket": "AM4",
+      "perf_single": 75.2,
+      "perf_multi": 75.2,
+      "raw": {
+        "passmark_cpu_mark": 20272,
+        "passmark_single_thread": 2939
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 5600": {
+      "socket": "AM4",
+      "perf_single": 83.3,
+      "perf_multi": 79.7,
+      "raw": {
+        "passmark_cpu_mark": 21489,
+        "passmark_single_thread": 3254
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 5600F": {
+      "socket": "AM4",
+      "perf_single": 73.5,
+      "perf_multi": 71.3,
+      "raw": {
+        "passmark_cpu_mark": 19236,
+        "passmark_single_thread": 2872
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 5600G": {
+      "socket": "AM4",
+      "perf_single": 81.3,
+      "perf_multi": 72.7,
+      "raw": {
+        "passmark_cpu_mark": 19612,
+        "passmark_single_thread": 3178
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 5600GE": {
+      "socket": "AM4",
+      "perf_single": 81.3,
+      "perf_multi": 66.8,
+      "raw": {
+        "passmark_cpu_mark": 18022,
+        "passmark_single_thread": 3175
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 5600GT": {
+      "socket": "AM4",
+      "perf_single": 85.3,
+      "perf_multi": 74.4,
+      "raw": {
+        "passmark_cpu_mark": 20061,
+        "passmark_single_thread": 3334
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 5600T": {
+      "socket": "AM4",
+      "perf_single": 84.8,
+      "perf_multi": 80.9,
+      "raw": {
+        "passmark_cpu_mark": 21824,
+        "passmark_single_thread": 3313
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 5600X": {
+      "socket": "AM4",
+      "perf_single": 86.2,
+      "perf_multi": 80.9,
+      "raw": {
+        "passmark_cpu_mark": 21819,
+        "passmark_single_thread": 3366
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 5600X3D": {
+      "socket": "AM4",
+      "perf_single": 81.5,
+      "perf_multi": 81.6,
+      "raw": {
+        "passmark_cpu_mark": 22007,
+        "passmark_single_thread": 3186
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 5600XT": {
+      "socket": "AM4",
+      "perf_single": 88.7,
+      "perf_multi": 82.6,
+      "raw": {
+        "passmark_cpu_mark": 22261,
+        "passmark_single_thread": 3466
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 7400F": {
+      "socket": "AM5",
+      "perf_single": 94.3,
+      "perf_multi": 95.1,
+      "raw": {
+        "passmark_cpu_mark": 25643,
+        "passmark_single_thread": 3684
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 7500F": {
+      "socket": "AM5",
+      "perf_single": 97.9,
+      "perf_multi": 98.2,
+      "raw": {
+        "passmark_cpu_mark": 26486,
+        "passmark_single_thread": 3824
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 7500X3D": {
+      "socket": "AM5",
+      "perf_single": 89.5,
+      "perf_multi": 92.8,
+      "raw": {
+        "passmark_cpu_mark": 25034,
+        "passmark_single_thread": 3498
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 7600": {
+      "socket": "AM5",
+      "perf_single": 100.0,
+      "perf_multi": 100.0,
+      "raw": {
+        "passmark_cpu_mark": 26962,
+        "passmark_single_thread": 3907
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 7600X": {
+      "socket": "AM5",
+      "perf_single": 105.7,
+      "perf_multi": 104.8,
+      "raw": {
+        "passmark_cpu_mark": 28250,
+        "passmark_single_thread": 4128
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 7600X3D": {
+      "socket": "AM5",
+      "perf_single": 92.3,
+      "perf_multi": 95.9,
+      "raw": {
+        "passmark_cpu_mark": 25844,
+        "passmark_single_thread": 3608
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 8400F": {
+      "socket": "AM5",
+      "perf_single": 94.3,
+      "perf_multi": 90.3,
+      "raw": {
+        "passmark_cpu_mark": 24344,
+        "passmark_single_thread": 3684
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 8500G": {
+      "socket": "AM5",
+      "perf_single": 99.2,
+      "perf_multi": 79.1,
+      "raw": {
+        "passmark_cpu_mark": 21340,
+        "passmark_single_thread": 3874
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 8600G": {
+      "socket": "AM5",
+      "perf_single": 99.2,
+      "perf_multi": 93.3,
+      "raw": {
+        "passmark_cpu_mark": 25162,
+        "passmark_single_thread": 3876
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 9500F": {
+      "socket": "AM5",
+      "perf_single": 108.9,
+      "perf_multi": 104.5,
+      "raw": {
+        "passmark_cpu_mark": 28185,
+        "passmark_single_thread": 4255
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 9600": {
+      "socket": "AM5",
+      "perf_single": 112.1,
+      "perf_multi": 108.5,
+      "raw": {
+        "passmark_cpu_mark": 29255,
+        "passmark_single_thread": 4379
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 5 9600X": {
+      "socket": "AM5",
+      "perf_single": 116.9,
+      "perf_multi": 111.3,
+      "raw": {
+        "passmark_cpu_mark": 29999,
+        "passmark_single_thread": 4569
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 1700": {
+      "socket": "AM4",
+      "perf_single": 51.1,
+      "perf_multi": 54.6,
+      "raw": {
+        "passmark_cpu_mark": 14722,
+        "passmark_single_thread": 1996
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 1700X": {
+      "socket": "AM4",
+      "perf_single": 53.7,
+      "perf_multi": 57.8,
+      "raw": {
+        "passmark_cpu_mark": 15576,
+        "passmark_single_thread": 2098
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 1800X": {
+      "socket": "AM4",
+      "perf_single": 56.2,
+      "perf_multi": 60.3,
+      "raw": {
+        "passmark_cpu_mark": 16263,
+        "passmark_single_thread": 2196
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 2700": {
+      "socket": "AM4",
+      "perf_single": 55.5,
+      "perf_multi": 57.8,
+      "raw": {
+        "passmark_cpu_mark": 15573,
+        "passmark_single_thread": 2169
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 2700E": {
+      "socket": "AM4",
+      "perf_single": 61.7,
+      "perf_multi": 54.4,
+      "raw": {
+        "passmark_cpu_mark": 14657,
+        "passmark_single_thread": 2410
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 2700X": {
+      "socket": "AM4",
+      "perf_single": 61.7,
+      "perf_multi": 64.5,
+      "raw": {
+        "passmark_cpu_mark": 17403,
+        "passmark_single_thread": 2412
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 3700X": {
+      "socket": "AM4",
+      "perf_single": 67.9,
+      "perf_multi": 83.0,
+      "raw": {
+        "passmark_cpu_mark": 22372,
+        "passmark_single_thread": 2654
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 3800X": {
+      "socket": "AM4",
+      "perf_single": 69.3,
+      "perf_multi": 85.1,
+      "raw": {
+        "passmark_cpu_mark": 22940,
+        "passmark_single_thread": 2709
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 3800XT": {
+      "socket": "AM4",
+      "perf_single": 71.6,
+      "perf_multi": 86.7,
+      "raw": {
+        "passmark_cpu_mark": 23385,
+        "passmark_single_thread": 2797
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 4700G": {
+      "socket": "AM4",
+      "perf_single": 69.9,
+      "perf_multi": 74.6,
+      "raw": {
+        "passmark_cpu_mark": 20107,
+        "passmark_single_thread": 2730
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 4700GE": {
+      "socket": "AM4",
+      "perf_single": 68.6,
+      "perf_multi": 72.8,
+      "raw": {
+        "passmark_cpu_mark": 19620,
+        "passmark_single_thread": 2680
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 5700": {
+      "socket": "AM4",
+      "perf_single": 84.4,
+      "perf_multi": 89.7,
+      "raw": {
+        "passmark_cpu_mark": 24172,
+        "passmark_single_thread": 3298
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 5700G": {
+      "socket": "AM4",
+      "perf_single": 84.0,
+      "perf_multi": 89.8,
+      "raw": {
+        "passmark_cpu_mark": 24200,
+        "passmark_single_thread": 3281
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 5700GE": {
+      "socket": "AM4",
+      "perf_single": 85.2,
+      "perf_multi": 79.7,
+      "raw": {
+        "passmark_cpu_mark": 21484,
+        "passmark_single_thread": 3328
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 5700X": {
+      "socket": "AM4",
+      "perf_single": 86.7,
+      "perf_multi": 98.4,
+      "raw": {
+        "passmark_cpu_mark": 26537,
+        "passmark_single_thread": 3386
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 5700X3D": {
+      "socket": "AM4",
+      "perf_single": 76.0,
+      "perf_multi": 97.6,
+      "raw": {
+        "passmark_cpu_mark": 26307,
+        "passmark_single_thread": 2969
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 5800": {
+      "socket": "AM4",
+      "perf_single": 86.4,
+      "perf_multi": 95.0,
+      "raw": {
+        "passmark_cpu_mark": 25620,
+        "passmark_single_thread": 3374
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 5800X": {
+      "socket": "AM4",
+      "perf_single": 88.3,
+      "perf_multi": 102.5,
+      "raw": {
+        "passmark_cpu_mark": 27648,
+        "passmark_single_thread": 3449
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 5800X3D": {
+      "socket": "AM4",
+      "perf_single": 82.7,
+      "perf_multi": 104.9,
+      "raw": {
+        "passmark_cpu_mark": 28293,
+        "passmark_single_thread": 3233
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 5800XT": {
+      "socket": "AM4",
+      "perf_single": 90.4,
+      "perf_multi": 103.9,
+      "raw": {
+        "passmark_cpu_mark": 28022,
+        "passmark_single_thread": 3532
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 7700": {
+      "socket": "AM5",
+      "perf_single": 103.7,
+      "perf_multi": 127.2,
+      "raw": {
+        "passmark_cpu_mark": 34305,
+        "passmark_single_thread": 4050
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 7700X": {
+      "socket": "AM5",
+      "perf_single": 106.9,
+      "perf_multi": 131.5,
+      "raw": {
+        "passmark_cpu_mark": 35464,
+        "passmark_single_thread": 4175
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 7700X3D": {
+      "socket": "AM5",
+      "perf_single": 90.7,
+      "perf_multi": 121.6,
+      "raw": {
+        "passmark_cpu_mark": 32795,
+        "passmark_single_thread": 3543
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 7800X3D": {
+      "socket": "AM5",
+      "perf_single": 96.2,
+      "perf_multi": 127.1,
+      "raw": {
+        "passmark_cpu_mark": 34282,
+        "passmark_single_thread": 3759
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 8700F": {
+      "socket": "AM5",
+      "perf_single": 99.1,
+      "perf_multi": 114.3,
+      "raw": {
+        "passmark_cpu_mark": 30815,
+        "passmark_single_thread": 3871
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 8700G": {
+      "socket": "AM5",
+      "perf_single": 100.3,
+      "perf_multi": 116.7,
+      "raw": {
+        "passmark_cpu_mark": 31462,
+        "passmark_single_thread": 3919
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 9700F": {
+      "socket": "AM5",
+      "perf_single": 119.8,
+      "perf_multi": 131.4,
+      "raw": {
+        "passmark_cpu_mark": 35437,
+        "passmark_single_thread": 4680
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 9700X": {
+      "socket": "AM5",
+      "perf_single": 118.8,
+      "perf_multi": 136.9,
+      "raw": {
+        "passmark_cpu_mark": 36905,
+        "passmark_single_thread": 4643
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 9800X3D": {
+      "socket": "AM5",
+      "perf_single": 113.1,
+      "perf_multi": 148.0,
+      "raw": {
+        "passmark_cpu_mark": 39913,
+        "passmark_single_thread": 4420
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 7 9850X3D": {
+      "socket": "AM5",
+      "perf_single": 120.4,
+      "perf_multi": 153.3,
+      "raw": {
+        "passmark_cpu_mark": 41333,
+        "passmark_single_thread": 4705
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 9 3900": {
+      "socket": "AM4",
+      "perf_single": 66.7,
+      "perf_multi": 113.2,
+      "raw": {
+        "passmark_cpu_mark": 30523,
+        "passmark_single_thread": 2605
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 9 3900X": {
+      "socket": "AM4",
+      "perf_single": 69.2,
+      "perf_multi": 120.4,
+      "raw": {
+        "passmark_cpu_mark": 32462,
+        "passmark_single_thread": 2702
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 9 3900XT": {
+      "socket": "AM4",
+      "perf_single": 70.2,
+      "perf_multi": 120.3,
+      "raw": {
+        "passmark_cpu_mark": 32446,
+        "passmark_single_thread": 2743
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 9 3950X": {
+      "socket": "AM4",
+      "perf_single": 69.1,
+      "perf_multi": 142.3,
+      "raw": {
+        "passmark_cpu_mark": 38378,
+        "passmark_single_thread": 2701
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 9 5900": {
+      "socket": "AM4",
+      "perf_single": 87.9,
+      "perf_multi": 125.9,
+      "raw": {
+        "passmark_cpu_mark": 33958,
+        "passmark_single_thread": 3435
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 9 5900X": {
+      "socket": "AM4",
+      "perf_single": 88.7,
+      "perf_multi": 144.2,
+      "raw": {
+        "passmark_cpu_mark": 38880,
+        "passmark_single_thread": 3465
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 9 5900XT": {
+      "socket": "AM4",
+      "perf_single": 89.0,
+      "perf_multi": 162.7,
+      "raw": {
+        "passmark_cpu_mark": 43872,
+        "passmark_single_thread": 3479
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 9 5950X": {
+      "socket": "AM4",
+      "perf_single": 89.0,
+      "perf_multi": 167.7,
+      "raw": {
+        "passmark_cpu_mark": 45223,
+        "passmark_single_thread": 3477
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 9 7900": {
+      "socket": "AM5",
+      "perf_single": 105.5,
+      "perf_multi": 178.1,
+      "raw": {
+        "passmark_cpu_mark": 48007,
+        "passmark_single_thread": 4120
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 9 7900X": {
+      "socket": "AM5",
+      "perf_single": 108.1,
+      "perf_multi": 189.9,
+      "raw": {
+        "passmark_cpu_mark": 51201,
+        "passmark_single_thread": 4225
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 9 7900X3D": {
+      "socket": "AM5",
+      "perf_single": 105.4,
+      "perf_multi": 186.1,
+      "raw": {
+        "passmark_cpu_mark": 50187,
+        "passmark_single_thread": 4117
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 9 7950X": {
+      "socket": "AM5",
+      "perf_single": 108.8,
+      "perf_multi": 230.4,
+      "raw": {
+        "passmark_cpu_mark": 62112,
+        "passmark_single_thread": 4251
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 9 7950X3D": {
+      "socket": "AM5",
+      "perf_single": 106.1,
+      "perf_multi": 231.1,
+      "raw": {
+        "passmark_cpu_mark": 62304,
+        "passmark_single_thread": 4144
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 9 9900X": {
+      "socket": "AM5",
+      "perf_single": 119.5,
+      "perf_multi": 201.3,
+      "raw": {
+        "passmark_cpu_mark": 54276,
+        "passmark_single_thread": 4670
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 9 9900X3D": {
+      "socket": "AM5",
+      "perf_single": 118.5,
+      "perf_multi": 207.8,
+      "raw": {
+        "passmark_cpu_mark": 56034,
+        "passmark_single_thread": 4628
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 9 9950X": {
+      "socket": "AM5",
+      "perf_single": 121.0,
+      "perf_multi": 243.6,
+      "raw": {
+        "passmark_cpu_mark": 65680,
+        "passmark_single_thread": 4726
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 9 9950X3D": {
+      "socket": "AM5",
+      "perf_single": 121.2,
+      "perf_multi": 260.0,
+      "raw": {
+        "passmark_cpu_mark": 70113,
+        "passmark_single_thread": 4737
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "AMD Ryzen 9 9950X3D2": {
+      "socket": "AM5",
+      "perf_single": 119.6,
+      "perf_multi": 267.6,
+      "raw": {
+        "passmark_cpu_mark": 72162,
+        "passmark_single_thread": 4671
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel 300": {
+      "socket": "LGA1700",
+      "perf_single": 81.9,
+      "perf_multi": 26.8,
+      "raw": {
+        "passmark_cpu_mark": 7231,
+        "passmark_single_thread": 3201
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Celeron G6900": {
+      "socket": "LGA1700",
+      "perf_single": 68.2,
+      "perf_multi": 16.6,
+      "raw": {
+        "passmark_cpu_mark": 4471,
+        "passmark_single_thread": 2666
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core 5 120": {
+      "socket": "LGA1700",
+      "perf_single": 91.5,
+      "perf_multi": 70.9,
+      "raw": {
+        "passmark_cpu_mark": 19127,
+        "passmark_single_thread": 3575
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core 5 120F": {
+      "socket": "LGA1700",
+      "perf_single": 93.1,
+      "perf_multi": 79.7,
+      "raw": {
+        "passmark_cpu_mark": 21477,
+        "passmark_single_thread": 3636
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core Ultra 3 205": {
+      "socket": "LGA1851",
+      "perf_single": 117.0,
+      "perf_multi": 96.7,
+      "raw": {
+        "passmark_cpu_mark": 26082,
+        "passmark_single_thread": 4572
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core Ultra 5 225": {
+      "socket": "LGA1851",
+      "perf_single": 113.0,
+      "perf_multi": 112.7,
+      "raw": {
+        "passmark_cpu_mark": 30379,
+        "passmark_single_thread": 4415
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core Ultra 5 225F": {
+      "socket": "LGA1851",
+      "perf_single": 112.5,
+      "perf_multi": 114.7,
+      "raw": {
+        "passmark_cpu_mark": 30925,
+        "passmark_single_thread": 4397
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core Ultra 5 230F": {
+      "socket": "LGA1851",
+      "perf_single": 116.1,
+      "perf_multi": 119.2,
+      "raw": {
+        "passmark_cpu_mark": 32145,
+        "passmark_single_thread": 4537
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core Ultra 5 235": {
+      "socket": "LGA1851",
+      "perf_single": 112.2,
+      "perf_multi": 135.5,
+      "raw": {
+        "passmark_cpu_mark": 36539,
+        "passmark_single_thread": 4383
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core Ultra 5 245": {
+      "socket": "LGA1851",
+      "perf_single": 113.7,
+      "perf_multi": 148.1,
+      "raw": {
+        "passmark_cpu_mark": 39940,
+        "passmark_single_thread": 4442
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core Ultra 5 245K": {
+      "socket": "LGA1851",
+      "perf_single": 120.7,
+      "perf_multi": 159.4,
+      "raw": {
+        "passmark_cpu_mark": 42970,
+        "passmark_single_thread": 4715
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core Ultra 5 245KF": {
+      "socket": "LGA1851",
+      "perf_single": 120.7,
+      "perf_multi": 159.5,
+      "raw": {
+        "passmark_cpu_mark": 43013,
+        "passmark_single_thread": 4716
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core Ultra 5 250K Plus": {
+      "socket": "LGA1851",
+      "perf_single": 121.5,
+      "perf_multi": 191.2,
+      "raw": {
+        "passmark_cpu_mark": 51555,
+        "passmark_single_thread": 4747
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core Ultra 5 250KF Plus": {
+      "socket": "LGA1851",
+      "perf_single": 122.6,
+      "perf_multi": 189.1,
+      "raw": {
+        "passmark_cpu_mark": 50994,
+        "passmark_single_thread": 4791
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core Ultra 7 265": {
+      "socket": "LGA1851",
+      "perf_single": 118.2,
+      "perf_multi": 179.1,
+      "raw": {
+        "passmark_cpu_mark": 48300,
+        "passmark_single_thread": 4620
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core Ultra 7 265F": {
+      "socket": "LGA1851",
+      "perf_single": 121.8,
+      "perf_multi": 183.9,
+      "raw": {
+        "passmark_cpu_mark": 49593,
+        "passmark_single_thread": 4758
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core Ultra 7 265K": {
+      "socket": "LGA1851",
+      "perf_single": 126.2,
+      "perf_multi": 217.2,
+      "raw": {
+        "passmark_cpu_mark": 58563,
+        "passmark_single_thread": 4929
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core Ultra 7 265KF": {
+      "socket": "LGA1851",
+      "perf_single": 126.1,
+      "perf_multi": 216.7,
+      "raw": {
+        "passmark_cpu_mark": 58414,
+        "passmark_single_thread": 4925
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core Ultra 7 270K Plus": {
+      "socket": "LGA1851",
+      "perf_single": 129.8,
+      "perf_multi": 253.9,
+      "raw": {
+        "passmark_cpu_mark": 68465,
+        "passmark_single_thread": 5073
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core Ultra 9 285": {
+      "socket": "LGA1851",
+      "perf_single": 125.6,
+      "perf_multi": 214.7,
+      "raw": {
+        "passmark_cpu_mark": 57900,
+        "passmark_single_thread": 4909
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core Ultra 9 285K": {
+      "socket": "LGA1851",
+      "perf_single": 130.2,
+      "perf_multi": 249.3,
+      "raw": {
+        "passmark_cpu_mark": 67224,
+        "passmark_single_thread": 5087
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core Ultra 9 290K Plus": {
+      "socket": "LGA1851",
+      "perf_single": 123.4,
+      "perf_multi": 225.7,
+      "raw": {
+        "passmark_cpu_mark": 60860,
+        "passmark_single_thread": 4823
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i3-12100": {
+      "socket": "LGA1700",
+      "perf_single": 83.0,
+      "perf_multi": 46.6,
+      "raw": {
+        "passmark_cpu_mark": 12558,
+        "passmark_single_thread": 3244
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i3-12100F": {
+      "socket": "LGA1700",
+      "perf_single": 87.8,
+      "perf_multi": 51.7,
+      "raw": {
+        "passmark_cpu_mark": 13948,
+        "passmark_single_thread": 3432
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i3-12300": {
+      "socket": "LGA1700",
+      "perf_single": 90.9,
+      "perf_multi": 53.3,
+      "raw": {
+        "passmark_cpu_mark": 14365,
+        "passmark_single_thread": 3552
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i3-13100": {
+      "socket": "LGA1700",
+      "perf_single": 90.6,
+      "perf_multi": 52.4,
+      "raw": {
+        "passmark_cpu_mark": 14123,
+        "passmark_single_thread": 3539
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i3-13100F": {
+      "socket": "LGA1700",
+      "perf_single": 92.1,
+      "perf_multi": 54.3,
+      "raw": {
+        "passmark_cpu_mark": 14643,
+        "passmark_single_thread": 3599
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i3-14100": {
+      "socket": "LGA1700",
+      "perf_single": 96.2,
+      "perf_multi": 56.0,
+      "raw": {
+        "passmark_cpu_mark": 15107,
+        "passmark_single_thread": 3760
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i3-14100F": {
+      "socket": "LGA1700",
+      "perf_single": 96.6,
+      "perf_multi": 57.1,
+      "raw": {
+        "passmark_cpu_mark": 15400,
+        "passmark_single_thread": 3775
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-12400": {
+      "socket": "LGA1700",
+      "perf_single": 88.7,
+      "perf_multi": 69.9,
+      "raw": {
+        "passmark_cpu_mark": 18839,
+        "passmark_single_thread": 3466
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-12400F": {
+      "socket": "LGA1700",
+      "perf_single": 89.2,
+      "perf_multi": 72.4,
+      "raw": {
+        "passmark_cpu_mark": 19513,
+        "passmark_single_thread": 3484
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-12490F": {
+      "socket": "LGA1700",
+      "perf_single": 94.4,
+      "perf_multi": 75.3,
+      "raw": {
+        "passmark_cpu_mark": 20305,
+        "passmark_single_thread": 3687
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-12500": {
+      "socket": "LGA1700",
+      "perf_single": 93.3,
+      "perf_multi": 73.0,
+      "raw": {
+        "passmark_cpu_mark": 19680,
+        "passmark_single_thread": 3645
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-12600": {
+      "socket": "LGA1700",
+      "perf_single": 97.6,
+      "perf_multi": 78.9,
+      "raw": {
+        "passmark_cpu_mark": 21269,
+        "passmark_single_thread": 3814
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-12600K": {
+      "socket": "LGA1700",
+      "perf_single": 100.3,
+      "perf_multi": 102.0,
+      "raw": {
+        "passmark_cpu_mark": 27502,
+        "passmark_single_thread": 3917
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-12600KF": {
+      "socket": "LGA1700",
+      "perf_single": 100.2,
+      "perf_multi": 102.0,
+      "raw": {
+        "passmark_cpu_mark": 27490,
+        "passmark_single_thread": 3916
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-13400": {
+      "socket": "LGA1700",
+      "perf_single": 91.8,
+      "perf_multi": 88.6,
+      "raw": {
+        "passmark_cpu_mark": 23896,
+        "passmark_single_thread": 3587
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-13400F": {
+      "socket": "LGA1700",
+      "perf_single": 92.9,
+      "perf_multi": 92.2,
+      "raw": {
+        "passmark_cpu_mark": 24871,
+        "passmark_single_thread": 3629
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-13490F": {
+      "socket": "LGA1700",
+      "perf_single": 98.3,
+      "perf_multi": 99.5,
+      "raw": {
+        "passmark_cpu_mark": 26834,
+        "passmark_single_thread": 3840
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-13500": {
+      "socket": "LGA1700",
+      "perf_single": 98.5,
+      "perf_multi": 113.6,
+      "raw": {
+        "passmark_cpu_mark": 30616,
+        "passmark_single_thread": 3847
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-13600": {
+      "socket": "LGA1700",
+      "perf_single": 102.9,
+      "perf_multi": 114.8,
+      "raw": {
+        "passmark_cpu_mark": 30943,
+        "passmark_single_thread": 4022
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-13600K": {
+      "socket": "LGA1700",
+      "perf_single": 105.2,
+      "perf_multi": 138.8,
+      "raw": {
+        "passmark_cpu_mark": 37425,
+        "passmark_single_thread": 4110
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-13600KF": {
+      "socket": "LGA1700",
+      "perf_single": 105.2,
+      "perf_multi": 138.3,
+      "raw": {
+        "passmark_cpu_mark": 37278,
+        "passmark_single_thread": 4111
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-14400": {
+      "socket": "LGA1700",
+      "perf_single": 95.8,
+      "perf_multi": 92.4,
+      "raw": {
+        "passmark_cpu_mark": 24909,
+        "passmark_single_thread": 3741
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-14400F": {
+      "socket": "LGA1700",
+      "perf_single": 94.7,
+      "perf_multi": 94.1,
+      "raw": {
+        "passmark_cpu_mark": 25374,
+        "passmark_single_thread": 3699
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-14490F": {
+      "socket": "LGA1700",
+      "perf_single": 100.8,
+      "perf_multi": 99.3,
+      "raw": {
+        "passmark_cpu_mark": 26766,
+        "passmark_single_thread": 3940
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-14500": {
+      "socket": "LGA1700",
+      "perf_single": 100.4,
+      "perf_multi": 112.8,
+      "raw": {
+        "passmark_cpu_mark": 30424,
+        "passmark_single_thread": 3924
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-14600": {
+      "socket": "LGA1700",
+      "perf_single": 106.5,
+      "perf_multi": 132.6,
+      "raw": {
+        "passmark_cpu_mark": 35743,
+        "passmark_single_thread": 4160
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-14600K": {
+      "socket": "LGA1700",
+      "perf_single": 109.1,
+      "perf_multi": 142.1,
+      "raw": {
+        "passmark_cpu_mark": 38322,
+        "passmark_single_thread": 4264
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i5-14600KF": {
+      "socket": "LGA1700",
+      "perf_single": 108.8,
+      "perf_multi": 141.7,
+      "raw": {
+        "passmark_cpu_mark": 38202,
+        "passmark_single_thread": 4251
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i7-12700": {
+      "socket": "LGA1700",
+      "perf_single": 98.3,
+      "perf_multi": 110.2,
+      "raw": {
+        "passmark_cpu_mark": 29719,
+        "passmark_single_thread": 3840
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i7-12700F": {
+      "socket": "LGA1700",
+      "perf_single": 98.3,
+      "perf_multi": 111.8,
+      "raw": {
+        "passmark_cpu_mark": 30132,
+        "passmark_single_thread": 3842
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i7-12700K": {
+      "socket": "LGA1700",
+      "perf_single": 102.4,
+      "perf_multi": 126.9,
+      "raw": {
+        "passmark_cpu_mark": 34212,
+        "passmark_single_thread": 4002
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i7-12700KF": {
+      "socket": "LGA1700",
+      "perf_single": 101.8,
+      "perf_multi": 125.6,
+      "raw": {
+        "passmark_cpu_mark": 33865,
+        "passmark_single_thread": 3979
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i7-13700": {
+      "socket": "LGA1700",
+      "perf_single": 104.7,
+      "perf_multi": 132.8,
+      "raw": {
+        "passmark_cpu_mark": 35801,
+        "passmark_single_thread": 4091
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i7-13700F": {
+      "socket": "LGA1700",
+      "perf_single": 105.4,
+      "perf_multi": 139.8,
+      "raw": {
+        "passmark_cpu_mark": 37706,
+        "passmark_single_thread": 4118
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i7-13700K": {
+      "socket": "LGA1700",
+      "perf_single": 110.7,
+      "perf_multi": 169.0,
+      "raw": {
+        "passmark_cpu_mark": 45567,
+        "passmark_single_thread": 4324
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i7-13700KF": {
+      "socket": "LGA1700",
+      "perf_single": 110.8,
+      "perf_multi": 168.7,
+      "raw": {
+        "passmark_cpu_mark": 45478,
+        "passmark_single_thread": 4330
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i7-13790F": {
+      "socket": "LGA1700",
+      "perf_single": 103.7,
+      "perf_multi": 153.1,
+      "raw": {
+        "passmark_cpu_mark": 41279,
+        "passmark_single_thread": 4051
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i7-14700": {
+      "socket": "LGA1700",
+      "perf_single": 108.3,
+      "perf_multi": 148.9,
+      "raw": {
+        "passmark_cpu_mark": 40137,
+        "passmark_single_thread": 4233
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i7-14700F": {
+      "socket": "LGA1700",
+      "perf_single": 108.9,
+      "perf_multi": 152.9,
+      "raw": {
+        "passmark_cpu_mark": 41226,
+        "passmark_single_thread": 4253
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i7-14700K": {
+      "socket": "LGA1700",
+      "perf_single": 114.0,
+      "perf_multi": 192.4,
+      "raw": {
+        "passmark_cpu_mark": 51875,
+        "passmark_single_thread": 4454
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i7-14700KF": {
+      "socket": "LGA1700",
+      "perf_single": 114.3,
+      "perf_multi": 192.4,
+      "raw": {
+        "passmark_cpu_mark": 51874,
+        "passmark_single_thread": 4466
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i7-14790F": {
+      "socket": "LGA1700",
+      "perf_single": 108.0,
+      "perf_multi": 151.2,
+      "raw": {
+        "passmark_cpu_mark": 40768,
+        "passmark_single_thread": 4220
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i9-12900": {
+      "socket": "LGA1700",
+      "perf_single": 102.5,
+      "perf_multi": 124.5,
+      "raw": {
+        "passmark_cpu_mark": 33578,
+        "passmark_single_thread": 4003
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i9-12900F": {
+      "socket": "LGA1700",
+      "perf_single": 102.7,
+      "perf_multi": 132.4,
+      "raw": {
+        "passmark_cpu_mark": 35691,
+        "passmark_single_thread": 4014
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i9-12900K": {
+      "socket": "LGA1700",
+      "perf_single": 105.7,
+      "perf_multi": 152.4,
+      "raw": {
+        "passmark_cpu_mark": 41085,
+        "passmark_single_thread": 4128
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i9-12900KF": {
+      "socket": "LGA1700",
+      "perf_single": 105.4,
+      "perf_multi": 149.9,
+      "raw": {
+        "passmark_cpu_mark": 40415,
+        "passmark_single_thread": 4117
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i9-12900KS": {
+      "socket": "LGA1700",
+      "perf_single": 110.6,
+      "perf_multi": 160.7,
+      "raw": {
+        "passmark_cpu_mark": 43334,
+        "passmark_single_thread": 4322
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i9-13900": {
+      "socket": "LGA1700",
+      "perf_single": 109.4,
+      "perf_multi": 164.8,
+      "raw": {
+        "passmark_cpu_mark": 44424,
+        "passmark_single_thread": 4276
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i9-13900F": {
+      "socket": "LGA1700",
+      "perf_single": 112.6,
+      "perf_multi": 177.6,
+      "raw": {
+        "passmark_cpu_mark": 47886,
+        "passmark_single_thread": 4399
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i9-13900K": {
+      "socket": "LGA1700",
+      "perf_single": 117.6,
+      "perf_multi": 215.1,
+      "raw": {
+        "passmark_cpu_mark": 58002,
+        "passmark_single_thread": 4594
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i9-13900KF": {
+      "socket": "LGA1700",
+      "perf_single": 117.2,
+      "perf_multi": 212.8,
+      "raw": {
+        "passmark_cpu_mark": 57375,
+        "passmark_single_thread": 4580
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i9-13900KS": {
+      "socket": "LGA1700",
+      "perf_single": 120.7,
+      "perf_multi": 223.8,
+      "raw": {
+        "passmark_cpu_mark": 60353,
+        "passmark_single_thread": 4715
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i9-14900": {
+      "socket": "LGA1700",
+      "perf_single": 110.7,
+      "perf_multi": 164.6,
+      "raw": {
+        "passmark_cpu_mark": 44372,
+        "passmark_single_thread": 4325
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i9-14900F": {
+      "socket": "LGA1700",
+      "perf_single": 115.3,
+      "perf_multi": 172.1,
+      "raw": {
+        "passmark_cpu_mark": 46409,
+        "passmark_single_thread": 4505
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i9-14900K": {
+      "socket": "LGA1700",
+      "perf_single": 120.0,
+      "perf_multi": 215.6,
+      "raw": {
+        "passmark_cpu_mark": 58137,
+        "passmark_single_thread": 4689
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i9-14900KF": {
+      "socket": "LGA1700",
+      "perf_single": 120.0,
+      "perf_multi": 215.2,
+      "raw": {
+        "passmark_cpu_mark": 58032,
+        "passmark_single_thread": 4689
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Core i9-14900KS": {
+      "socket": "LGA1700",
+      "perf_single": 123.0,
+      "perf_multi": 221.7,
+      "raw": {
+        "passmark_cpu_mark": 59776,
+        "passmark_single_thread": 4805
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    },
+    "Intel Pentium Gold G7400": {
+      "socket": "LGA1700",
+      "perf_single": 76.4,
+      "perf_multi": 24.9,
+      "raw": {
+        "passmark_cpu_mark": 6701,
+        "passmark_single_thread": 2984
+      },
+      "source": "passmark",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html",
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ],
+      "estimated": false
+    }
+  },
+  "gpu": {
+    "GeForce GTX 1050 Ti": {
+      "perf_gaming": 24.1,
+      "by_resolution": {
+        "1080p": 25.4,
+        "1440p": 24.1,
+        "4k": 30.0
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 1440p, 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "GeForce GTX 1060 6GB": {
+      "perf_gaming": 38.8,
+      "by_resolution": {
+        "1080p": 40.9,
+        "1440p": 38.8,
+        "4k": 48.3
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "GeForce GTX 1070": {
+      "perf_gaming": 55.7,
+      "by_resolution": {
+        "1080p": 57.0,
+        "1440p": 55.7,
+        "4k": 69.5
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "GeForce GTX 1070 Ti": {
+      "perf_gaming": 63.9,
+      "by_resolution": {
+        "1080p": 65.2,
+        "1440p": 63.9,
+        "4k": 79.6
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "GeForce GTX 1080": {
+      "perf_gaming": 66.2,
+      "by_resolution": {
+        "1080p": 67.7,
+        "1440p": 66.2,
+        "4k": 82.6
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "GeForce GTX 1080 Ti": {
+      "perf_gaming": 84.4,
+      "by_resolution": {
+        "1080p": 84.8,
+        "1440p": 84.4,
+        "4k": 119.0
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28"
+    },
+    "GeForce GTX 1630": {
+      "perf_gaming": 20.4,
+      "by_resolution": {
+        "1080p": 21.5,
+        "1440p": 20.4,
+        "4k": 25.4
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 1440p, 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "GeForce GTX 1650": {
+      "perf_gaming": 32.7,
+      "by_resolution": {
+        "1080p": 34.5,
+        "1440p": 32.7,
+        "4k": 40.8
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 1440p, 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "GeForce GTX 1650 GDDR6": {
+      "perf_gaming": 34.9,
+      "by_resolution": {
+        "1080p": 36.8,
+        "1440p": 34.9,
+        "4k": 43.5
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 1440p, 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "GeForce GTX 1650 Super": {
+      "perf_gaming": 35.6,
+      "by_resolution": {
+        "1080p": 43.3,
+        "1440p": 35.6,
+        "4k": 44.4
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "GeForce GTX 1660": {
+      "perf_gaming": 51.0,
+      "by_resolution": {
+        "1080p": 54.5,
+        "1440p": 51.0,
+        "4k": 63.6
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "GeForce GTX 1660 Super": {
+      "perf_gaming": 55.9,
+      "by_resolution": {
+        "1080p": 59.6,
+        "1440p": 55.9,
+        "4k": 69.8
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "GeForce GTX 1660 Ti": {
+      "perf_gaming": 55.9,
+      "by_resolution": {
+        "1080p": 59.6,
+        "1440p": 55.9,
+        "4k": 69.8
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "GeForce RTX 2060": {
+      "perf_gaming": 67.5,
+      "by_resolution": {
+        "1080p": 70.8,
+        "1440p": 67.5,
+        "4k": 84.1
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "GeForce RTX 2060 Super": {
+      "perf_gaming": 81.2,
+      "by_resolution": {
+        "1080p": 83.6,
+        "1440p": 81.2,
+        "4k": 101.3
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "GeForce RTX 2070": {
+      "perf_gaming": 87.1,
+      "by_resolution": {
+        "1080p": 89.1,
+        "1440p": 87.1,
+        "4k": 108.6
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "GeForce RTX 2070 Super": {
+      "perf_gaming": 98.2,
+      "by_resolution": {
+        "1080p": 99.0,
+        "1440p": 98.2,
+        "4k": 122.5
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "GeForce RTX 2080": {
+      "perf_gaming": 106.0,
+      "by_resolution": {
+        "1080p": 105.3,
+        "1440p": 106.0,
+        "4k": 132.2
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "GeForce RTX 2080 Super": {
+      "perf_gaming": 111.0,
+      "by_resolution": {
+        "1080p": 109.8,
+        "1440p": 111.0,
+        "4k": 148.1
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28"
+    },
+    "GeForce RTX 2080 Ti": {
+      "perf_gaming": 127.1,
+      "by_resolution": {
+        "1080p": 122.9,
+        "1440p": 127.1,
+        "4k": 175.3
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28"
+    },
+    "GeForce RTX 3050": {
+      "perf_gaming": 62.7,
+      "by_resolution": {
+        "1080p": 62.4,
+        "1440p": 62.7,
+        "4k": 72.6
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 3060 12GB": {
+      "perf_gaming": 88.0,
+      "by_resolution": {
+        "1080p": 86.0,
+        "1440p": 88.0,
+        "4k": 127.4
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 3060 Ti": {
+      "perf_gaming": 107.4,
+      "by_resolution": {
+        "1080p": 103.7,
+        "1440p": 107.4,
+        "4k": 111.5
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 3070": {
+      "perf_gaming": 122.5,
+      "by_resolution": {
+        "1080p": 121.9,
+        "1440p": 122.5,
+        "4k": 150.3
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 3070 Ti": {
+      "perf_gaming": 140.8,
+      "by_resolution": {
+        "1080p": 132.2,
+        "1440p": 140.8,
+        "4k": 149.7
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 3080": {
+      "perf_gaming": 172.5,
+      "by_resolution": {
+        "1080p": 156.1,
+        "1440p": 172.5,
+        "4k": 252.2
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 3080 12GB": {
+      "perf_gaming": 171.8,
+      "by_resolution": {
+        "1080p": 155.8,
+        "1440p": 171.8,
+        "4k": 268.9
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28"
+    },
+    "GeForce RTX 3080 Ti": {
+      "perf_gaming": 187.7,
+      "by_resolution": {
+        "1080p": 167.2,
+        "1440p": 187.7,
+        "4k": 293.0
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 3090": {
+      "perf_gaming": 192.6,
+      "by_resolution": {
+        "1080p": 171.8,
+        "1440p": 192.6,
+        "4k": 305.1
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 3090 Ti": {
+      "perf_gaming": 210.2,
+      "by_resolution": {
+        "1080p": 184.3,
+        "1440p": 210.2,
+        "4k": 340.8
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 4060": {
+      "perf_gaming": 100.0,
+      "by_resolution": {
+        "1080p": 100.0,
+        "1440p": 100.0,
+        "4k": 100.0
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 4060 Ti 16GB": {
+      "perf_gaming": 127.5,
+      "by_resolution": {
+        "1080p": 124.8,
+        "1440p": 127.5,
+        "4k": 179.6
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 4060 Ti 8GB": {
+      "perf_gaming": 123.9,
+      "by_resolution": {
+        "1080p": 123.1,
+        "1440p": 123.9,
+        "4k": 136.9
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 4070": {
+      "perf_gaming": 163.7,
+      "by_resolution": {
+        "1080p": 155.8,
+        "1440p": 163.7,
+        "4k": 236.9
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 4070 Super": {
+      "perf_gaming": 191.9,
+      "by_resolution": {
+        "1080p": 177.2,
+        "1440p": 191.9,
+        "4k": 282.8
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 4070 Ti": {
+      "perf_gaming": 206.3,
+      "by_resolution": {
+        "1080p": 188.9,
+        "1440p": 206.3,
+        "4k": 309.6
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 4070 Ti Super": {
+      "perf_gaming": 218.7,
+      "by_resolution": {
+        "1080p": 197.4,
+        "1440p": 218.7,
+        "4k": 336.3
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 4080": {
+      "perf_gaming": 247.5,
+      "by_resolution": {
+        "1080p": 219.9,
+        "1440p": 247.5,
+        "4k": 387.9
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 4080 Super": {
+      "perf_gaming": 249.6,
+      "by_resolution": {
+        "1080p": 222.2,
+        "1440p": 249.6,
+        "4k": 398.7
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 4090": {
+      "perf_gaming": 301.8,
+      "by_resolution": {
+        "1080p": 256.7,
+        "1440p": 301.8,
+        "4k": 512.1
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 5050": {
+      "perf_gaming": 95.4,
+      "by_resolution": {
+        "1080p": 96.9,
+        "1440p": 95.4,
+        "4k": 98.1
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 5060": {
+      "perf_gaming": 126.1,
+      "by_resolution": {
+        "1080p": 123.6,
+        "1440p": 126.1,
+        "4k": 124.8
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 5060 Ti 16GB": {
+      "perf_gaming": 154.6,
+      "by_resolution": {
+        "1080p": 147.0,
+        "1440p": 154.6,
+        "4k": 231.2
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 5060 Ti 8GB": {
+      "perf_gaming": 144.4,
+      "by_resolution": {
+        "1080p": 140.5,
+        "1440p": 144.4,
+        "4k": 161.8
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 5070": {
+      "perf_gaming": 202.8,
+      "by_resolution": {
+        "1080p": 185.5,
+        "1440p": 202.8,
+        "4k": 312.1
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 5070 Ti": {
+      "perf_gaming": 245.8,
+      "by_resolution": {
+        "1080p": 217.1,
+        "1440p": 245.8,
+        "4k": 394.3
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 5080": {
+      "perf_gaming": 270.1,
+      "by_resolution": {
+        "1080p": 233.3,
+        "1440p": 270.1,
+        "4k": 444.6
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "GeForce RTX 5090": {
+      "perf_gaming": 352.1,
+      "by_resolution": {
+        "1080p": 284.9,
+        "1440p": 352.1,
+        "4k": 636.9
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Intel Arc A380": {
+      "perf_gaming": 32.6,
+      "by_resolution": {
+        "1080p": 36.2,
+        "1440p": 32.6,
+        "4k": 40.6
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "Intel Arc A580": {
+      "perf_gaming": 82.0,
+      "by_resolution": {
+        "1080p": 83.3,
+        "1440p": 82.0,
+        "4k": 112.6
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28"
+    },
+    "Intel Arc A750": {
+      "perf_gaming": 90.1,
+      "by_resolution": {
+        "1080p": 90.3,
+        "1440p": 90.1,
+        "4k": 125.4
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28"
+    },
+    "Intel Arc A770 16GB": {
+      "perf_gaming": 100.7,
+      "by_resolution": {
+        "1080p": 98.2,
+        "1440p": 100.7,
+        "4k": 142.1
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28"
+    },
+    "Intel Arc A770 8GB": {
+      "perf_gaming": 96.5,
+      "by_resolution": {
+        "1080p": 96.2,
+        "1440p": 96.5,
+        "4k": 133.7
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28"
+    },
+    "Intel Arc B570": {
+      "perf_gaming": 93.3,
+      "by_resolution": {
+        "1080p": 88.6,
+        "1440p": 93.3,
+        "4k": 112.7
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Intel Arc B580": {
+      "perf_gaming": 106.7,
+      "by_resolution": {
+        "1080p": 100.0,
+        "1440p": 106.7,
+        "4k": 158.6
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Radeon RX 5500 XT 4GB": {
+      "perf_gaming": 40.3,
+      "by_resolution": {
+        "1080p": 42.5,
+        "1440p": 40.3,
+        "4k": 50.3
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 1440p, 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "Radeon RX 5500 XT 8GB": {
+      "perf_gaming": 47.4,
+      "by_resolution": {
+        "1080p": 50.5,
+        "1440p": 47.4,
+        "4k": 59.1
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "Radeon RX 5600 XT": {
+      "perf_gaming": 70.6,
+      "by_resolution": {
+        "1080p": 73.8,
+        "1440p": 70.6,
+        "4k": 88.1
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "Radeon RX 570 4GB": {
+      "perf_gaming": 33.4,
+      "by_resolution": {
+        "1080p": 35.8,
+        "1440p": 33.4,
+        "4k": 41.7
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "Radeon RX 5700": {
+      "perf_gaming": 78.3,
+      "by_resolution": {
+        "1080p": 82.4,
+        "1440p": 78.3,
+        "4k": 97.6
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "Radeon RX 5700 XT": {
+      "perf_gaming": 89.1,
+      "by_resolution": {
+        "1080p": 93.7,
+        "1440p": 89.1,
+        "4k": 118.1
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28"
+    },
+    "Radeon RX 580 8GB": {
+      "perf_gaming": 43.7,
+      "by_resolution": {
+        "1080p": 45.1,
+        "1440p": 43.7,
+        "4k": 54.5
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "Radeon RX 590": {
+      "perf_gaming": 48.8,
+      "by_resolution": {
+        "1080p": 50.2,
+        "1440p": 48.8,
+        "4k": 60.9
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "Radeon RX 6400": {
+      "perf_gaming": 29.3,
+      "by_resolution": {
+        "1080p": 30.9,
+        "1440p": 29.3,
+        "4k": 36.5
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 1440p, 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "Radeon RX 6500 XT": {
+      "perf_gaming": 30.2,
+      "by_resolution": {
+        "1080p": 39.1,
+        "1440p": 30.2,
+        "4k": 37.7
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28; 4k — нет в таблице, взята позиция с соседнего разрешения"
+    },
+    "Radeon RX 6600": {
+      "perf_gaming": 75.1,
+      "by_resolution": {
+        "1080p": 72.6,
+        "1440p": 75.1,
+        "4k": 83.4
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": true,
+      "estimated_fields": [
+        "by_resolution.1440p"
+      ],
+      "estimate_method": "значение TH 2026 отброшено (1440p 14.9% почти равно 4K 13.1% и на 28% ниже legacy); взято legacy × коэффициент моста"
+    },
+    "Radeon RX 6600 XT": {
+      "perf_gaming": 85.6,
+      "by_resolution": {
+        "1080p": 87.7,
+        "1440p": 85.6,
+        "4k": 99.4
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Radeon RX 6650 XT": {
+      "perf_gaming": 79.9,
+      "by_resolution": {
+        "1080p": 89.7,
+        "1440p": 79.9,
+        "4k": 108.9
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Radeon RX 6700": {
+      "perf_gaming": 105.5,
+      "by_resolution": {
+        "1080p": 110.0,
+        "1440p": 105.5,
+        "4k": 132.3
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28"
+    },
+    "Radeon RX 6700 XT": {
+      "perf_gaming": 114.4,
+      "by_resolution": {
+        "1080p": 110.8,
+        "1440p": 114.4,
+        "4k": 161.1
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Radeon RX 6750 XT": {
+      "perf_gaming": 121.1,
+      "by_resolution": {
+        "1080p": 116.2,
+        "1440p": 121.1,
+        "4k": 170.1
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Radeon RX 6800": {
+      "perf_gaming": 149.7,
+      "by_resolution": {
+        "1080p": 146.4,
+        "1440p": 149.7,
+        "4k": 204.4
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28"
+    },
+    "Radeon RX 6800 XT": {
+      "perf_gaming": 167.6,
+      "by_resolution": {
+        "1080p": 156.4,
+        "1440p": 167.6,
+        "4k": 242.7
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Radeon RX 6900 XT": {
+      "perf_gaming": 176.8,
+      "by_resolution": {
+        "1080p": 163.5,
+        "1440p": 176.8,
+        "4k": 258.0
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Radeon RX 6950 XT": {
+      "perf_gaming": 188.4,
+      "by_resolution": {
+        "1080p": 172.4,
+        "1440p": 188.4,
+        "4k": 277.7
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Radeon RX 7600": {
+      "perf_gaming": 95.8,
+      "by_resolution": {
+        "1080p": 97.7,
+        "1440p": 95.8,
+        "4k": 105.7
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Radeon RX 7600 XT": {
+      "perf_gaming": 105.6,
+      "by_resolution": {
+        "1080p": 117.4,
+        "1440p": 105.6,
+        "4k": 147.1
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": true,
+      "estimated_fields": [
+        "by_resolution.1080p"
+      ],
+      "estimate_method": "значение TH 2026 отброшено (1080p 50.1% при 1440p 30.0% — карта оказывается выше RTX 4060 Ti, похоже на ошибку в таблице); взято legacy × коэффициент моста"
+    },
+    "Radeon RX 7700 XT": {
+      "perf_gaming": 152.8,
+      "by_resolution": {
+        "1080p": 143.9,
+        "1440p": 152.8,
+        "4k": 218.5
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Radeon RX 7800 XT": {
+      "perf_gaming": 178.5,
+      "by_resolution": {
+        "1080p": 165.5,
+        "1440p": 178.5,
+        "4k": 259.2
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Radeon RX 7900 GRE": {
+      "perf_gaming": 191.5,
+      "by_resolution": {
+        "1080p": 173.4,
+        "1440p": 191.5,
+        "4k": 279.0
+      },
+      "source": "tomshardware-legacy",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+      "estimated": true,
+      "estimate_method": "таблица legacy 2022–2024 (другой стенд и игры), нормирована на RTX 4060 той же таблицы и приведена к шкале 2026 медианным коэффициентом по общим картам: 1080p ×1.08, 1440p ×1.03, 4k ×1.28"
+    },
+    "Radeon RX 7900 XT": {
+      "perf_gaming": 227.5,
+      "by_resolution": {
+        "1080p": 203.1,
+        "1440p": 227.5,
+        "4k": 343.9
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Radeon RX 7900 XTX": {
+      "perf_gaming": 257.4,
+      "by_resolution": {
+        "1080p": 225.9,
+        "1440p": 257.4,
+        "4k": 405.7
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Radeon RX 9060 XT 16GB": {
+      "perf_gaming": 141.5,
+      "by_resolution": {
+        "1080p": 137.3,
+        "1440p": 141.5,
+        "4k": 201.9
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Radeon RX 9060 XT 8GB": {
+      "perf_gaming": 131.3,
+      "by_resolution": {
+        "1080p": 130.2,
+        "1440p": 131.3,
+        "4k": 170.7
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Radeon RX 9070": {
+      "perf_gaming": 218.7,
+      "by_resolution": {
+        "1080p": 196.9,
+        "1440p": 218.7,
+        "4k": 331.8
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Radeon RX 9070 GRE": {
+      "perf_gaming": 182.4,
+      "by_resolution": {
+        "1080p": 168.7,
+        "1440p": 182.4,
+        "4k": 266.2
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    },
+    "Radeon RX 9070 XT": {
+      "perf_gaming": 245.4,
+      "by_resolution": {
+        "1080p": 219.1,
+        "1440p": 245.4,
+        "4k": 378.3
+      },
+      "source": "tomshardware-2026",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "estimated": false
+    }
+  }
+}

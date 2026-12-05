@@ -1,0 +1,1642 @@
+{
+  "_comment": "Сырые числа из основных источников. Только значения для нужных моделей, без копирования таблиц. Формат CPU: [cpu_mark, single_thread]; null = нет в источнике. Нормализацию делает tools/build_perf_index.py.",
+  "retrieved": "2026-12-05",
+  "sources": {
+    "passmark_multi": {
+      "title": "PassMark CPU Mark (High End / High Mid Range charts)",
+      "urls": [
+        "https://www.cpubenchmark.net/high_end_cpus.html",
+        "https://cpubenchmark.net/mid_range_cpus.html"
+      ]
+    },
+    "passmark_single": {
+      "title": "PassMark Single Thread Rating (desktop)",
+      "urls": [
+        "https://www.cpubenchmark.net/single-thread/desktop"
+      ]
+    },
+    "th_gpu_2026": {
+      "title": "Tom's Hardware GPU Benchmarks Hierarchy 2026, rasterization (testbed Ryzen 7 9800X3D, updated 2026-06-24)",
+      "urls": [
+        "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html"
+      ]
+    },
+    "th_gpu_legacy": {
+      "title": "Tom's Hardware GPU Hierarchy, legacy 2022–2024 rasterization table (testbed Core i9-12900K)",
+      "urls": [
+        "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html"
+      ]
+    },
+    "th_cpu_2026": {
+      "title": "Tom's Hardware CPU Benchmarks Hierarchy 2026 (updated 2026-11-20), только для сверки",
+      "urls": [
+        "https://tomshardware.com/reviews/cpu-hierarchy,4312.html"
+      ]
+    }
+  },
+  "cpu": {
+    "AM5": {
+      "AMD Ryzen 5 7400F": [
+        25643,
+        3684
+      ],
+      "AMD Ryzen 5 7500F": [
+        26486,
+        3824
+      ],
+      "AMD Ryzen 5 7600": [
+        26962,
+        3907
+      ],
+      "AMD Ryzen 5 7600X": [
+        28250,
+        4128
+      ],
+      "AMD Ryzen 5 7600X3D": [
+        25844,
+        3608
+      ],
+      "AMD Ryzen 5 7500X3D": [
+        25034,
+        3498
+      ],
+      "AMD Ryzen 7 7700": [
+        34305,
+        4050
+      ],
+      "AMD Ryzen 7 7700X": [
+        35464,
+        4175
+      ],
+      "AMD Ryzen 7 7800X3D": [
+        34282,
+        3759
+      ],
+      "AMD Ryzen 7 7700X3D": [
+        32795,
+        3543
+      ],
+      "AMD Ryzen 9 7900": [
+        48007,
+        4120
+      ],
+      "AMD Ryzen 9 7900X": [
+        51201,
+        4225
+      ],
+      "AMD Ryzen 9 7900X3D": [
+        50187,
+        4117
+      ],
+      "AMD Ryzen 9 7950X": [
+        62112,
+        4251
+      ],
+      "AMD Ryzen 9 7950X3D": [
+        62304,
+        4144
+      ],
+      "AMD Ryzen 3 8300G": [
+        14019,
+        3787
+      ],
+      "AMD Ryzen 5 8400F": [
+        24344,
+        3684
+      ],
+      "AMD Ryzen 5 8500G": [
+        21340,
+        3874
+      ],
+      "AMD Ryzen 5 8600G": [
+        25162,
+        3876
+      ],
+      "AMD Ryzen 7 8700F": [
+        30815,
+        3871
+      ],
+      "AMD Ryzen 7 8700G": [
+        31462,
+        3919
+      ],
+      "AMD Ryzen 5 9500F": [
+        28185,
+        4255
+      ],
+      "AMD Ryzen 5 9600": [
+        29255,
+        4379
+      ],
+      "AMD Ryzen 5 9600X": [
+        29999,
+        4569
+      ],
+      "AMD Ryzen 7 9700F": [
+        35437,
+        4680
+      ],
+      "AMD Ryzen 7 9700X": [
+        36905,
+        4643
+      ],
+      "AMD Ryzen 7 9800X3D": [
+        39913,
+        4420
+      ],
+      "AMD Ryzen 7 9850X3D": [
+        41333,
+        4705
+      ],
+      "AMD Ryzen 9 9900X": [
+        54276,
+        4670
+      ],
+      "AMD Ryzen 9 9900X3D": [
+        56034,
+        4628
+      ],
+      "AMD Ryzen 9 9950X": [
+        65680,
+        4726
+      ],
+      "AMD Ryzen 9 9950X3D": [
+        70113,
+        4737
+      ],
+      "AMD Ryzen 9 9950X3D2": [
+        72162,
+        4671
+      ]
+    },
+    "AM4": {
+      "AMD Athlon 200GE": [
+        4098,
+        null
+      ],
+      "AMD Athlon 220GE": [
+        4444,
+        null
+      ],
+      "AMD Athlon 240GE": [
+        4566,
+        1965
+      ],
+      "AMD Athlon 300GE": [
+        4284,
+        1888
+      ],
+      "AMD Athlon 320GE": [
+        4393,
+        1905
+      ],
+      "AMD Athlon 3000G": [
+        4432,
+        1946
+      ],
+      "AMD Athlon Gold 3150G": [
+        6922,
+        2212
+      ],
+      "AMD Athlon Silver 3050GE": [
+        4545,
+        null
+      ],
+      "AMD Ryzen 3 1200": [
+        6270,
+        1926
+      ],
+      "AMD Ryzen 3 1300X": [
+        6927,
+        2121
+      ],
+      "AMD Ryzen 5 1400": [
+        7748,
+        1890
+      ],
+      "AMD Ryzen 5 1500X": [
+        9063,
+        2106
+      ],
+      "AMD Ryzen 5 1600": [
+        12239,
+        2063
+      ],
+      "AMD Ryzen 5 1600X": [
+        12986,
+        2189
+      ],
+      "AMD Ryzen 7 1700": [
+        14722,
+        1996
+      ],
+      "AMD Ryzen 7 1700X": [
+        15576,
+        2098
+      ],
+      "AMD Ryzen 7 1800X": [
+        16263,
+        2196
+      ],
+      "AMD Ryzen 3 2200G": [
+        6698,
+        2035
+      ],
+      "AMD Ryzen 3 2200GE": [
+        5966,
+        1927
+      ],
+      "AMD Ryzen 3 2300X": [
+        7573,
+        2334
+      ],
+      "AMD Ryzen 5 2400G": [
+        8704,
+        2139
+      ],
+      "AMD Ryzen 5 2400GE": [
+        7112,
+        2046
+      ],
+      "AMD Ryzen 5 2500X": [
+        9377,
+        2317
+      ],
+      "AMD Ryzen 5 2600": [
+        13115,
+        2233
+      ],
+      "AMD Ryzen 5 2600X": [
+        13856,
+        2377
+      ],
+      "AMD Ryzen 7 2700": [
+        15573,
+        2169
+      ],
+      "AMD Ryzen 7 2700E": [
+        14657,
+        2410
+      ],
+      "AMD Ryzen 7 2700X": [
+        17403,
+        2412
+      ],
+      "AMD Ryzen 3 3100": [
+        11500,
+        2410
+      ],
+      "AMD Ryzen 3 3200G": [
+        6966,
+        2180
+      ],
+      "AMD Ryzen 3 3200GE": [
+        7091,
+        2186
+      ],
+      "AMD Ryzen 3 3300X": [
+        12577,
+        2669
+      ],
+      "AMD Ryzen 5 3350G": [
+        8864,
+        2224
+      ],
+      "AMD Ryzen 5 3350GE": [
+        9012,
+        2263
+      ],
+      "AMD Ryzen 5 3400G": [
+        9144,
+        2303
+      ],
+      "AMD Ryzen 5 3400GE": [
+        8639,
+        2246
+      ],
+      "AMD Ryzen 5 3500": [
+        12746,
+        2493
+      ],
+      "AMD Ryzen 5 3500X": [
+        13159,
+        2501
+      ],
+      "AMD Ryzen 5 3600": [
+        17643,
+        2557
+      ],
+      "AMD Ryzen 5 3600X": [
+        18108,
+        2645
+      ],
+      "AMD Ryzen 5 3600XT": [
+        18498,
+        2746
+      ],
+      "AMD Ryzen 7 3700X": [
+        22372,
+        2654
+      ],
+      "AMD Ryzen 7 3800X": [
+        22940,
+        2709
+      ],
+      "AMD Ryzen 7 3800XT": [
+        23385,
+        2797
+      ],
+      "AMD Ryzen 9 3900": [
+        30523,
+        2605
+      ],
+      "AMD Ryzen 9 3900X": [
+        32462,
+        2702
+      ],
+      "AMD Ryzen 9 3900XT": [
+        32446,
+        2743
+      ],
+      "AMD Ryzen 9 3950X": [
+        38378,
+        2701
+      ],
+      "AMD Ryzen 3 4100": [
+        11033,
+        2531
+      ],
+      "AMD Ryzen 3 4300G": [
+        10088,
+        2450
+      ],
+      "AMD Ryzen 3 4300GE": [
+        11148,
+        2536
+      ],
+      "AMD Ryzen 5 4400G": [
+        17160,
+        2711
+      ],
+      "AMD Ryzen 5 4500": [
+        15912,
+        2584
+      ],
+      "AMD Ryzen 5 4600G": [
+        15913,
+        2647
+      ],
+      "AMD Ryzen 5 4600GE": [
+        15762,
+        2628
+      ],
+      "AMD Ryzen 7 4700G": [
+        20107,
+        2730
+      ],
+      "AMD Ryzen 7 4700GE": [
+        19620,
+        2680
+      ],
+      "AMD Ryzen 3 5300G": [
+        13005,
+        3055
+      ],
+      "AMD Ryzen 3 5300GE": [
+        12762,
+        3071
+      ],
+      "AMD Ryzen 5 5500": [
+        19245,
+        3062
+      ],
+      "AMD Ryzen 5 5500F": [
+        20330,
+        null
+      ],
+      "AMD Ryzen 5 5500GT": [
+        19071,
+        3079
+      ],
+      "AMD Ryzen 5 5500X3D": [
+        20272,
+        2939
+      ],
+      "AMD Ryzen 5 5600": [
+        21489,
+        3254
+      ],
+      "AMD Ryzen 5 5600F": [
+        19236,
+        2872
+      ],
+      "AMD Ryzen 5 5600G": [
+        19612,
+        3178
+      ],
+      "AMD Ryzen 5 5600GE": [
+        18022,
+        3175
+      ],
+      "AMD Ryzen 5 5600GT": [
+        20061,
+        3334
+      ],
+      "AMD Ryzen 5 5600T": [
+        21824,
+        3313
+      ],
+      "AMD Ryzen 5 5600X": [
+        21819,
+        3366
+      ],
+      "AMD Ryzen 5 5600X3D": [
+        22007,
+        3186
+      ],
+      "AMD Ryzen 5 5600XT": [
+        22261,
+        3466
+      ],
+      "AMD Ryzen 7 5700": [
+        24172,
+        3298
+      ],
+      "AMD Ryzen 7 5700G": [
+        24200,
+        3281
+      ],
+      "AMD Ryzen 7 5700GE": [
+        21484,
+        3328
+      ],
+      "AMD Ryzen 7 5700X": [
+        26537,
+        3386
+      ],
+      "AMD Ryzen 7 5700X3D": [
+        26307,
+        2969
+      ],
+      "AMD Ryzen 7 5800": [
+        25620,
+        3374
+      ],
+      "AMD Ryzen 7 5800X": [
+        27648,
+        3449
+      ],
+      "AMD Ryzen 7 5800X3D": [
+        28293,
+        3233
+      ],
+      "AMD Ryzen 7 5800XT": [
+        28022,
+        3532
+      ],
+      "AMD Ryzen 9 5900": [
+        33958,
+        3435
+      ],
+      "AMD Ryzen 9 5900X": [
+        38880,
+        3465
+      ],
+      "AMD Ryzen 9 5900XT": [
+        43872,
+        3479
+      ],
+      "AMD Ryzen 9 5950X": [
+        45223,
+        3477
+      ]
+    },
+    "LGA1700": {
+      "Intel Celeron G6900": [
+        4471,
+        2666
+      ],
+      "Intel Pentium Gold G7400": [
+        6701,
+        2984
+      ],
+      "Intel 300": [
+        7231,
+        3201
+      ],
+      "Intel Core i3-12100": [
+        12558,
+        3244
+      ],
+      "Intel Core i3-12100F": [
+        13948,
+        3432
+      ],
+      "Intel Core i3-12300": [
+        14365,
+        3552
+      ],
+      "Intel Core i3-13100": [
+        14123,
+        3539
+      ],
+      "Intel Core i3-13100F": [
+        14643,
+        3599
+      ],
+      "Intel Core i3-14100": [
+        15107,
+        3760
+      ],
+      "Intel Core i3-14100F": [
+        15400,
+        3775
+      ],
+      "Intel Core i5-12400": [
+        18839,
+        3466
+      ],
+      "Intel Core i5-12400F": [
+        19513,
+        3484
+      ],
+      "Intel Core i5-12490F": [
+        20305,
+        3687
+      ],
+      "Intel Core i5-12500": [
+        19680,
+        3645
+      ],
+      "Intel Core i5-12600": [
+        21269,
+        3814
+      ],
+      "Intel Core i5-12600K": [
+        27502,
+        3917
+      ],
+      "Intel Core i5-12600KF": [
+        27490,
+        3916
+      ],
+      "Intel Core i7-12700": [
+        29719,
+        3840
+      ],
+      "Intel Core i7-12700F": [
+        30132,
+        3842
+      ],
+      "Intel Core i7-12700K": [
+        34212,
+        4002
+      ],
+      "Intel Core i7-12700KF": [
+        33865,
+        3979
+      ],
+      "Intel Core i9-12900": [
+        33578,
+        4003
+      ],
+      "Intel Core i9-12900F": [
+        35691,
+        4014
+      ],
+      "Intel Core i9-12900K": [
+        41085,
+        4128
+      ],
+      "Intel Core i9-12900KF": [
+        40415,
+        4117
+      ],
+      "Intel Core i9-12900KS": [
+        43334,
+        4322
+      ],
+      "Intel Core i5-13400": [
+        23896,
+        3587
+      ],
+      "Intel Core i5-13400F": [
+        24871,
+        3629
+      ],
+      "Intel Core i5-13490F": [
+        26834,
+        3840
+      ],
+      "Intel Core i5-13500": [
+        30616,
+        3847
+      ],
+      "Intel Core i5-13600": [
+        30943,
+        4022
+      ],
+      "Intel Core i5-13600K": [
+        37425,
+        4110
+      ],
+      "Intel Core i5-13600KF": [
+        37278,
+        4111
+      ],
+      "Intel Core i7-13700": [
+        35801,
+        4091
+      ],
+      "Intel Core i7-13700F": [
+        37706,
+        4118
+      ],
+      "Intel Core i7-13700K": [
+        45567,
+        4324
+      ],
+      "Intel Core i7-13700KF": [
+        45478,
+        4330
+      ],
+      "Intel Core i7-13790F": [
+        41279,
+        4051
+      ],
+      "Intel Core i9-13900": [
+        44424,
+        4276
+      ],
+      "Intel Core i9-13900F": [
+        47886,
+        4399
+      ],
+      "Intel Core i9-13900K": [
+        58002,
+        4594
+      ],
+      "Intel Core i9-13900KF": [
+        57375,
+        4580
+      ],
+      "Intel Core i9-13900KS": [
+        60353,
+        4715
+      ],
+      "Intel Core i5-14400": [
+        24909,
+        3741
+      ],
+      "Intel Core i5-14400F": [
+        25374,
+        3699
+      ],
+      "Intel Core i5-14490F": [
+        26766,
+        3940
+      ],
+      "Intel Core i5-14500": [
+        30424,
+        3924
+      ],
+      "Intel Core i5-14600": [
+        35743,
+        4160
+      ],
+      "Intel Core i5-14600K": [
+        38322,
+        4264
+      ],
+      "Intel Core i5-14600KF": [
+        38202,
+        4251
+      ],
+      "Intel Core i7-14700": [
+        40137,
+        4233
+      ],
+      "Intel Core i7-14700F": [
+        41226,
+        4253
+      ],
+      "Intel Core i7-14700K": [
+        51875,
+        4454
+      ],
+      "Intel Core i7-14700KF": [
+        51874,
+        4466
+      ],
+      "Intel Core i7-14790F": [
+        40768,
+        4220
+      ],
+      "Intel Core i9-14900": [
+        44372,
+        4325
+      ],
+      "Intel Core i9-14900F": [
+        46409,
+        4505
+      ],
+      "Intel Core i9-14900K": [
+        58137,
+        4689
+      ],
+      "Intel Core i9-14900KF": [
+        58032,
+        4689
+      ],
+      "Intel Core i9-14900KS": [
+        59776,
+        4805
+      ],
+      "Intel Core 5 120": [
+        19127,
+        3575
+      ],
+      "Intel Core 5 120F": [
+        21477,
+        3636
+      ]
+    },
+    "LGA1851": {
+      "Intel Core Ultra 3 205": [
+        26082,
+        4572
+      ],
+      "Intel Core Ultra 5 225": [
+        30379,
+        4415
+      ],
+      "Intel Core Ultra 5 225F": [
+        30925,
+        4397
+      ],
+      "Intel Core Ultra 5 230F": [
+        32145,
+        4537
+      ],
+      "Intel Core Ultra 5 235": [
+        36539,
+        4383
+      ],
+      "Intel Core Ultra 5 245": [
+        39940,
+        4442
+      ],
+      "Intel Core Ultra 5 245K": [
+        42970,
+        4715
+      ],
+      "Intel Core Ultra 5 245KF": [
+        43013,
+        4716
+      ],
+      "Intel Core Ultra 5 250K Plus": [
+        51555,
+        4747
+      ],
+      "Intel Core Ultra 5 250KF Plus": [
+        50994,
+        4791
+      ],
+      "Intel Core Ultra 7 265": [
+        48300,
+        4620
+      ],
+      "Intel Core Ultra 7 265F": [
+        49593,
+        4758
+      ],
+      "Intel Core Ultra 7 265K": [
+        58563,
+        4929
+      ],
+      "Intel Core Ultra 7 265KF": [
+        58414,
+        4925
+      ],
+      "Intel Core Ultra 7 270K Plus": [
+        68465,
+        5073
+      ],
+      "Intel Core Ultra 9 285": [
+        57900,
+        4909
+      ],
+      "Intel Core Ultra 9 285K": [
+        67224,
+        5087
+      ],
+      "Intel Core Ultra 9 290K Plus": [
+        60860,
+        4823
+      ]
+    }
+  },
+  "cpu_estimates": {
+    "_comment": "Нет single thread в PassMark (обрезан хвост списка / нет позиции). Оценка: близкий родственник × отношение частот boost.",
+    "AMD Athlon 200GE": {
+      "single": 1797,
+      "method": "240GE 1965 × 3.2/3.5 ГГц"
+    },
+    "AMD Athlon 220GE": {
+      "single": 1909,
+      "method": "240GE 1965 × 3.4/3.5 ГГц"
+    },
+    "AMD Athlon Silver 3050GE": {
+      "single": 1909,
+      "method": "Athlon 220GE (Zen, 3.4 ГГц), та же оценка"
+    },
+    "AMD Ryzen 5 5500F": {
+      "single": 3062,
+      "method": "= Ryzen 5 5500 (тот же Cezanne 6C, 4.2 ГГц boost)"
+    }
+  },
+  "gpu_2026": {
+    "_comment": "Tom's Hardware 2026, проценты от RTX 5090: [1080p ultra, 1440p ultra, 4K ultra].",
+    "GeForce RTX 5090": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "GeForce RTX 4090": [
+      90.1,
+      85.7,
+      80.4
+    ],
+    "GeForce RTX 5080": [
+      81.9,
+      76.7,
+      69.8
+    ],
+    "Radeon RX 7900 XTX": [
+      79.3,
+      73.1,
+      63.7
+    ],
+    "GeForce RTX 4080 Super": [
+      78.0,
+      70.9,
+      62.6
+    ],
+    "GeForce RTX 4080": [
+      77.2,
+      70.3,
+      60.9
+    ],
+    "GeForce RTX 5070 Ti": [
+      76.2,
+      69.8,
+      61.9
+    ],
+    "Radeon RX 9070 XT": [
+      76.9,
+      69.7,
+      59.4
+    ],
+    "Radeon RX 7900 XT": [
+      71.3,
+      64.6,
+      54.0
+    ],
+    "GeForce RTX 4070 Ti Super": [
+      69.3,
+      62.1,
+      52.8
+    ],
+    "Radeon RX 9070": [
+      69.1,
+      62.1,
+      52.1
+    ],
+    "GeForce RTX 3090 Ti": [
+      64.7,
+      59.7,
+      53.5
+    ],
+    "GeForce RTX 4070 Ti": [
+      66.3,
+      58.6,
+      48.6
+    ],
+    "GeForce RTX 5070": [
+      65.1,
+      57.6,
+      49.0
+    ],
+    "GeForce RTX 3090": [
+      60.3,
+      54.7,
+      47.9
+    ],
+    "GeForce RTX 4070 Super": [
+      62.2,
+      54.5,
+      44.4
+    ],
+    "Radeon RX 6950 XT": [
+      60.5,
+      53.5,
+      43.6
+    ],
+    "GeForce RTX 3080 Ti": [
+      58.7,
+      53.3,
+      46.0
+    ],
+    "Radeon RX 9070 GRE": [
+      59.2,
+      51.8,
+      41.8
+    ],
+    "Radeon RX 7800 XT": [
+      58.1,
+      50.7,
+      40.7
+    ],
+    "Radeon RX 6900 XT": [
+      57.4,
+      50.2,
+      40.5
+    ],
+    "GeForce RTX 3080": [
+      54.8,
+      49.0,
+      39.6
+    ],
+    "Radeon RX 6800 XT": [
+      54.9,
+      47.6,
+      38.1
+    ],
+    "GeForce RTX 4070": [
+      54.7,
+      46.5,
+      37.2
+    ],
+    "GeForce RTX 5060 Ti 16GB": [
+      51.6,
+      43.9,
+      36.3
+    ],
+    "Radeon RX 7700 XT": [
+      50.5,
+      43.4,
+      34.3
+    ],
+    "Radeon RX 9060 XT 16GB": [
+      48.2,
+      40.2,
+      31.7
+    ],
+    "GeForce RTX 5060 Ti 8GB": [
+      49.3,
+      41.0,
+      25.4
+    ],
+    "GeForce RTX 3070 Ti": [
+      46.4,
+      40.0,
+      23.5
+    ],
+    "Radeon RX 9060 XT 8GB": [
+      45.7,
+      37.3,
+      26.8
+    ],
+    "GeForce RTX 4060 Ti 16GB": [
+      43.8,
+      36.2,
+      28.2
+    ],
+    "Radeon RX 7600 XT": [
+      50.1,
+      30.0,
+      23.1
+    ],
+    "GeForce RTX 3070": [
+      42.8,
+      34.8,
+      23.6
+    ],
+    "GeForce RTX 4060 Ti 8GB": [
+      43.2,
+      35.2,
+      21.5
+    ],
+    "Radeon RX 6750 XT": [
+      40.8,
+      34.4,
+      26.7
+    ],
+    "GeForce RTX 5060": [
+      43.4,
+      35.8,
+      19.6
+    ],
+    "Radeon RX 6700 XT": [
+      38.9,
+      32.5,
+      25.3
+    ],
+    "Intel Arc B580": [
+      35.1,
+      30.3,
+      24.9
+    ],
+    "GeForce RTX 3060 Ti": [
+      36.4,
+      30.5,
+      17.5
+    ],
+    "GeForce RTX 4060": [
+      35.1,
+      28.4,
+      15.7
+    ],
+    "Radeon RX 7600": [
+      34.3,
+      27.2,
+      16.6
+    ],
+    "GeForce RTX 5050": [
+      34.0,
+      27.1,
+      15.4
+    ],
+    "Intel Arc B570": [
+      31.1,
+      26.5,
+      17.7
+    ],
+    "GeForce RTX 3060 12GB": [
+      30.2,
+      25.0,
+      20.0
+    ],
+    "Radeon RX 6650 XT": [
+      31.5,
+      22.7,
+      17.1
+    ],
+    "Radeon RX 6600 XT": [
+      30.8,
+      24.3,
+      15.6
+    ],
+    "Radeon RX 6600": [
+      25.5,
+      14.9,
+      13.1
+    ],
+    "GeForce RTX 3050": [
+      21.9,
+      17.8,
+      11.4
+    ]
+  },
+  "gpu_legacy": {
+    "_comment": "Tom's Hardware legacy 2022–2024, проценты от RTX 4090: [1080p ultra, 1440p ultra, 4K ultra]; null = нет значения. Используется только для чипов, которых нет в таблице 2026, и для сверки.",
+    "GeForce RTX 4090": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "Radeon RX 7900 XTX": [
+      96.7,
+      92.6,
+      83.1
+    ],
+    "GeForce RTX 4080 Super": [
+      96.2,
+      91.0,
+      80.3
+    ],
+    "GeForce RTX 4080": [
+      95.4,
+      89.3,
+      78.0
+    ],
+    "Radeon RX 7900 XT": [
+      93.4,
+      86.1,
+      71.0
+    ],
+    "GeForce RTX 4070 Ti Super": [
+      92.3,
+      83.5,
+      68.7
+    ],
+    "GeForce RTX 4070 Ti": [
+      89.8,
+      79.8,
+      63.8
+    ],
+    "Radeon RX 7900 GRE": [
+      88.1,
+      78.0,
+      60.5
+    ],
+    "GeForce RTX 4070 Super": [
+      87.1,
+      75.2,
+      57.8
+    ],
+    "Radeon RX 6950 XT": [
+      84.7,
+      75.3,
+      58.6
+    ],
+    "GeForce RTX 3090 Ti": [
+      84.7,
+      77.1,
+      66.3
+    ],
+    "Radeon RX 7800 XT": [
+      83.9,
+      72.4,
+      54.4
+    ],
+    "GeForce RTX 3090": [
+      81.4,
+      72.5,
+      61.8
+    ],
+    "Radeon RX 6900 XT": [
+      80.9,
+      69.9,
+      53.5
+    ],
+    "GeForce RTX 3080 Ti": [
+      80.4,
+      71.1,
+      60.1
+    ],
+    "Radeon RX 6800 XT": [
+      79.6,
+      67.8,
+      50.6
+    ],
+    "GeForce RTX 3080 12GB": [
+      79.2,
+      70.0,
+      58.3
+    ],
+    "GeForce RTX 4070": [
+      79.2,
+      66.9,
+      50.0
+    ],
+    "GeForce RTX 3080": [
+      76.0,
+      66.0,
+      54.1
+    ],
+    "Radeon RX 7700 XT": [
+      75.3,
+      63.4,
+      45.0
+    ],
+    "Radeon RX 6800": [
+      74.4,
+      61.0,
+      44.3
+    ],
+    "GeForce RTX 3070 Ti": [
+      67.5,
+      56.7,
+      41.7
+    ],
+    "Radeon RX 6750 XT": [
+      66.8,
+      52.9,
+      37.4
+    ],
+    "GeForce RTX 4060 Ti 16GB": [
+      65.3,
+      51.8,
+      36.4
+    ],
+    "GeForce RTX 4060 Ti 8GB": [
+      65.1,
+      51.7,
+      34.6
+    ],
+    "Radeon RX 6700 XT": [
+      64.3,
+      50.3,
+      35.3
+    ],
+    "GeForce RTX 3070": [
+      64.1,
+      53.2,
+      38.8
+    ],
+    "GeForce RTX 2080 Ti": [
+      62.5,
+      51.8,
+      38.0
+    ],
+    "Radeon RX 7600 XT": [
+      59.7,
+      45.1,
+      32.4
+    ],
+    "GeForce RTX 3060 Ti": [
+      58.9,
+      47.9,
+      null
+    ],
+    "Radeon RX 6700": [
+      55.9,
+      43.0,
+      28.7
+    ],
+    "GeForce RTX 2080 Super": [
+      55.8,
+      45.2,
+      32.1
+    ],
+    "GeForce RTX 4060": [
+      55.1,
+      41.9,
+      27.8
+    ],
+    "GeForce RTX 2080": [
+      53.5,
+      43.2,
+      null
+    ],
+    "Radeon RX 7600": [
+      53.2,
+      39.2,
+      25.4
+    ],
+    "Radeon RX 6650 XT": [
+      50.4,
+      37.3,
+      null
+    ],
+    "GeForce RTX 2070 Super": [
+      50.3,
+      40.0,
+      null
+    ],
+    "Intel Arc A770 16GB": [
+      49.9,
+      41.0,
+      30.8
+    ],
+    "Intel Arc A770 8GB": [
+      48.9,
+      39.3,
+      29.0
+    ],
+    "Radeon RX 6600 XT": [
+      48.5,
+      35.7,
+      null
+    ],
+    "Radeon RX 5700 XT": [
+      47.6,
+      36.3,
+      25.6
+    ],
+    "GeForce RTX 3060 12GB": [
+      46.9,
+      36.9,
+      null
+    ],
+    "Intel Arc A750": [
+      45.9,
+      36.7,
+      27.2
+    ],
+    "GeForce RTX 2070": [
+      45.3,
+      35.5,
+      null
+    ],
+    "GeForce GTX 1080 Ti": [
+      43.1,
+      34.4,
+      25.8
+    ],
+    "GeForce RTX 2060 Super": [
+      42.5,
+      33.1,
+      null
+    ],
+    "Radeon RX 6600": [
+      42.3,
+      30.6,
+      null
+    ],
+    "Intel Arc A580": [
+      42.3,
+      33.4,
+      24.4
+    ],
+    "Radeon RX 5700": [
+      41.9,
+      31.9,
+      null
+    ],
+    "Radeon RX 5600 XT": [
+      37.5,
+      28.8,
+      null
+    ],
+    "GeForce RTX 2060": [
+      36.0,
+      27.5,
+      null
+    ],
+    "GeForce GTX 1080": [
+      34.4,
+      27.0,
+      null
+    ],
+    "GeForce RTX 3050": [
+      33.7,
+      26.4,
+      null
+    ],
+    "GeForce GTX 1070 Ti": [
+      33.1,
+      26.0,
+      null
+    ],
+    "GeForce GTX 1660 Super": [
+      30.3,
+      22.8,
+      null
+    ],
+    "GeForce GTX 1660 Ti": [
+      30.3,
+      22.8,
+      null
+    ],
+    "GeForce GTX 1070": [
+      29.0,
+      22.7,
+      null
+    ],
+    "GeForce GTX 1660": [
+      27.7,
+      20.8,
+      null
+    ],
+    "Radeon RX 5500 XT 8GB": [
+      25.7,
+      19.3,
+      null
+    ],
+    "Radeon RX 590": [
+      25.5,
+      19.9,
+      null
+    ],
+    "Radeon RX 580 8GB": [
+      22.9,
+      17.8,
+      null
+    ],
+    "GeForce GTX 1650 Super": [
+      22.0,
+      14.5,
+      null
+    ],
+    "Radeon RX 5500 XT 4GB": [
+      21.6,
+      null,
+      null
+    ],
+    "GeForce GTX 1060 6GB": [
+      20.8,
+      15.8,
+      null
+    ],
+    "Radeon RX 6500 XT": [
+      19.9,
+      12.3,
+      null
+    ],
+    "GeForce GTX 1650 GDDR6": [
+      18.7,
+      null,
+      null
+    ],
+    "Intel Arc A380": [
+      18.4,
+      13.3,
+      null
+    ],
+    "Radeon RX 570 4GB": [
+      18.2,
+      13.6,
+      null
+    ],
+    "GeForce GTX 1650": [
+      17.5,
+      null,
+      null
+    ],
+    "Radeon RX 6400": [
+      15.7,
+      null,
+      null
+    ],
+    "GeForce GTX 1050 Ti": [
+      12.9,
+      null,
+      null
+    ],
+    "GeForce GTX 1630": [
+      10.9,
+      null,
+      null
+    ]
+  },
+  "th_cpu_check": {
+    "_comment": "Tom's Hardware 2026, проценты от лидера таблицы: [multi, single]; null = нет в таблице. Только сверка, в индекс не идёт.",
+    "AMD Ryzen 9 9950X3D2": [
+      100.0,
+      92.2
+    ],
+    "AMD Ryzen 9 9950X3D": [
+      96.2,
+      92.8
+    ],
+    "AMD Ryzen 9 9950X": [
+      93.0,
+      93.3
+    ],
+    "Intel Core Ultra 7 270K Plus": [
+      91.9,
+      100.0
+    ],
+    "Intel Core Ultra 9 285K": [
+      85.3,
+      98.5
+    ],
+    "AMD Ryzen 9 7950X": [
+      84.6,
+      85.2
+    ],
+    "AMD Ryzen 9 7950X3D": [
+      81.8,
+      85.4
+    ],
+    "Intel Core i9-14900K": [
+      80.7,
+      95.4
+    ],
+    "Intel Core i9-13900K": [
+      77.9,
+      92.4
+    ],
+    "Intel Core Ultra 7 265K": [
+      75.9,
+      96.8
+    ],
+    "AMD Ryzen 9 9900X3D": [
+      74.1,
+      90.8
+    ],
+    "AMD Ryzen 9 9900X": [
+      73.7,
+      92.2
+    ],
+    "Intel Core i7-14700K": [
+      72.2,
+      90.1
+    ],
+    "Intel Core Ultra 5 250K Plus": [
+      68.2,
+      94.0
+    ],
+    "Intel Core i7-13700K": [
+      64.5,
+      86.7
+    ],
+    "AMD Ryzen 9 7900X3D": [
+      58.9,
+      83.0
+    ],
+    "AMD Ryzen 7 9850X3D": [
+      54.8,
+      93.2
+    ],
+    "AMD Ryzen 7 9800X3D": [
+      54.7,
+      87.6
+    ],
+    "Intel Core Ultra 5 245K": [
+      53.6,
+      92.5
+    ],
+    "Intel Core i5-14600K": [
+      51.9,
+      85.8
+    ],
+    "Intel Core i7-12700K": [
+      49.9,
+      79.7
+    ],
+    "Intel Core i5-13600K": [
+      48.3,
+      82.4
+    ],
+    "AMD Ryzen 7 9700X": [
+      45.4,
+      90.6
+    ],
+    "AMD Ryzen 7 7700X": [
+      45.0,
+      84.0
+    ],
+    "AMD Ryzen 7 7800X3D": [
+      42.8,
+      77.3
+    ],
+    "AMD Ryzen 7 7700X3D": [
+      40.0,
+      70.2
+    ],
+    "AMD Ryzen 5 9600X": [
+      38.2,
+      89.0
+    ],
+    "Intel Core i5-12600K": [
+      38.0,
+      78.6
+    ],
+    "Intel Core Ultra 5 225": [
+      36.7,
+      87.3
+    ],
+    "AMD Ryzen 7 5800X3D": [
+      33.3,
+      65.9
+    ],
+    "Intel Core i5-13400F": [
+      32.0,
+      74.0
+    ],
+    "AMD Ryzen 5 7600X3D": [
+      31.8,
+      73.2
+    ],
+    "Intel Core i5-14400": [
+      31.4,
+      75.4
+    ],
+    "AMD Ryzen 5 7600X": [
+      30.1,
+      71.5
+    ],
+    "AMD Ryzen 7 5700X": [
+      29.5,
+      67.0
+    ],
+    "Intel Core i5-12400F": [
+      24.0,
+      69.5
+    ],
+    "AMD Ryzen 5 5500": [
+      21.9,
+      60.0
+    ],
+    "Intel Core i3-14100F": [
+      19.2,
+      null
+    ],
+    "Intel Core i3-13100F": [
+      null,
+      71.0
+    ],
+    "Intel Core i3-12100F": [
+      null,
+      67.3
+    ]
+  },
+  "gpu_2026_suspect": {
+    "_comment": "Значения TH 2026, которые выбиваются из соседних разрешений той же карты и из legacy-таблицы. Заменяются мостом из legacy, помечаются estimated.",
+    "Radeon RX 7600 XT": {
+      "fields": [
+        "1080p"
+      ],
+      "reason": "1080p 50.1% при 1440p 30.0% — карта оказывается выше RTX 4060 Ti, похоже на ошибку в таблице"
+    },
+    "Radeon RX 6600": {
+      "fields": [
+        "1440p"
+      ],
+      "reason": "1440p 14.9% почти равно 4K 13.1% и на 28% ниже legacy"
+    }
+  }
+}

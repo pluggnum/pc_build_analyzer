@@ -62,9 +62,9 @@ def test_load_build_ok_with_overrides():
     b = load_build(CAT, FX / "overrides.json", FX / "build_ok.json")
     codes = {w.code for w in b.load_warnings}
     assert "UNKNOWN_BUILD_KEY" in codes          # 'bogus'; '_names' игнорируется
-    assert "OVERRIDE_INVALID" in codes           # price=-5, perf=150
+    assert "OVERRIDE_INVALID" in codes           # price=-5, perf=-1
     assert "PRICE_MISSING" in codes
-    assert b.currency == "USD"
+    assert b.currency == "RUB"
     assert b.cpu.price == 200 and b.cpu.perf_score == 60
     assert b.gpu.perf_score is None              # невалидное отброшено
     assert b.total_price is None                 # цена есть не у всех

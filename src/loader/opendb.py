@@ -17,6 +17,10 @@ SOCKET_ALIASES = {
 # THINMINIITX -> MINIITX: плата того же размера, отличается только высотой
 FORM_FACTOR_ALIASES = {"MATX": "MICROATX", "MINIATX": "MINIITX",
                        "THINMINIITX": "MINIITX"}
+# У БП «Mini-ITX» в open-db — это блоки Flex ATX (AP-MFATX, FSP270-60LE и т. п.), A1-01.
+PSU_FORM_FACTOR_ALIASES = {"MINIITX": "FLEXATX"}
+# Форм-фактор накопителя: 'M.2-2280' -> 'M.2', '2.5"' -> '2.5', '3.5"' -> '3.5'.
+_STORAGE_FF = (("M.2", "M.2"), ("2.5", "2.5"), ("3.5", "3.5"))
 
 
 def _get(d: Any, *keys, default=None) -> Any:
@@ -115,7 +119,9 @@ def parse_cpu(data: dict, opendb_id: str, warnings: list | None = None) -> CPU:
             tdp=_num(_get(data, "specifications", "tdp")),
             cores=_int(_get(data, "cores", "total")),
             threads=_int(_get(data, "cores", "threads")),
-            memory_types=_ddr_list(_get(data, "specifications", "memory", "types")))
+            memory_types=_ddr_list(_get(data, "specifications", "memory", "types")),
+            has_igpu=_has_igpu(_get(data, "specifications", "integratedGraphics", "model")),
+            boost_ghz=_pos(_get(data, "clocks", "performance", "boost")))
     _missing(warnings, opendb_id, "socket", c.socket)
     _missing(warnings, opendb_id, "specifications.tdp", c.tdp)
     _missing(warnings, opendb_id, "cores.total", c.cores)
@@ -123,8 +129,16 @@ def parse_cpu(data: dict, opendb_id: str, warnings: list | None = None) -> CPU:
 
 
 def parse_gpu(data: dict, opendb_id: str, warnings: list | None = None) -> GPU:
+    pc = data.get("power_connectors")
+    pc = pc if isinstance(pc, dict) else {}
+    # БП отдаёт разъёмы 6+2: каждый закрывает и 8-pin, и 6-pin карты.
+    pins = (_int(pc.get("pcie_8_pin")) or 0) + (_int(pc.get("pcie_6_pin")) or 0)
+    hpwr = (_int(pc.get("pcie_12VHPWR")) or 0) + (_int(pc.get("pcie_12V_2x6")) or 0)
     g = GPU(id=opendb_id, name=_name(data, opendb_id),
-            length_mm=_pos(data.get("length")), tdp=_num(data.get("tdp")))
+            chipset=_str(data.get("chipset")) or "",
+            length_mm=_pos(data.get("length")), tdp=_num(data.get("tdp")),
+            vram_gb=_pos(data.get("memory")),
+            pcie_8pin=pins, needs_12vhpwr=hpwr > 0)
     _missing(warnings, opendb_id, "length", g.length_mm)
     _missing(warnings, opendb_id, "tdp", g.tdp)
     return g
@@ -136,7 +150,9 @@ def parse_motherboard(data: dict, opendb_id: str, warnings: list | None = None) 
                     form_factor=normalize_form_factor(data.get("form_factor")),
                     ram_type=_str(_get(data, "memory", "ram_type")),
                     ram_slots=_int(_get(data, "memory", "slots")),
-                    max_ram_gb=_int(_get(data, "memory", "max")))
+                    max_ram_gb=_int(_get(data, "memory", "max")),
+                    chipset=_str(data.get("chipset")),
+                    m2_slots=_m2_count(data.get("m2_slots")))
     for label, val in (("socket", m.socket), ("form_factor", m.form_factor),
                        ("memory.ram_type", m.ram_type), ("memory.slots", m.ram_slots),
                        ("memory.max", m.max_ram_gb)):
@@ -149,7 +165,8 @@ def parse_ram(data: dict, opendb_id: str, warnings: list | None = None) -> RAM:
             ram_type=_str(data.get("ram_type")),
             capacity_gb=_int(data.get("capacity")),
             modules=_int(_get(data, "modules", "quantity")),
-            speed_mhz=_int(data.get("speed")))
+            speed_mhz=_int(data.get("speed")),
+            cas_latency=_int(data.get("cas_latency")))
     _missing(warnings, opendb_id, "ram_type", r.ram_type)
     _missing(warnings, opendb_id, "capacity", r.capacity_gb)
     return r
@@ -159,7 +176,9 @@ def parse_psu(data: dict, opendb_id: str, warnings: list | None = None) -> PSU:
     p = PSU(id=opendb_id, name=_name(data, opendb_id),
             wattage=_num(data.get("wattage")),
             efficiency=_str(data.get("efficiency_rating")),
-            form_factor=normalize_form_factor(data.get("form_factor")))
+            form_factor=_psu_ff(data.get("form_factor")),
+            pcie_8pin=_int(_get(data, "connectors", "pcie_6_plus_2_pin")) or 0,
+            has_12vhpwr=(_int(_get(data, "connectors", "pcie_12vhpwr")) or 0) > 0)
     _missing(warnings, opendb_id, "wattage", p.wattage)
     return p
 
@@ -167,7 +186,9 @@ def parse_psu(data: dict, opendb_id: str, warnings: list | None = None) -> PSU:
 def parse_storage(data: dict, opendb_id: str, warnings: list | None = None) -> Storage:
     s = Storage(id=opendb_id, name=_name(data, opendb_id),
                 type=_str(data.get("storage_type")),
-                capacity_gb=_int(data.get("capacity")))
+                capacity_gb=_int(data.get("capacity")),
+                form_factor=_storage_ff(data.get("form_factor"), data.get("interface")),
+                nvme=data.get("nvme") is True)
     _missing(warnings, opendb_id, "capacity", s.capacity_gb)
     return s
 
@@ -203,3 +224,32 @@ def _pos(v: Any) -> Optional[float]:
     """Положительное число или None (нули и отрицательные значения в open-db это мусор)."""
     x = _num(v)
     return x if x is not None and x > 0 else None
+
+
+def _has_igpu(model: Any) -> bool:
+    """В open-db отсутствие iGPU записано строкой "None"."""
+    s = _str(model)
+    return s is not None and s.lower() != "none"
+
+
+def _m2_count(v: Any) -> Optional[int]:
+    """m2_slots в open-db — список слотов. Слоты Key E (под Wi-Fi) не считаем."""
+    if not isinstance(v, list):
+        return None
+    return sum(1 for slot in v
+               if not (isinstance(slot, dict) and str(slot.get("key", "")).upper() == "E"))
+
+
+def _psu_ff(v: Any) -> Optional[str]:
+    ff = normalize_form_factor(v)
+    return PSU_FORM_FACTOR_ALIASES.get(ff, ff) if ff else None
+
+
+def _storage_ff(ff: Any, interface: Any) -> Optional[str]:
+    for raw in (_str(ff), _str(interface)):
+        if raw is None:
+            continue
+        for prefix, norm in _STORAGE_FF:
+            if raw.upper().startswith(prefix.upper()):
+                return norm
+    return None

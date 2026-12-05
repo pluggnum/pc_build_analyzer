@@ -1,1 +1,1 @@
-{"_meta":{"currency":"USD"},"cpu-ok":{"price":200,"perf_score":60},"gpu-ok":{"price":-5,"perf_score":150}}
+{"_meta":{"currency":"RUB"},"cpu-ok":{"price":200,"perf_score":60},"gpu-ok":{"price":-5,"perf_score":-1,"_source":"тест"}}
