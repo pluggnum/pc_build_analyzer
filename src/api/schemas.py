@@ -8,11 +8,11 @@
 from __future__ import annotations
 
 from enum import Enum
-from typing import Any, Optional, Self
+from typing import Any, Literal, Optional, Self
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
-from src.models import AnalysisResult, Build, Issue, Severity
+from src.models import AnalysisResult, Build, CompatReport, Severity
 
 # ---------------------------------------------------------------- общие типы
 
@@ -125,19 +125,19 @@ class CPUOut(_ComponentOut):
     cores: Optional[int] = None
     threads: Optional[int] = None
     memory_types: list[str] = Field(default_factory=list)
-    has_igpu: bool = False
+    has_igpu: Optional[bool] = None
     boost_ghz: Optional[float] = None
     perf_single: Optional[float] = None
     perf_multi: Optional[float] = None
 
 
 class GPUOut(_ComponentOut):
-    chipset: str = ""
+    chipset: Optional[str] = None
     length_mm: Optional[float] = None
     tdp: Optional[float] = None
     vram_gb: Optional[float] = None
-    pcie_8pin: int = 0
-    needs_12vhpwr: bool = False
+    pcie_8pin: Optional[int] = None
+    needs_12vhpwr: Optional[bool] = None
     perf_score: Optional[float] = None
 
 
@@ -163,15 +163,15 @@ class PSUOut(_ComponentOut):
     wattage: Optional[float] = None
     efficiency: Optional[str] = None
     form_factor: Optional[str] = None
-    pcie_8pin: int = 0
-    has_12vhpwr: bool = False
+    pcie_8pin: Optional[int] = None
+    has_12vhpwr: Optional[bool] = None
 
 
 class StorageOut(_ComponentOut):
     type: Optional[str] = None
     capacity_gb: Optional[int] = None
     form_factor: Optional[str] = None
-    nvme: bool = False
+    nvme: Optional[bool] = None
 
 
 class CaseOut(_ComponentOut):
@@ -211,20 +211,17 @@ class BuildOut(_FromModel):
         return cls.from_model(build)
 
 
-class CompatReportOut(BaseModel):
-    """Ответ проверки совместимости. Форму CompatReport в ядре задаёт A2-01."""
+class CompatReportOut(_FromModel):
+    """Ответ проверки совместимости; строится из models.CompatReport."""
 
+    status: Literal["error", "warning", "ok"]
     ok: bool
     issues: list[IssueOut] = Field(default_factory=list)
     power_draw_w: Optional[int] = None
 
     @classmethod
-    def from_issues(cls, issues: list[Issue], power_draw_w: Optional[int] = None) -> Self:
-        return cls(
-            ok=not any(i.severity == Severity.ERROR for i in issues),
-            issues=[IssueOut.from_model(i) for i in issues],
-            power_draw_w=power_draw_w,
-        )
+    def from_report(cls, report: CompatReport) -> CompatReportOut:
+        return cls.from_model(report)
 
 
 class AnalysisResultOut(_FromModel):

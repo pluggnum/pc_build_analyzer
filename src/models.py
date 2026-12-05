@@ -1,7 +1,8 @@
 """Общий контракт проекта pc-build-analyzer.
 
 Меняет только руководитель (см. ТЗ, раздел «Общие контракты»).
-Изменения от 05.12.2026 внесены задачей A4-01.
+Изменения от 05.12.2026 внесены задачами A4-01 и A4-02.
+Неизвестное значение поля — None («нет данных»), а не False / 0 («нет»).
 """
 
 from __future__ import annotations
@@ -26,7 +27,7 @@ class CPU:
     cores: Optional[int] = None
     threads: Optional[int] = None
     memory_types: list[str] = field(default_factory=list)  # ["DDR4", "DDR5"]
-    has_igpu: bool = False
+    has_igpu: Optional[bool] = None
     boost_ghz: Optional[float] = None
     perf_single: Optional[float] = None  # индекс, 100 = Ryzen 5 7600
     perf_multi: Optional[float] = None  # индекс, 100 = Ryzen 5 7600
@@ -48,12 +49,12 @@ class CPU:
 class GPU:
     id: str
     name: str = ""
-    chipset: str = ""  # "GeForce RTX 4060"; по нему ищется индекс
+    chipset: Optional[str] = None  # "GeForce RTX 4060"; по нему ищется индекс
     length_mm: Optional[float] = None
     tdp: Optional[float] = None
     vram_gb: Optional[float] = None
-    pcie_8pin: int = 0  # число разъёмов 6+2 pin, которые требует карта
-    needs_12vhpwr: bool = False
+    pcie_8pin: Optional[int] = None  # число разъёмов 6+2 pin, которые требует карта
+    needs_12vhpwr: Optional[bool] = None
     perf_score: Optional[float] = None  # игровой индекс чипа, 100 = RTX 4060
     price: Optional[float] = None
 
@@ -91,8 +92,8 @@ class PSU:
     wattage: Optional[float] = None
     efficiency: Optional[str] = None
     form_factor: Optional[str] = None
-    pcie_8pin: int = 0  # число разъёмов 6+2 pin
-    has_12vhpwr: bool = False
+    pcie_8pin: Optional[int] = None  # число разъёмов 6+2 pin
+    has_12vhpwr: Optional[bool] = None
     price: Optional[float] = None
 
 
@@ -103,7 +104,7 @@ class Storage:
     type: Optional[str] = None
     capacity_gb: Optional[int] = None
     form_factor: Optional[str] = None  # "M.2" / "2.5" / "3.5"
-    nvme: bool = False
+    nvme: Optional[bool] = None
     price: Optional[float] = None
 
 
@@ -140,6 +141,29 @@ class Issue:
     code: str
     message: str
     component_ids: list[str] = field(default_factory=list)
+
+
+@dataclass
+class CompatReport:
+    """Результат проверки совместимости (src.compat.check)."""
+
+    issues: list[Issue] = field(default_factory=list)
+    power_draw_w: Optional[int] = None
+
+    @property
+    def status(self) -> str:
+        """"error" — есть ошибка, "warning" — есть предупреждение, иначе "ok" (info не влияет)."""
+        severities = {i.severity for i in self.issues}
+        if Severity.ERROR in severities:
+            return "error"
+        if Severity.WARNING in severities:
+            return "warning"
+        return "ok"
+
+    @property
+    def ok(self) -> bool:
+        """Нет ни одной ошибки: сборка соберётся."""
+        return self.status != "error"
 
 
 @dataclass
