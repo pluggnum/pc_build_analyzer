@@ -1,0 +1,32 @@
+{
+  "opendb_id": "f0110bcb-3052-48fb-b1f6-affd64cbe250",
+  "size": 120,
+  "color": ["BLACK"],
+  "lighting": [],
+  "quantity": 1,
+  "min_airflow": 87.6,
+  "max_airflow": null,
+  "min_noise_level": 32.2,
+  "max_noise_level": null,
+  "pwm": true,
+  "led": "None",
+  "connector": "4-pin PWM",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Fractal Design Dynamic X2 GP 120mm Black PWM 87.6 CFM 1-Pack",
+    "manufacturer": "Fractal Design",
+    "part_numbers": [],
+    "series": "Dynamic X2",
+    "variant": "PWM",
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

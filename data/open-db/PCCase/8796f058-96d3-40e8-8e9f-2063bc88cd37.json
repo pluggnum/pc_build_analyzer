@@ -1,0 +1,89 @@
+{
+  "opendb_id": "8796f058-96d3-40e8-8e9f-2063bc88cd37",
+  "form_factor": "Micro ATX Mini Tower",
+  "supported_motherboard_form_factors": ["Micro ATX", "Mini-ITX"],
+  "color": ["BLACK", "GOLD"],
+  "lighting": ["None"],
+  "power_supply": "None",
+  "power_supply_included": false,
+  "supported_power_supply_form_factors": ["ATX"],
+  "side_panel": "Acrylic",
+  "has_transparent_side_panel": true,
+  "front_panel_usb": "USB 3.2 Gen 1 Type-A",
+  "front_usb_ports": ["2x USB 3.0"],
+  "max_video_card_length": 360,
+  "max_cpu_cooler_height": 159,
+  "max_psu_length": 160,
+  "internal_3_5_bays": 1,
+  "internal_2_5_bays": 2,
+  "power_supply_shroud": false,
+  "expansion_slots": 4,
+  "riser_expansion_slots": 0,
+  "supports_rear_connecting_motherboard": false,
+  "dimensions": "387 x 230 x 378",
+  "dimensions_mm": {
+    "depth": 387,
+    "width": 230,
+    "height": 381
+  },
+  "volume": 33.6,
+  "weight": 8.16,
+  "metadata": {
+    "name": "Cooler Master MasterBox Q300L TUF Gaming Edition Micro ATX Mini Tower Black with Acrylic Side Panel",
+    "manufacturer": "Cooler Master",
+    "part_numbers": [],
+    "series": "MasterBox Q300L",
+    "variant": "TUF Gaming Edition",
+    "releaseYear": 2019,
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 2,
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0884102050428",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "MCB-Q300L-KANN-TUF",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MCB-Q300L-KANN-TUF",
+        "region": "us"
+      },
+      {
+        "type": "upc",
+        "value": "884102050428",
+        "region": "us"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B07N99WHP1",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "9B-11-119-365",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "00088410205042",
+        "pricing_enabled": true,
+        "verified": true
+      }
+    ]
+  }
+}

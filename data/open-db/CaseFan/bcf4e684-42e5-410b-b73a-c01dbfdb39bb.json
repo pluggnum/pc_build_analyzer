@@ -1,0 +1,32 @@
+{
+  "opendb_id": "bcf4e684-42e5-410b-b73a-c01dbfdb39bb",
+  "size": 140,
+  "color": ["BLACK"],
+  "lighting": ["None"],
+  "quantity": 1,
+  "min_airflow": 0,
+  "max_airflow": 76.5,
+  "min_noise_level": 0,
+  "max_noise_level": 30,
+  "pwm": true,
+  "led": "None",
+  "connector": "4-pin PWM",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Cooler Master MOBIUS 140mm Black PWM",
+    "manufacturer": "Cooler Master",
+    "part_numbers": [],
+    "series": "MOBIUS",
+    "variant": "Default",
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "opendb_id": "13e4ef31-f8e4-4bcb-98c9-f1cd120b985b",
+  "size": 80,
+  "color": ["BLACK"],
+  "quantity": 1,
+  "min_airflow": 29.07,
+  "max_airflow": null,
+  "min_noise_level": 26,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "None",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Cooler Master SAF-B83-E1 80mm Black 29.07 CFM 1-Pack",
+    "manufacturer": "Cooler Master",
+    "part_numbers": [],
+    "series": "SAF-B83-E1",
+    "variant": "80mm Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

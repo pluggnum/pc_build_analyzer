@@ -1,0 +1,30 @@
+{
+  "opendb_id": "b56ae8cb-d902-48ab-a958-62ccba4700fe",
+  "size": 140,
+  "color": ["BLACK", "WHITE"],
+  "quantity": 1,
+  "min_airflow": 50,
+  "max_airflow": null,
+  "min_noise_level": 21,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "None",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "NZXT FN V2 140mm Black / White 50 CFM 1-Pack",
+    "manufacturer": "NZXT",
+    "part_numbers": [],
+    "series": "FN",
+    "variant": "140mm Black / White"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

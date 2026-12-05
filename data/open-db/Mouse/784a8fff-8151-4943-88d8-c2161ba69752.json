@@ -1,0 +1,18 @@
+{
+  "opendb_id": "784a8fff-8151-4943-88d8-c2161ba69752",
+  "connectivity": ["Wireless 2.4GHz"],
+  "lighting": [],
+  "metadata": {
+    "name": "Orbital Pathfinder LRR-000",
+    "manufacturer": "Orbital",
+    "part_numbers": [],
+    "series": "Pathfinder",
+    "variant": "LRR-000"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "opendb_id": "2847d32b-03c1-4d96-97bb-1cd2099f38f9",
+  "connectivity": ["Wireless 2.4GHz"],
+  "lighting": [],
+  "metadata": {
+    "name": "Dareu AE6 V2 Master",
+    "manufacturer": "Dareu",
+    "part_numbers": [],
+    "series": "AE6 V2",
+    "variant": "Master"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

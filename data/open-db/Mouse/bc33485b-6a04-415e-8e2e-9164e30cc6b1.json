@@ -1,0 +1,18 @@
+{
+  "opendb_id": "bc33485b-6a04-415e-8e2e-9164e30cc6b1",
+  "connectivity": ["Wireless 2.4GHz"],
+  "lighting": [],
+  "metadata": {
+    "name": "EWEADN A5 Pro",
+    "manufacturer": "EWEADN",
+    "part_numbers": [],
+    "series": "A5",
+    "variant": "Pro"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

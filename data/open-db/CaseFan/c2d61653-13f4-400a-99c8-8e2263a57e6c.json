@@ -1,0 +1,31 @@
+{
+  "opendb_id": "c2d61653-13f4-400a-99c8-8e2263a57e6c",
+  "size": 140,
+  "color": ["WHITE"],
+  "lighting": ["ARGB"],
+  "quantity": 1,
+  "min_airflow": 22.18,
+  "max_airflow": 89.72,
+  "min_noise_level": 18.6,
+  "max_noise_level": 27.5,
+  "pwm": true,
+  "led": "Addressable RGB",
+  "connector": "4-pin PWM + 3-pin 5V Addressable RGB",
+  "static_pressure": 1.82,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Antec Tranquil 140 ARGB PWM White",
+    "manufacturer": "Antec",
+    "part_numbers": [],
+    "series": "Tranquil",
+    "variant": "Default",
+    "manufacturer_color": "White"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

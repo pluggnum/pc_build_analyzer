@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "currency": "USD",
+    "date": "2026-12-02",
+    "note": "Цены ориентировочные, perf_score субъективный (0-100, относительно топа класса)"
+  },
+  "6b03b443-7b22-491c-b301-7e2a285359df": {"name": "AMD Ryzen 5 7600", "price": 190, "perf_score": 60},
+  "011e1664-de3e-4923-9e24-1ba2dbb138e6": {"name": "MSI PRO B650M-P", "price": 120},
+  "2ef15a8f-7756-4e97-acb8-cfa88646ef4b": {"name": "GOODRAM IRDM DDR5-6000 32GB (2x16GB)", "price": 100},
+  "744e2224-973f-448c-a8e6-c550c53e98a9": {"name": "MSI GAMING GeForce RTX 4060 Ti 8 GB", "price": 400, "perf_score": 50},
+  "14d2c507-c0de-4cad-83f8-f114a7dddf68": {"name": "EVGA SuperNOVA 650 G+", "price": 90},
+  "8b0eaa63-006e-4c5c-b9aa-d4b0b29ebea1": {"name": "SABRENT Rocket NVMe 4.0 SSD 1TB", "price": 90},
+  "86816bd7-32e5-4493-a219-c70e72d4dec6": {"name": "Montech TG3 ATX Mid Tower Black", "price": 70},
+  "4711e542-d394-4e7c-9043-2fbe45afc6cc": {"name": "NZXT T120 Black", "price": 35},
+
+  "4e60b344-dc71-4622-8a2c-dcd137f7ec19": {"name": "MSI B660 PRO M-P DDR4", "price": 110},
+  "d6ee95ae-3baa-40a7-b298-dd30f8d9c2bd": {"name": "ZOTAC GAMING GeForce RTX 4090 Trinity", "price": 1800, "perf_score": 100},
+  "e0c41e1e-4920-4f1f-aa82-07688851f75d": {"name": "Antec VP ATX 450W", "price": 50},
+  "467fbf34-9001-4db7-a3bf-25d84ccd28e7": {"name": "Zalman Raven ATX Mid Tower", "price": 45},
+  "07a46316-403a-48b3-8611-d415f3acd5c9": {"name": "TRYX TURRIS Black", "price": 50},
+
+  "25a99d0a-c9b8-4989-97a8-5cab59cea1fc": {"name": "HP V2 DDR4-3000 8GB", "price": 25},
+  "d745581d-1ace-4a84-8129-4774f9988d1a": {"name": "MSI SUPRIM X GeForce RTX 4090 24 GB", "price": 1900, "perf_score": 100},
+
+  "11c8a8b2-048a-4492-ba06-f2b5c8c1de60": {"name": "Intel Core i3 12100F", "price": 100, "perf_score": 15},
+  "e87217a4-0bcf-4534-a971-469f0c5a31c7": {"name": "MSI MAG A850GLS PCIE5", "price": 130}
+}

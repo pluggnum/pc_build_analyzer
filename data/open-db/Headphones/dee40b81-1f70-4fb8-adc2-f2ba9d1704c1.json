@@ -1,0 +1,25 @@
+{
+  "opendb_id": "dee40b81-1f70-4fb8-adc2-f2ba9d1704c1",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "RCA HP59MIC In Ear Closed With Microphone Headset",
+    "manufacturer": "RCA",
+    "part_numbers": ["HP59MIC"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "HP59MIC",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

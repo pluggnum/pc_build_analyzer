@@ -1,0 +1,28 @@
+{
+  "opendb_id": "19a23537-0da7-4d0b-8e03-a20ccced05bc",
+  "size": 120,
+  "color": ["BLACK"],
+  "lighting": [],
+  "quantity": 1,
+  "min_airflow": 66.9,
+  "min_noise_level": 33.2,
+  "pwm": true,
+  "led": "None",
+  "connector": "3-pin 5V PWM",
+  "controller": "None",
+  "static_pressure": 1.6,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Lian Li Lancool 217 OEM 120mm Black Fan",
+    "manufacturer": "Lian Li",
+    "part_numbers": [],
+    "series": "Lancool 217"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "opendb_id": "dfb096fc-977f-43aa-b8cc-9f936e53c268",
+  "size": 120,
+  "color": ["BLACK"],
+  "lighting": ["None"],
+  "quantity": 1,
+  "min_airflow": 62.74,
+  "max_airflow": null,
+  "min_noise_level": 35,
+  "max_noise_level": null,
+  "pwm": true,
+  "led": "None",
+  "connector": "4-pin PWM",
+  "controller": "None",
+  "static_pressure": 3.1,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Corsair SP120 High Performance Edition 120mm Black PWM",
+    "manufacturer": "Corsair",
+    "part_numbers": [],
+    "series": "SP120",
+    "variant": "High Performance",
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

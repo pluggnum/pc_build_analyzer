@@ -1,0 +1,235 @@
+{
+  "opendb_id": "463e4f19-c2ba-4da2-839b-009df2589a8f",
+  "socket": "LGA 1700",
+  "form_factor": "ATX",
+  "chipset": "Intel B760",
+  "memory": {
+    "max": 192,
+    "ram_type": "DDR5",
+    "slots": 4
+  },
+  "color": ["BLACK", "GOLD", "GREY"],
+  "lighting": ["None"],
+  "pcie_slots": [
+    {
+      "gen": "5.0",
+      "quantity": 1,
+      "lanes": 16
+    },
+    {
+      "gen": "4.0",
+      "quantity": 1,
+      "lanes": 4
+    },
+    {
+      "gen": "3.0",
+      "quantity": 1,
+      "lanes": 1
+    }
+  ],
+  "m2_slots": [
+    {
+      "size": "2242/2260/2280/22110",
+      "key": "M",
+      "interface": "PCIe 3.0 x4"
+    },
+    {
+      "size": "2242/2260/2280/22110",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2242/2260/2280/22110",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    }
+  ],
+  "storage_devices": {
+    "sata_6_gb_s": 4
+  },
+  "onboard_ethernet": [
+    {
+      "speed": "2.5 Gb/s",
+      "controller": "Realtek 2.5Gb Ethernet"
+    },
+    {
+      "speed": "1 Gb/s",
+      "controller": "1Gb"
+    }
+  ],
+  "wireless_networking": "Wifi 6 Bluetooth 5.2",
+  "usb_headers": {
+    "usb_2_0": 2,
+    "usb_3_2_gen_1": 1,
+    "usb_3_2_gen_2x2": 1
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 4,
+    "pump": 1,
+    "cpu_opt": 1
+  },
+  "rgb_headers": {
+    "argb_5v": 3,
+    "rgb_12v": 1
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin"]
+  },
+  "ecc_support": false,
+  "raid_support": true,
+  "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": false
+  },
+  "audio": {
+    "chipset": "Realtek",
+    "channels": "7.1"
+  },
+  "back_panel_ports": [
+    "1 x USB 3.2 Gen 2 port (1 x USB Type-C)",
+    "4 x USB 3.2 Gen 1 ports (4 x Type-A)",
+    "4 x USB 2.0 ports (4 x Type-A)",
+    "1 x DisplayPort",
+    "1 x HDMI port",
+    "1 x Wi-Fi Module",
+    "1 x Realtek 2.5Gb Ethernet port",
+    "1 x Intel 1Gb Ethernet port",
+    "5 x Audio jacks",
+    "1 x Optical S/PDIF out port"
+  ],
+  "display_outputs": [
+    {
+      "id": "ac3a83ad-da0e-4612-8d7d-bec7c45a0b41",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "d1a783ea-d833-4e7a-82af-79b7a8666455",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    },
+    {
+      "id": "d6ca4705-d7c1-4d7d-a7fe-b8b8428d7beb",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "f8c2ceb7-b604-4977-b988-1fb321d1082e",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "ASUS ProArt B760-CREATOR WIFI",
+    "manufacturer": "ASUS",
+    "part_numbers": ["90MB1FY0-M0EAY0"],
+    "series": "ProArt",
+    "variant": "B760-CREATOR WIFI",
+    "releaseYear": 2023,
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {
+    "manufacturer_url": "https://www.asus.com/in/motherboards-components/motherboards/proart/proart-b760-creator-wifi/techspec/"
+  },
+  "identifiers": {
+    "version": 2,
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0192876914571",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4711387275962",
+        "region": "uk"
+      },
+      {
+        "type": "mpn",
+        "value": "90MB1FY0-M0EAY0",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "90MB1FY0-M0EAY0",
+        "region": "uk"
+      },
+      {
+        "type": "mpn",
+        "value": "90MB1FY0-M1EAY0",
+        "region": "uk"
+      },
+      {
+        "type": "upc",
+        "value": "192876914571",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0CBNN9QM7",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "ASPAB760CRTW",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "9SIC3S7KUE3796",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813119652",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "5002122522",
+        "pricing_enabled": true,
+        "verified": true
+      }
+    ]
+  }
+}

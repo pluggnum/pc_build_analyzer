@@ -1,0 +1,25 @@
+{
+  "opendb_id": "4e3c5539-ed91-4e20-bb94-c27c144186ed",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Memorex 98161 Closed-Back In-Ear Headphones Pink / White",
+    "manufacturer": "Memorex",
+    "part_numbers": ["98161"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "98161",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

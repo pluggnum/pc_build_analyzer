@@ -1,0 +1,25 @@
+{
+  "opendb_id": "2423ee91-fcb6-420e-b42a-b41edf360ba4",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Pyle Audio PIEH40W Closed In-Ear White Headphones",
+    "manufacturer": "Pyle Audio",
+    "part_numbers": ["PIEH40W"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "PIEH40W",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

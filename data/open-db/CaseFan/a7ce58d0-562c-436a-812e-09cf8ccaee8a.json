@@ -1,0 +1,32 @@
+{
+  "opendb_id": "a7ce58d0-562c-436a-812e-09cf8ccaee8a",
+  "size": 120,
+  "color": ["WHITE", "BLACK"],
+  "lighting": [],
+  "quantity": 3,
+  "min_airflow": 20.68,
+  "max_airflow": 85.71,
+  "min_noise_level": 14.8,
+  "max_noise_level": 32.7,
+  "pwm": true,
+  "led": "Addressable RGB",
+  "connector": "4-pin PWM + 3-pin 5V Addressable RGB",
+  "controller": "None",
+  "static_pressure": 2.78,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Fractal Design Prisma AL 120mm White / Black Addressable RGB PWM 85.71 CFM 3-Pack",
+    "manufacturer": "Fractal Design",
+    "part_numbers": [],
+    "series": "Prisma AL",
+    "variant": "120mm White / Black",
+    "manufacturer_color": "Black / White"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

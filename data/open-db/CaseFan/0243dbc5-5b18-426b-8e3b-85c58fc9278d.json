@@ -1,0 +1,30 @@
+{
+  "opendb_id": "0243dbc5-5b18-426b-8e3b-85c58fc9278d",
+  "size": 120,
+  "color": ["BLACK", "ORANGE"],
+  "quantity": 1,
+  "min_airflow": 21.1,
+  "max_airflow": 46.3,
+  "min_noise_level": 8.9,
+  "max_noise_level": 19.9,
+  "pwm": false,
+  "led": "Red",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Antec True Quiet 120mm Black / Orange Red LED",
+    "manufacturer": "Antec",
+    "part_numbers": [],
+    "series": "True",
+    "variant": "120mm Black / Orange"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

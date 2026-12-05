@@ -1,0 +1,30 @@
+{
+  "opendb_id": "df3ed4f7-1d19-4b69-8383-7b7163964e6e",
+  "size": 120,
+  "color": ["WHITE"],
+  "quantity": 1,
+  "min_airflow": 58.09,
+  "max_airflow": null,
+  "min_noise_level": 21,
+  "max_noise_level": null,
+  "pwm": true,
+  "led": "None",
+  "connector": "4-pin PWM",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "NoiseBlocker ELoop B 120mm White PWM 58.09 CFM 1-Pack",
+    "manufacturer": "NoiseBlocker",
+    "part_numbers": [],
+    "series": "ELoop",
+    "variant": "120mm White"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

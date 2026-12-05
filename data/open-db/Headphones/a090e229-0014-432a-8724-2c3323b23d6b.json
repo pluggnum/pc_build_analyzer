@@ -1,0 +1,30 @@
+{
+  "opendb_id": "a090e229-0014-432a-8724-2c3323b23d6b",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Sony DR-EX14VP/PNK Closed In-Ear Headphones",
+    "manufacturer": "Sony",
+    "part_numbers": ["DR-EX14VP", "PNK"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "DR-EX14VP",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "PNK",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

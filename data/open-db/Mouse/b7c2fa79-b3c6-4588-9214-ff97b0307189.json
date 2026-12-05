@@ -1,0 +1,17 @@
+{
+  "opendb_id": "b7c2fa79-b3c6-4588-9214-ff97b0307189",
+  "connectivity": ["Wireless 2.4GHz"],
+  "lighting": [],
+  "metadata": {
+    "name": "PMM CORE",
+    "manufacturer": "PMM",
+    "part_numbers": [],
+    "series": "CORE"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

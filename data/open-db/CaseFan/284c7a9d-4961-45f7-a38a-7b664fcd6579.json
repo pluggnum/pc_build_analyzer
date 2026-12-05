@@ -1,0 +1,30 @@
+{
+  "opendb_id": "284c7a9d-4961-45f7-a38a-7b664fcd6579",
+  "size": 120,
+  "color": ["BLACK"],
+  "quantity": 1,
+  "min_airflow": 40.3,
+  "max_airflow": null,
+  "min_noise_level": 20.2,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "None",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": 1.6,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Gelid Solutions Silent 12 120mm Black 40.3 CFM 1-Pack",
+    "manufacturer": "Gelid Solutions",
+    "part_numbers": [],
+    "series": "Silent",
+    "variant": "120mm Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

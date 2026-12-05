@@ -1,0 +1,32 @@
+{
+  "opendb_id": "c0da7963-9dc3-47e7-9147-ab9b4fa4a916",
+  "size": 120,
+  "color": ["BLACK", "GREEN"],
+  "lighting": ["Fixed"],
+  "quantity": 2,
+  "min_airflow": 57.24,
+  "max_airflow": null,
+  "min_noise_level": 26.4,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "Green",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Corsair SP120 120mm Black / Green Green LED 2-Pack",
+    "manufacturer": "Corsair",
+    "part_numbers": [],
+    "series": "SP120",
+    "variant": "Default",
+    "manufacturer_color": "Black / Green"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

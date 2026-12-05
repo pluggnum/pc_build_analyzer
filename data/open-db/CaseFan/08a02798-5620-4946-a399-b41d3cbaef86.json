@@ -1,0 +1,30 @@
+{
+  "opendb_id": "08a02798-5620-4946-a399-b41d3cbaef86",
+  "size": 120,
+  "color": ["WHITE"],
+  "quantity": 1,
+  "min_airflow": 58,
+  "max_airflow": null,
+  "min_noise_level": 12,
+  "max_noise_level": 25.5,
+  "pwm": false,
+  "led": "None",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Gelid Solutions Silent TC 120mm White 58 CFM",
+    "manufacturer": "Gelid Solutions",
+    "part_numbers": [],
+    "series": "Silent",
+    "variant": "120mm White"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

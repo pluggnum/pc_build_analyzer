@@ -1,0 +1,17 @@
+{
+  "opendb_id": "9f196ed6-2139-4b5b-b268-3370d028aba8",
+  "connectivity": ["Wireless 2.4GHz"],
+  "lighting": [],
+  "metadata": {
+    "name": "RAWM SL01",
+    "manufacturer": "RAWM",
+    "part_numbers": [],
+    "series": "SL01"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "opendb_id": "d271842d-3249-40ba-9146-83083a4515ad",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Targus Kaleidoscope Silver Wired Optical Mouse",
+    "manufacturer": "Targus",
+    "part_numbers": ["AMU59US"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "AMU59US",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

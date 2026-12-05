@@ -1,0 +1,32 @@
+{
+  "opendb_id": "5a2d4ea3-96a8-4436-9ba3-44a7cf94c46d",
+  "size": 140,
+  "color": ["BLACK"],
+  "lighting": [],
+  "quantity": 1,
+  "min_airflow": 44.82,
+  "max_airflow": 112.72,
+  "min_noise_level": 33.69,
+  "max_noise_level": null,
+  "pwm": true,
+  "led": "None",
+  "connector": "4-pin PWM",
+  "controller": "None",
+  "static_pressure": 2.29,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Antec Storm T3 140mm Black PWM",
+    "manufacturer": "Antec",
+    "part_numbers": [],
+    "series": "Storm T3",
+    "variant": "140mm Black",
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

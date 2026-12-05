@@ -1,0 +1,30 @@
+{
+  "opendb_id": "951b5030-11dd-4406-9f6b-3b0192a3c29b",
+  "size": 120,
+  "color": ["BLACK"],
+  "quantity": 1,
+  "min_airflow": 81.45,
+  "max_airflow": null,
+  "min_noise_level": 8,
+  "max_noise_level": 18,
+  "pwm": true,
+  "led": "Blue",
+  "connector": "4-pin PWM",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "LEPA LP-BOL12P-BL 120mm Black PWM Blue LED 1-Pack",
+    "manufacturer": "LEPA",
+    "part_numbers": [],
+    "series": "LP-BOL12P-BL",
+    "variant": "120mm Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

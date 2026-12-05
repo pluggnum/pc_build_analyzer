@@ -1,0 +1,25 @@
+{
+  "opendb_id": "a0474e3d-e40a-463d-98bd-01b6a0582cea",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Sennheiser MM30i In-Ear Headset with Microphone",
+    "manufacturer": "Sennheiser",
+    "part_numbers": ["MM30i"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "MM30i",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

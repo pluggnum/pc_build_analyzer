@@ -1,0 +1,31 @@
+{
+  "opendb_id": "3bcc6983-c806-432a-8a98-61f0e4c2922a",
+  "size": 120,
+  "color": [],
+  "lighting": ["ARGB"],
+  "quantity": 1,
+  "min_airflow": 68.2,
+  "max_airflow": null,
+  "min_noise_level": 13.8,
+  "max_noise_level": 30.5,
+  "pwm": true,
+  "led": "Addressable RGB",
+  "connector": "4-pin PWM + 3-pin 5V Addressable RGB",
+  "controller": "None",
+  "static_pressure": 1.87,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "ID-COOLING XF-120 120mm Addressable RGB PWM 68.2 CFM 1-Pack",
+    "manufacturer": "ID-COOLING",
+    "part_numbers": [],
+    "series": "XF-120",
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

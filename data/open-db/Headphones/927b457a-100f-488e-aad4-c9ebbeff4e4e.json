@@ -1,0 +1,25 @@
+{
+  "opendb_id": "927b457a-100f-488e-aad4-c9ebbeff4e4e",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Creative Labs Tactic3D Rage Closed Wireless Gaming Headset",
+    "manufacturer": "Creative Labs",
+    "part_numbers": ["70GH022000001"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "70GH022000001",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

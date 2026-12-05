@@ -1,0 +1,30 @@
+{
+  "opendb_id": "5bfd2d13-5ebc-403f-8c4f-bafc516ce62f",
+  "size": 120,
+  "color": ["WHITE"],
+  "quantity": 1,
+  "min_airflow": 69.15,
+  "max_airflow": null,
+  "min_noise_level": 39.29,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "Red",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Logisys CF120RD 120mm Clear Red LED",
+    "manufacturer": "Logisys",
+    "part_numbers": [],
+    "series": "CF120RD",
+    "variant": "120mm Clear"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

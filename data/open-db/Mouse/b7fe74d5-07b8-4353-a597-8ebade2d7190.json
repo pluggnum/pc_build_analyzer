@@ -1,0 +1,22 @@
+{
+  "opendb_id": "b7fe74d5-07b8-4353-a597-8ebade2d7190",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Logitech M515 Wireless Optical Mouse",
+    "manufacturer": "Logitech",
+    "part_numbers": ["910-001842"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "910-001842",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

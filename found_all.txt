@@ -1,0 +1,142 @@
+
+##### cpu 'i3-12100F' {}  [unbalanced: слабый CPU]  (всего 0)
+
+##### motherboard 'B650' {'form_factor': 'MICROATX', 'ram_type': 'DDR5', 'socket': 'AM5'}  [balanced: плата AM5]  (всего 94)
+011e1664-de3e-4923-9e24-1ba2dbb138e6  MSI PRO B650M-P
+      {'socket': 'AM5', 'form_factor': 'MICROATX', 'ram_type': 'DDR5', 'ram_slots': 4, 'max_ram_gb': 256}
+3ec4a4df-70d6-474f-9c99-2e74518d859c  Asus EX-B650M-V7
+      {'socket': 'AM5', 'form_factor': 'MICROATX', 'ram_type': 'DDR5', 'ram_slots': 2, 'max_ram_gb': 96}
+2820266e-779d-4dcc-8dde-28a98a326a2e  Asus PRIME B650M-A
+      {'socket': 'AM5', 'form_factor': 'MICROATX', 'ram_type': 'DDR5', 'ram_slots': 4, 'max_ram_gb': 128}
+9b8c90e2-b4af-4fa1-820f-2567c4c614e8  ASUS PRIME B650M-F
+      {'socket': 'AM5', 'form_factor': 'MICROATX', 'ram_type': 'DDR5', 'ram_slots': 2, 'max_ram_gb': 96}
+dcb79c5b-b6b7-45c7-85a4-738ecbeed783  ASUS PRIME B650M-R
+      {'socket': 'AM5', 'form_factor': 'MICROATX', 'ram_type': 'DDR5', 'ram_slots': 2, 'max_ram_gb': 96}
+
+##### motherboard 'B660' {'socket': 'LGA1700', 'ram_type': 'DDR4'}  [unbalanced/incompatible: плата LGA1700]  (всего 60)
+85165b95-7c99-423f-a868-a9f679d4a2ef  ASUSPRIMEB660M-AD4
+      {'socket': 'LGA1700', 'form_factor': 'MICROATX', 'ram_type': 'DDR4', 'ram_slots': 4, 'max_ram_gb': 128}
+6e775daa-3800-49fa-a844-2d3d25d3e5f6  MSI B660 PRO A DDR4 ATX
+      {'socket': 'LGA1700', 'form_factor': 'ATX', 'ram_type': 'DDR4', 'ram_slots': 4, 'max_ram_gb': 128}
+43117efd-687a-4c5c-98ac-24b21cc534c5  GIGABYTE B660I AORUS PRO DDR4
+      {'socket': 'LGA1700', 'form_factor': 'MINIITX', 'ram_type': 'DDR4', 'ram_slots': 4, 'max_ram_gb': 64}
+4e60b344-dc71-4622-8a2c-dcd137f7ec19  MSI B660 PRO M-P DDR4 Micro ATX
+      {'socket': 'LGA1700', 'form_factor': 'MICROATX', 'ram_type': 'DDR4', 'ram_slots': 4, 'max_ram_gb': 128}
+84367bb4-4cc2-45db-96ad-0e50b956e908  Asus B660 PRIME PLUS D4 DDR4 ATX
+      {'socket': 'LGA1700', 'form_factor': 'ATX', 'ram_type': 'DDR4', 'ram_slots': 4, 'max_ram_gb': 128}
+
+##### gpu 'RTX 4060 Ti' {}  [balanced: GPU]  (всего 94)
+744e2224-973f-448c-a8e6-c550c53e98a9  MSI GAMING GeForce RTX 4060 Ti 8 GB
+      {'length_mm': 247.0, 'tdp': 160.0}
+1f34dccb-ab22-444d-aaa7-9bf28cc4082c  MSI VENTUS 3X GeForce RTX 4060 Ti 8 GB
+      {'length_mm': 308.0, 'tdp': 160.0}
+69992ea1-8a83-4cdd-87bd-5fe710e4cbcd  MSI VENTUS 3X OC GeForce RTX 4060 Ti 8 GB
+      {'length_mm': 308.0, 'tdp': 160.0}
+d095c242-8646-4f80-940a-f8fdbab5fff6  Gigabyte AERO OC GeForce RTX 4060 Ti 8 GB
+      {'length_mm': 281.0, 'tdp': 165.0}
+4a3f6f8b-7c97-4fe6-8177-9e4b7897898a  MSI GAMING X TRIO GeForce RTX 4060 Ti 8 GB
+      {'length_mm': 338.0, 'tdp': 160.0}
+
+##### gpu 'RTX 4090' {}  [unbalanced/incompatible: длинная GPU]  (всего 61)
+d745581d-1ace-4a84-8129-4774f9988d1a  MSI SUPRIM X GeForce RTX 4090 24 GB
+      {'length_mm': 336.0, 'tdp': 450.0}
+b48e2e97-98a1-4c88-8fc2-d9661c0430e4  MSI GeForce RTX 4090 GAMING TRIO 24G
+      {'length_mm': 337.0, 'tdp': 450.0}
+d6ee95ae-3baa-40a7-b298-dd30f8d9c2bd  ZOTAC GAMING GeForce RTX 4090 Trinity
+      {'length_mm': 356.0, 'tdp': 450.0}
+cecffa00-add6-42da-a99f-a1186378c788  MSI GAMING TRIO GeForce RTX 4090 24 GB
+      {'length_mm': 337.0, 'tdp': 450.0}
+625688b6-7412-46a5-9d4f-7a89ad916dad  MSI GeForce RTX 4090 VENTUS 3X E 24G OC
+      {'length_mm': 337.0, 'tdp': 450.0}
+
+##### psu '' {'wattage': '650', 'form_factor': 'ATX'}  [balanced: БП 650 Вт]  (всего 393)
+14d2c507-c0de-4cad-83f8-f114a7dddf68  EVGA SuperNOVA 650 G+
+      {'wattage': 650.0, 'efficiency': '80+ Gold', 'form_factor': 'ATX'}
+e9b6e689-e31e-41e7-96a3-36dbc4e04828  MSI MAG A650GLS PCIE5
+      {'wattage': 650.0, 'efficiency': '80+ Gold', 'form_factor': 'ATX'}
+84b7cf31-3a6c-4a81-bc3d-03b8e4299706  EVGA SuperNOVA G2 650W
+      {'wattage': 650.0, 'efficiency': '80+ Gold', 'form_factor': 'ATX'}
+c3fd0787-a223-467c-abc4-e6327e928738  MSI MAG A650BN PCIE5 III
+      {'wattage': 650.0, 'efficiency': '80+ Bronze', 'form_factor': 'ATX'}
+90631a84-96a3-41ad-b3f3-e373e24e8840  Rosewill VNG 650W 80+ Gold
+      {'wattage': 650.0, 'efficiency': '80+ Gold', 'form_factor': 'ATX'}
+
+##### psu '' {'wattage': '450', 'form_factor': 'ATX'}  [unbalanced: слабый БП]  (всего 93)
+e0c41e1e-4920-4f1f-aa82-07688851f75d  Antec VP ATX 450W Non-Modular
+      {'wattage': 450.0, 'efficiency': None, 'form_factor': 'ATX'}
+e71458cd-8f7a-4530-b810-949acc9a1102  Ultra LSP ATX 450W Non-Modular
+      {'wattage': 450.0, 'efficiency': None, 'form_factor': 'ATX'}
+4f33f773-7fe1-4408-aa45-276f6c1ab78a  Apevia ATX-TL450W 450W Non-Modular
+      {'wattage': 450.0, 'efficiency': None, 'form_factor': 'ATX'}
+8556cd7b-22b8-4869-a2c6-bfe6dde59c65  Corsair VS450 450W Non-Modular 80+
+      {'wattage': 450.0, 'efficiency': '80+', 'form_factor': 'ATX'}
+9d4f03d3-970b-4be0-801b-51fb08ce098d  Corsair VS450 ATX 450W Non-Modular
+      {'wattage': 450.0, 'efficiency': None, 'form_factor': 'ATX'}
+
+##### ram '' {'ram_type': 'DDR5', 'capacity_gb': '32', 'modules': '2', 'speed_mhz': '6000'}  [balanced: RAM 2x16 DDR5]  (всего 385)
+2ef15a8f-7756-4e97-acb8-cfa88646ef4b  GOODRAM IRDM DDR5-6000 32GB (2x16GB) CL36
+      {'ram_type': 'DDR5', 'capacity_gb': 32, 'modules': 2, 'speed_mhz': 6000}
+f7401d01-8ddd-4199-a82d-dac53334a556  G.SKILL Aegis 5 DDR5-6000 32GB (2x16GB) CL36
+      {'ram_type': 'DDR5', 'capacity_gb': 32, 'modules': 2, 'speed_mhz': 6000}
+06ed4fe2-94e3-4424-999e-5bd1790a3078  OLOy Blade White DDR5-6000 CL32 32GB (2x16GB)
+      {'ram_type': 'DDR5', 'capacity_gb': 32, 'modules': 2, 'speed_mhz': 6000}
+6f1a4a69-4f18-4d52-a246-d957fa9ab1cd  GOODRAM IRDM RGB DDR5-6000 32GB (2x16GB) CL30
+      {'ram_type': 'DDR5', 'capacity_gb': 32, 'modules': 2, 'speed_mhz': 6000}
+77e45e31-8838-4b38-934b-362aa5d83031  V-Color XSky RGB DDR5-6000 CL36 32GB (2x16GB)
+      {'ram_type': 'DDR5', 'capacity_gb': 32, 'modules': 2, 'speed_mhz': 6000}
+
+##### ram '' {'ram_type': 'DDR4', 'capacity_gb': '8', 'modules': '1'}  [unbalanced: 8 ГБ DDR4]  (всего 178)
+25a99d0a-c9b8-4989-97a8-5cab59cea1fc  HP V2 Black DDR4-3000 CL16 8GB (1x8GB)
+      {'ram_type': 'DDR4', 'capacity_gb': 8, 'modules': 1, 'speed_mhz': 3000}
+661c7973-cc0b-4971-9ba4-1ee3a8e03a7c  PNY XLR8 Black DDR4-3600 CL18 8GB (1x8GB)
+      {'ram_type': 'DDR4', 'capacity_gb': 8, 'modules': 1, 'speed_mhz': 3600}
+36a62e88-79a5-438b-acdf-69534d61a2fb  Apacer AU Black DDR4-2666 CL19 8GB (1x8GB)
+      {'ram_type': 'DDR4', 'capacity_gb': 8, 'modules': 1, 'speed_mhz': 2666}
+b377ae95-d24b-4003-b4f7-0be665945111  Apacer AU Black DDR4-3200 CL22 8GB (1x8GB)
+      {'ram_type': 'DDR4', 'capacity_gb': 8, 'modules': 1, 'speed_mhz': 3200}
+2d3527c4-4982-4979-97c3-a09591140dce  Acer UD100 Black DDR4-2666 CL19 8GB (1x8GB)
+      {'ram_type': 'DDR4', 'capacity_gb': 8, 'modules': 1, 'speed_mhz': 2666}
+
+##### storage '' {'capacity_gb': '1000'}  [balanced: накопитель 1 ТБ]  (всего 750)
+3c5ac9d9-f2d9-44ce-a5c9-d37d693ad57f  Rocket NVMe 4.0 SSD
+      {'type': 'SSD', 'capacity_gb': 1000}
+b3923799-762e-4f66-a8ba-600587b13e7b  Crucial MX500 1TB M.2 SATA
+      {'type': 'SSD', 'capacity_gb': 1000}
+8b0eaa63-006e-4c5c-b9aa-d4b0b29ebea1  SABRENT Rocket NVMe 4.0 SSD
+      {'type': 'SSD', 'capacity_gb': 1000}
+5ce1c413-8484-4399-b016-fba794a2d2d0  OCZ RD400A 1TB SSD PCIe NVMe
+      {'type': 'SSD', 'capacity_gb': 1000}
+78c9224b-2710-41b9-a746-92466cb6026c  Toshiba XG6 1TB M.2 SSD NVMe
+      {'type': 'SSD', 'capacity_gb': 1000}
+
+##### case 'Mid Tower' {'form_factor': 'MICROATX'}  [balanced: корпус]  (всего 853)
+467fbf34-9001-4db7-a3bf-25d84ccd28e7  Zalman Raven ATX Mid Tower
+      {'case_type': 'ATX Mid Tower', 'form_factor': ['ATX', 'MICROATX', 'MINIITX'], 'psu_form_factors': ['ATX'], 'max_gpu_length_mm': 295.0, 'max_cooler_height_mm': 150.0}
+f6687540-ccc4-46cf-bc9e-1b02abf9a3c1  SAMA S40 Mid Tower ATX PC Case
+      {'case_type': 'ATX Mid Tower', 'form_factor': ['ATX', 'MICROATX', 'MINIITX'], 'psu_form_factors': ['ATX'], 'max_gpu_length_mm': 415.0, 'max_cooler_height_mm': 164.0}
+86816bd7-32e5-4493-a219-c70e72d4dec6  Montech TG3 ATX Mid Tower Black
+      {'case_type': 'ATX Mid Tower', 'form_factor': ['ATX', 'MICROATX', 'MINIITX'], 'psu_form_factors': ['ATX'], 'max_gpu_length_mm': 430.0, 'max_cooler_height_mm': 180.0}
+a665c556-dbb3-47bf-afa6-a561d66c6f0f  Montech TG3 ATX Mid Tower White
+      {'case_type': 'ATX Mid Tower', 'form_factor': ['ATX', 'MICROATX', 'MINIITX'], 'psu_form_factors': ['ATX'], 'max_gpu_length_mm': 430.0, 'max_cooler_height_mm': 180.0}
+5a799554-e8da-4dab-bd37-337abea6ea11  Phanteks EX5 ATX Mid Tower Black
+      {'case_type': 'ATX Mid Tower', 'form_factor': ['ATX', 'MICROATX', 'MINIITX'], 'psu_form_factors': ['ATX'], 'max_gpu_length_mm': 358.0, 'max_cooler_height_mm': 72.0}
+
+##### case 'Mini ITX' {'form_factor': 'MINIITX', 'max_gpu_length_mm': '300'}  [incompatible: тесный корпус]  (всего 0)
+
+##### cooler '' {'supported_sockets': 'AM5', 'water_cooled': 'False'}  [balanced: воздушный кулер AM5]  (всего 695)
+20bd5859-5534-4435-9e69-75322a90bccd  NZXT T120 White
+      {'supported_sockets': ['AM4', 'AM5', 'LGA1150', 'LGA1151', 'LGA1155', 'LGA1156', 'LGA1200', 'LGA1700', 'LGA1851'], 'height_mm': 159.0, 'water_cooled': False, 'radiator_mm': None}
+4711e542-d394-4e7c-9043-2fbe45afc6cc  NZXT T120 Black
+      {'supported_sockets': ['AM4', 'AM5', 'LGA1150', 'LGA1151', 'LGA1155', 'LGA1156', 'LGA1200', 'LGA1700', 'LGA1851'], 'height_mm': 159.0, 'water_cooled': False, 'radiator_mm': None}
+07a46316-403a-48b3-8611-d415f3acd5c9  TRYX TURRIS Black
+      {'supported_sockets': ['AM5', 'AM4', 'LGA1851', 'LGA1700'], 'height_mm': 165.0, 'water_cooled': False, 'radiator_mm': None}
+a9b1a0b5-8203-4acb-a296-84503e06b567  TRYX TURRIS White
+      {'supported_sockets': ['AM5', 'AM4', 'LGA1851', 'LGA1700'], 'height_mm': 165.0, 'water_cooled': False, 'radiator_mm': None}
+707c1929-30e3-4d42-81e4-dfc657d0d24b  ZALMAN ZET 5 BLACK
+      {'supported_sockets': ['AM5', 'AM4', 'LGA1851', 'LGA1700', 'LGA1200', 'LGA1151', 'LGA1151', 'LGA1150', 'LGA1155', 'LGA1156'], 'height_mm': 158.0, 'water_cooled': False, 'radiator_mm': None}
+
+##### cooler 'AM3' {}  [incompatible: кулер без AM5]  (всего 2)
+36192832-7ce3-4735-b368-e46142fb568f  DarkFlash Shadow Pro PWM Aluminum CPU LED Addressable RGB Motherboard Control Cooler Cooling Fan Motherboard Sync for Intel Core i7/i5/i3 AM3/AM4
+      {'supported_sockets': ['AM3', 'AM4', 'AM5', 'FM1', 'FM2', 'LGA775'], 'height_mm': 94.0, 'water_cooled': False, 'radiator_mm': 0}
+9b9241e6-c11d-4519-8c5e-1bea101439c6  DarkFlash Talon CPU Cooling Cooler LED RGB PWM Fan with Four Heat pipes for Intel : LGA 775/ 115x/ 1366 and AMD : AM4/ AM3 (Corei3/ i5) | DF-TALON
+      {'supported_sockets': ['AM3', 'AM4', 'LGA115', 'LGA1366', 'LGA775'], 'height_mm': 0.0, 'water_cooled': False, 'radiator_mm': 0}

@@ -1,0 +1,18 @@
+{
+  "opendb_id": "5c4d8bc7-3410-48d3-b9f2-ff63473d4425",
+  "connectivity": ["Bluetooth", "Wireless 2.4GHz", "Wired USB-C"],
+  "lighting": [],
+  "metadata": {
+    "name": "MCHOSE G7 Max",
+    "manufacturer": "MCHOSE",
+    "part_numbers": [],
+    "series": "G7",
+    "variant": "Max"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

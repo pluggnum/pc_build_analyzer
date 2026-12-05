@@ -1,0 +1,23 @@
+{
+  "opendb_id": "4b877030-7ca2-49b9-afdb-6df1755eb412",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "AZIO L70 Wired Gaming Keyboard",
+    "manufacturer": "AZIO",
+    "part_numbers": ["KB501"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "KB501",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

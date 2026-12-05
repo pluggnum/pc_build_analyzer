@@ -1,0 +1,17 @@
+{
+  "opendb_id": "29cbeea7-7f58-4751-b41b-c6d46354d179",
+  "connectivity": ["Wireless 2.4GHz"],
+  "lighting": [],
+  "metadata": {
+    "name": "ThundeRobot ML9S",
+    "manufacturer": "ThundeRobot",
+    "part_numbers": [],
+    "series": "ML9S"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

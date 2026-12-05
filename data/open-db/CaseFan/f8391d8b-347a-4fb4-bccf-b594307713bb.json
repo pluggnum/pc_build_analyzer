@@ -1,0 +1,42 @@
+{
+  "opendb_id": "f8391d8b-347a-4fb4-bccf-b594307713bb",
+  "size": 120,
+  "color": ["BLACK"],
+  "lighting": ["ARGB"],
+  "quantity": 1,
+  "min_airflow": 0,
+  "max_airflow": 62.44,
+  "min_noise_level": 0,
+  "max_noise_level": 28.03,
+  "pwm": true,
+  "led": "Addressable RGB",
+  "connector": "4-pin PWM",
+  "controller": "ARGB Controller",
+  "static_pressure": 2.42,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Fractal Design Momentum 120 RGB Black",
+    "manufacturer": "Fractal Design",
+    "part_numbers": [],
+    "series": "Momentum",
+    "variant": "120mm Black",
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {
+    "manufacturer_url": "https://www.fractal-design.com/products/fans/momentum/momentum-12-rgb/black/"
+  },
+  "identifiers": {
+    "version": 2,
+    "identifiers": [],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0D5BJSBTJ",
+        "pricing_enabled": true,
+        "verified": false
+      }
+    ]
+  }
+}

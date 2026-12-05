@@ -1,0 +1,17 @@
+{
+  "opendb_id": "c127ab61-48dd-47c6-b5f3-1f033c830b6b",
+  "connectivity": ["Wireless 2.4GHz"],
+  "lighting": [],
+  "metadata": {
+    "name": "ThundeRobot MLX",
+    "manufacturer": "ThundeRobot",
+    "part_numbers": [],
+    "series": "MLX"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

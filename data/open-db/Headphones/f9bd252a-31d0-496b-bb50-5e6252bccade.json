@@ -1,0 +1,25 @@
+{
+  "opendb_id": "f9bd252a-31d0-496b-bb50-5e6252bccade",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "HP OMEN Mindframe Prime Closed Gaming Headset",
+    "manufacturer": "HP",
+    "part_numbers": ["6MF35AAABL"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "6MF35AAABL",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

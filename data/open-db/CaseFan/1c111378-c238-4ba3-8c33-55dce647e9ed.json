@@ -1,0 +1,30 @@
+{
+  "opendb_id": "1c111378-c238-4ba3-8c33-55dce647e9ed",
+  "size": 140,
+  "color": ["WHITE"],
+  "quantity": 1,
+  "min_airflow": 55.4,
+  "max_airflow": null,
+  "min_noise_level": 21,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "Blue",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Rosewill RFTL-131409B 140mm Clear Blue LED 1-Pack",
+    "manufacturer": "Rosewill",
+    "part_numbers": [],
+    "series": "RFTL-131409B",
+    "variant": "140mm Clear"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

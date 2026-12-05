@@ -1,0 +1,32 @@
+{
+  "opendb_id": "63660c25-a29d-475c-ad92-b8efbf5dadf8",
+  "size": 120,
+  "color": ["BLACK"],
+  "lighting": [],
+  "quantity": 3,
+  "min_airflow": 90.1,
+  "max_airflow": null,
+  "min_noise_level": 33,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "Addressable RGB",
+  "connector": "Proprietary",
+  "controller": "USB",
+  "static_pressure": 3.97,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Lian Li UNI FAN TL Wireless 120mm Black RGB 3-Pack",
+    "manufacturer": "Lian Li",
+    "part_numbers": [],
+    "series": "UNI FAN TL",
+    "variant": "Wireless",
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

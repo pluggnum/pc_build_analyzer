@@ -1,0 +1,275 @@
+Корень каталога: data\open-db
+Папки внутри: ['Accessory', 'CPU', 'CPUCooler', 'CaptureCard', 'CaseFan', 'Chair', 'Desk', 'GPU', 'GamingConsole', 'Headphones', 'Keyboard', 'Laptop', 'Lighting', 'Microphone', 'Monitor', 'Motherboard', 'Mouse', 'Mousepad', 'NetworkCard', 'OS', 'PCCase', 'PSU', 'PrebuiltDesktop', 'RAM', 'SoundCard', 'Speaker', 'Stand', 'Storage', 'ThermalCompound', 'VRHeadset', 'WallMountable', 'Webcam', 'case', 'examples']
+
+=== cpu (CPU): файлов 790 ===
+  Покрытие полей модели:
+    socket                     790/790 (100.0%)
+    tdp                        790/790 (100.0%)
+    cores                      790/790 (100.0%)
+    threads                    790/790 (100.0%)
+    memory_types               705/790 ( 89.2%)
+  Полностью заполнены: 790  примеры: ['007a5a23-1e12-45b7-90d0-565b80876539', '016d1180-e254-43da-ad22-67895ac633b6', '019f71b2-930f-4546-8496-5947f1ef06cb', '01ad7eaa-17b3-46d8-a57b-3fcc7e513ad7', '01b18e41-6a82-45f2-ab4c-5f08e7983406']
+  Значения socket: {'LGA1151': 175, 'AM4': 98, 'LGA20113': 75, 'LGA1700': 59, 'LGA2066': 50, 'LGA1200': 49, 'LGA2011': 47, 'LGA1150': 46, 'AM5': 45, 'FM2+': 39, 'AM3+': 21, 'STR5': 19, 'FM2': 18, 'LGA1851': 14, 'TR4': 13}
+  Значения memory_types: {'DDR4': 471, 'DDR3': 220, 'DDR5': 137}
+  Топ путей ключей в JSON:
+    specifications.includesCooler            790
+    cores.total                              790
+    specifications.memory.types              790
+    microarchitecture                        790
+    metadata.name                            790
+    specifications.lithography               790
+    specifications.integratedGraphics.model  790
+    series                                   790
+    cores.threads                            790
+    clocks.performance.base                  790
+    clocks.performance.boost                 790
+    specifications.tdp                       790
+    specifications.simultaneousMultithreading 790
+    cache.l3                                 790
+    socket                                   790
+    specifications.eccSupport                790
+    opendb_id                                790
+    cores.performance                        789
+    coreFamily                               789
+    cache.l2                                 789
+    metadata.part_numbers                    789
+    specifications.packaging                 789
+    metadata.manufacturer                    789
+    specifications.memory.maxSupport         789
+    identifiers.version                      788
+
+=== gpu (GPU): файлов 3893 ===
+  Покрытие полей модели:
+    length_mm                 3884/3893 ( 99.8%)
+    tdp                       3892/3893 (100.0%)
+  Полностью заполнены: 3884  примеры: ['00034350-61f0-4057-ad9d-9aaea84645d0', '00097466-68c7-4288-87af-a692475e1962', '001f4618-d3f8-44d7-8c6f-697bfbdc1858', '00416874-6900-420f-8b71-c5a4c087fb37', '00497ed5-6128-4217-bb2e-f7d8c4c9af2c']
+  Топ путей ключей в JSON:
+    color                                    3893
+    chipset                                  3893
+    metadata.name                            3893
+    length                                   3893
+    memory_bus                               3893
+    memory                                   3893
+    core_base_clock                          3893
+    total_slot_width                         3893
+    memory_type                              3893
+    chipset_manufacturer                     3893
+    lighting                                 3893
+    opendb_id                                3893
+    tdp                                      3893
+    cooling                                  3892
+    metadata.manufacturer                    3892
+    effective_memory_clock                   3891
+    identifiers.version                      3890
+    identifiers.retailer_listings            3890
+    identifiers.identifiers                  3890
+    interface                                3889
+    core_boost_clock                         3888
+    metadata.part_numbers                    3864
+    metadata.series                          3858
+    power_connectors.pcie_8_pin              3851
+    video_outputs.displayport_1_4a           3833
+
+=== motherboard (Motherboard): файлов 3701 ===
+  Покрытие полей модели:
+    socket                    3697/3701 ( 99.9%)
+    form_factor               3699/3701 ( 99.9%)
+    ram_type                  3697/3701 ( 99.9%)
+    ram_slots                 3697/3701 ( 99.9%)
+    max_ram_gb                3694/3701 ( 99.8%)
+  Полностью заполнены: 3694  примеры: ['000deb7d-a2c6-4134-9d33-ffc0508cb277', '0013d0d2-024d-4153-92a7-9beec572b52b', '00242b55-08dd-451a-98ec-07c5a5f7054e', '00617df5-4a12-49ec-82f2-0caa9e347539', '006707a8-49f6-4151-925f-921053961944']
+  Значения socket: {'LGA1151': 633, 'LGA1700': 615, 'AM4': 521, 'AM5': 516, 'LGA1200': 358, 'LGA1150': 221, 'LGA1851': 194, 'LGA1155': 152, 'LGA20113': 89, 'AM3+': 66, 'LGA775': 63, 'LGA2066': 59, 'LGA2011': 41, 'FM2+': 32, 'TR4': 23}
+  Значения form_factor: {'ATX': 1688, 'MICROATX': 1522, 'MINIITX': 305, 'EATX': 154, 'SSIEEB': 11, 'SSICEB': 8, 'XLATX': 6, 'HPTX': 3, None: 2, 'MINIDTX': 1, 'FLEXATX': 1}
+  Значения ram_type: {'DDR4': 1955, 'DDR5': 1066, 'DDR3': 628, 'DDR2': 48, None: 4}
+  Топ путей ключей в JSON:
+    color                                    3701
+    onboard_ethernet                         3701
+    power_connectors.cpu_power               3701
+    metadata.name                            3701
+    metadata.part_numbers                    3701
+    pcie_slots                               3701
+    back_panel_ports                         3701
+    lighting                                 3701
+    m2_slots                                 3701
+    opendb_id                                3701
+    form_factor                              3699
+    chipset                                  3697
+    memory.slots                             3697
+    memory.ram_type                          3697
+    metadata.manufacturer                    3697
+    socket                                   3697
+    identifiers.version                      3696
+    identifiers.retailer_listings            3696
+    identifiers.identifiers                  3696
+    storage_devices.sata_6_gb_s              3694
+    memory.max                               3694
+    audio.chipset                            3694
+    raid_support                             3694
+    audio.channels                           3694
+    usb_headers.usb_2_0                      3693
+
+=== ram (RAM): файлов 4876 ===
+  Покрытие полей модели:
+    ram_type                  4876/4876 (100.0%)
+    capacity_gb               4876/4876 (100.0%)
+    modules                   4876/4876 (100.0%)
+    speed_mhz                 4876/4876 (100.0%)
+  Полностью заполнены: 4876  примеры: ['000c0c27-8b0a-4760-92ec-89ef39e630d8', '0018ccdf-8281-41f6-844f-e9193b01111d', '001a1e21-a4f0-4c44-aadd-8e7af7203a2e', '001b8acb-1e90-4025-bc27-4d99540aee45', '00224914-6d49-493d-8fda-5d0bfd2b087a']
+  Значения ram_type: {'DDR5': 2701, 'DDR4': 1805, 'DDR3': 336, 'DDR2': 32, 'DDR1': 2}
+  Топ путей ключей в JSON:
+    color                                    4876
+    ram_type                                 4876
+    speed                                    4876
+    modules.capacity_gb                      4876
+    metadata.name                            4876
+    metadata.part_numbers                    4876
+    modules.quantity                         4876
+    capacity                                 4876
+    metadata.manufacturer                    4876
+    profile_support                          4876
+    lighting                                 4876
+    opendb_id                                4876
+    form_factor                              4875
+    cas_latency                              4875
+    metadata.series                          4875
+    voltage                                  4874
+    identifiers.version                      4864
+    identifiers.retailer_listings            4864
+    identifiers.identifiers                  4864
+    ecc                                      4857
+    registered                               4857
+    heat_spreader                            4580
+    rgb                                      4485
+    metadata.variant                         3745
+    timings                                  3330
+
+=== psu (PSU): файлов 3312 ===
+  Покрытие полей модели:
+    wattage                   3308/3312 ( 99.9%)
+    form_factor               3307/3312 ( 99.8%)
+  Полностью заполнены: 3308  примеры: ['001370cb-f65c-4532-b65a-b0195485f07d', '004a6e95-434c-4d19-aea4-9af4d726c217', '004b108b-3385-4f23-ad33-b29dfe26d0e4', '004c110f-4e42-4037-b095-de793ee31610', '00556554-2322-4039-b7d9-74d5c61837b7']
+  Значения form_factor: {'ATX': 3093, 'SFX': 159, 'TFX': 26, 'FLEXATX': 13, 'MINIITX': 12, None: 5, 'ATXEPS': 3, 'SFXL': 1}
+  Топ путей ключей в JSON:
+    metadata.name                            3312
+    opendb_id                                3312
+    color                                    3311
+    modular                                  3308
+    wattage                                  3308
+    form_factor                              3308
+    efficiency_rating                        3308
+    metadata.manufacturer                    3308
+    connectors.pcie_12vhpwr                  3307
+    length                                   3307
+    connectors.pcie_6_plus_2_pin             3307
+    connectors.atx_24_pin                    3306
+    connectors.sata                          3306
+    connectors.eps_8_pin                     3306
+    lighting                                 3305
+    connectors.molex_4_pin                   3303
+    identifiers.version                      3302
+    identifiers.retailer_listings            3302
+    identifiers.identifiers                  3302
+    metadata.series                          3298
+    metadata.part_numbers                    3297
+    fanless                                  3292
+    metadata.variant                         3284
+    connectors.floppy_4_pin                  3265
+    metadata.releaseYear                     171
+
+=== storage (Storage): файлов 3505 ===
+  Покрытие полей модели:
+    capacity_gb               3503/3505 ( 99.9%)
+  Полностью заполнены: 3503  примеры: ['0003d658-2e15-416c-b260-d2882258b170', '000e2e21-7ddc-48cd-9a02-7d8b3947263f', '00238939-8d02-4070-8025-8c959c5e7b5f', '00274e77-58c3-4fec-a978-180eaa79bee8', '00390459-a2a2-4b30-955a-8912dc35076c']
+  Топ путей ключей в JSON:
+    metadata.name                            3505
+    lighting                                 3505
+    opendb_id                                3505
+    identifiers.version                      3504
+    identifiers.identifiers                  3504
+    identifiers.retailer_listings            3504
+    nvme                                     3503
+    capacity                                 3503
+    metadata.manufacturer                    3503
+    interface                                3503
+    form_factor                              3503
+    storage_type                             3503
+    metadata.series                          3498
+    metadata.part_numbers                    3495
+    metadata.variant                         3494
+    cache                                    197
+    metadata.releaseYear                     95
+    general_product_information.manufacturer_url 28
+    metadata.last_manually_spec_verified_at  17
+    weight                                   7
+
+=== case (PCCase): файлов 3827 ===
+  Покрытие полей модели:
+    form_factor               3826/3827 (100.0%)
+    psu_form_factors           754/3827 ( 19.7%)
+    max_gpu_length_mm         3658/3827 ( 95.6%)
+    max_cooler_height_mm      1409/3827 ( 36.8%)
+  Полностью заполнены: 1394  примеры: ['0000caee-142c-48f6-99be-9c6f4dd18845', '00421fed-e4e2-49c9-9127-ed0d22c84340', '00487393-e98c-4e50-9519-d83f58497429', '004c70a3-272d-48a9-a448-96d006f10d55', '00584ec5-7163-4d77-ab95-75e0efcd4650']
+  Значения form_factor: {'MINIITX': 3826, 'MICROATX': 3440, 'ATX': 2775, 'EATX': 407, 'SSIEEB': 23, 'SSICEB': 16, 'MINIDTX': 9, 'XLATX': 5, 'DTX': 5, 'FLEXATX': 1}
+  Значения psu_form_factors: {'ATX': 727, 'SFX': 46, 'SFXL': 40, 'FLEXATX': 1}
+  Топ путей ключей в JSON:
+    metadata.name                            3827
+    supported_motherboard_form_factors       3827
+    supported_power_supply_form_factors      3827
+    opendb_id                                3827
+    form_factor                              3826
+    identifiers.version                      3812
+    identifiers.retailer_listings            3812
+    max_cpu_cooler_height                    3812
+    max_video_card_length                    3812
+    metadata.manufacturer                    3812
+    identifiers.identifiers                  3812
+    color                                    3809
+    lighting                                 3809
+    side_panel                               3808
+    front_usb_ports                          3808
+    metadata.part_numbers                    3802
+    weight                                   3793
+    volume                                   3793
+    internal_2_5_bays                        3792
+    expansion_slots                          3792
+    has_transparent_side_panel               3792
+    internal_3_5_bays                        3792
+    metadata.series                          3791
+    power_supply                             3782
+    dimensions                               3644
+
+=== cooler (CPUCooler): файлов 2431 ===
+  Покрытие полей модели:
+    supported_sockets         2428/2431 ( 99.9%)
+    height_mm                 1711/2431 ( 70.4%)
+    water_cooled              2429/2431 ( 99.9%)
+    radiator_mm               1330/2431 ( 54.7%)
+  Полностью заполнены: 2417  примеры: ['0009985c-4992-46ca-92ff-7f4d5a8f96f9', '001bf0e9-535a-4d4b-840f-67fc82f6748c', '0036141f-678c-4301-ba67-71087932632a', '00818ef8-ef6a-4dae-86a0-576812df4518', '008e314e-6766-477a-bfa0-9f4d90f5461c']
+  Значения supported_sockets: {'LGA1150': 2162, 'LGA1151': 2159, 'LGA1155': 2155, 'LGA1200': 2153, 'AM4': 2142, 'LGA1156': 2126, 'AM5': 1774, 'LGA1700': 1751, 'LGA1851': 1621, 'LGA2011': 1301, 'LGA2066': 1292, 'AM3': 994, 'AM2': 979, 'FM1': 972, 'FM2': 967}
+  Значения water_cooled: {True: 1285, False: 1144, None: 2}
+  Топ путей ключей в JSON:
+    color                                    2431
+    metadata.name                            2431
+    lighting                                 2431
+    opendb_id                                2431
+    cpu_sockets                              2431
+    metadata.manufacturer                    2430
+    water_cooled                             2429
+    fan_size                                 2429
+    height                                   2429
+    fan_quantity                             2427
+    identifiers.version                      2423
+    identifiers.retailer_listings            2423
+    identifiers.identifiers                  2423
+    metadata.releaseYear                     2419
+    min_fan_rpm                              2418
+    metadata.series                          2416
+    metadata.part_numbers                    2413
+    fanless                                  2410
+    min_noise_level                          2395
+    radiator_size                            2366
+    max_fan_rpm                              2336
+    max_noise_level                          2227
+    metadata.variant                         2168
+    metadata.manufacturer_color              555
+    general_product_information.manufacturer_url 507

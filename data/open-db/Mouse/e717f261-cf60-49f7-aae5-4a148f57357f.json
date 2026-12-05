@@ -1,0 +1,32 @@
+{
+  "opendb_id": "e717f261-cf60-49f7-aae5-4a148f57357f",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Mad Catz SM34361100A1/04/1 Optical Wired White Gaming Mouse",
+    "manufacturer": "Mad Catz",
+    "part_numbers": ["SM34361100A1", "04", "1"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "04",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "1",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "SM34361100A1",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

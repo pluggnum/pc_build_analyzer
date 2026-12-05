@@ -1,0 +1,25 @@
+{
+  "opendb_id": "859a9ba2-0a8d-449c-8b1f-d174e177bcf3",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Klipsch R6m Closed In-Ear Headphones with Microphone",
+    "manufacturer": "Klipsch",
+    "part_numbers": ["R6m"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "R6m",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

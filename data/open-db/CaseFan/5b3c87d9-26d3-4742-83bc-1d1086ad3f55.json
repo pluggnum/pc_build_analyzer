@@ -1,0 +1,31 @@
+{
+  "opendb_id": "5b3c87d9-26d3-4742-83bc-1d1086ad3f55",
+  "size": 120,
+  "color": ["BLACK"],
+  "lighting": ["None"],
+  "quantity": 1,
+  "min_airflow": null,
+  "max_airflow": 60.63,
+  "min_noise_level": 12.1,
+  "max_noise_level": 34.49,
+  "pwm": true,
+  "led": "None",
+  "connector": "4-pin PWM",
+  "controller": "None",
+  "static_pressure": 1.29,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Antec P12 120mm Black PWM",
+    "manufacturer": "Antec",
+    "part_numbers": [],
+    "series": "P",
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

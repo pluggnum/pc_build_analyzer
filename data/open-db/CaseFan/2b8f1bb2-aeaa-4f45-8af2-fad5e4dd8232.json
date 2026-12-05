@@ -1,0 +1,39 @@
+{
+  "opendb_id": "2b8f1bb2-aeaa-4f45-8af2-fad5e4dd8232",
+  "size": 140,
+  "color": ["WHITE"],
+  "lighting": [],
+  "quantity": 1,
+  "min_airflow": 70.5,
+  "max_airflow": null,
+  "min_noise_level": 30,
+  "max_noise_level": null,
+  "pwm": true,
+  "led": "Addressable RGB",
+  "connector": "4-pin PWM + 3-pin 5V Addressable RGB",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Lian Li Uni Fan SL 140mm Addressable RGB PWM 70.5 CFM White 1-Pack",
+    "manufacturer": "Lian Li",
+    "part_numbers": [],
+    "series": "UNI FAN SL",
+    "manufacturer_color": "White"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 2,
+    "identifiers": [],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B08R15TM9Z",
+        "pricing_enabled": true,
+        "verified": false
+      }
+    ]
+  }
+}

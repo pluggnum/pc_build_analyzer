@@ -1,0 +1,25 @@
+{
+  "opendb_id": "c8df634a-cbc5-45f5-be6d-0a9023ccee9e",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Sennheiser CX 380 In-Ear Headphones",
+    "manufacturer": "Sennheiser",
+    "part_numbers": ["502536"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "502536",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "opendb_id": "1d32fda7-5b8f-404e-ad4a-b51453066a46",
+  "size": 80,
+  "color": ["GREY", "BLUE"],
+  "quantity": 1,
+  "min_airflow": 22.6,
+  "max_airflow": null,
+  "min_noise_level": 17.6,
+  "max_noise_level": 23.4,
+  "pwm": false,
+  "led": "None",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Logisys SF80 80mm Gray / Blue 22.6 CFM 1-Pack",
+    "manufacturer": "Logisys",
+    "part_numbers": [],
+    "series": "SF80",
+    "variant": "80mm Gray / Blue"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

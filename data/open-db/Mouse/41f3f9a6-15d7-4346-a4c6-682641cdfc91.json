@@ -1,0 +1,18 @@
+{
+  "opendb_id": "41f3f9a6-15d7-4346-a4c6-682641cdfc91",
+  "connectivity": ["Wireless 2.4GHz"],
+  "lighting": [],
+  "metadata": {
+    "name": "Orbital Pathfinder PPM-000",
+    "manufacturer": "Orbital",
+    "part_numbers": [],
+    "series": "Pathfinder",
+    "variant": "PPM-000"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

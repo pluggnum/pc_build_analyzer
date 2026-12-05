@@ -1,0 +1,34 @@
+{
+  "opendb_id": "daec4bd5-9cb1-4dc5-a94d-c32524a9c13f",
+  "size": 140,
+  "color": ["BLACK"],
+  "lighting": ["ARGB"],
+  "quantity": 1,
+  "min_airflow": 0,
+  "max_airflow": 74.39,
+  "min_noise_level": 0,
+  "max_noise_level": 28,
+  "pwm": true,
+  "led": "Addressable RGB",
+  "connector": "4-pin PWM",
+  "controller": "ARGB Controller",
+  "static_pressure": 2.45,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Fractal Design Momentum 140 RGB Black",
+    "manufacturer": "Fractal Design",
+    "part_numbers": [],
+    "series": "Momentum",
+    "variant": "140mm Black",
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {
+    "manufacturer_url": "https://www.fractal-design.com/products/fans/momentum/momentum-14-rgb/black/"
+  },
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

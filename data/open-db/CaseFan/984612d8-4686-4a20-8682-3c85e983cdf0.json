@@ -1,0 +1,30 @@
+{
+  "opendb_id": "984612d8-4686-4a20-8682-3c85e983cdf0",
+  "size": 140,
+  "color": ["BLUE"],
+  "quantity": 1,
+  "min_airflow": 59.6,
+  "max_airflow": null,
+  "min_noise_level": 29.4,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "Blue",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Apevia CF14SL-UBL 140mm Translucent Blue Blue LED 1-Pack",
+    "manufacturer": "Apevia",
+    "part_numbers": [],
+    "series": "CF14SL-UBL",
+    "variant": "140mm Translucent Blue"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

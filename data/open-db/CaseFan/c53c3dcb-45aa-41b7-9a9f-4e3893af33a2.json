@@ -1,0 +1,28 @@
+{
+  "opendb_id": "c53c3dcb-45aa-41b7-9a9f-4e3893af33a2",
+  "size": 120,
+  "color": ["BLACK"],
+  "lighting": ["ARGB"],
+  "quantity": 1,
+  "pwm": true,
+  "led": "Addressable RGB",
+  "connector": "4-pin PWM + 3-pin 5V Addressable RGB",
+  "controller": "None",
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "MUSETEX RGB 120mm Black Fans",
+    "manufacturer": "MUSETEX",
+    "part_numbers": [],
+    "series": "K2",
+    "variant": "Default",
+    "manufacturer_color": "Black",
+    "last_manually_spec_verified_at": "2026-01-22T20:40:46.731Z"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

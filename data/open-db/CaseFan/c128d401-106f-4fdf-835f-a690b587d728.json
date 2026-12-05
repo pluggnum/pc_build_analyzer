@@ -1,0 +1,30 @@
+{
+  "opendb_id": "c128d401-106f-4fdf-835f-a690b587d728",
+  "size": 120,
+  "color": ["BLACK", "WHITE"],
+  "quantity": 1,
+  "min_airflow": 8.28,
+  "max_airflow": 33.86,
+  "min_noise_level": 2.7,
+  "max_noise_level": 23.9,
+  "pwm": true,
+  "led": "RGB",
+  "connector": "4-pin PWM + 4-pin 12V RGB",
+  "controller": "None",
+  "static_pressure": 0.9,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Scythe Kaze Flex Slim 120mm Black / White PWM RGB 33.86 CFM",
+    "manufacturer": "SCYTHE",
+    "part_numbers": [],
+    "series": "Kaze",
+    "variant": "120mm Black / White"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

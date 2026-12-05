@@ -1,0 +1,32 @@
+{
+  "opendb_id": "73b92405-f13f-443e-960b-12ebc972ff8e",
+  "size": 120,
+  "color": ["BLACK"],
+  "lighting": ["ARGB"],
+  "quantity": 1,
+  "min_airflow": 77.3,
+  "max_airflow": null,
+  "min_noise_level": 28.7,
+  "max_noise_level": null,
+  "pwm": true,
+  "led": "Addressable RGB",
+  "connector": "4-pin PWM + 3-pin 5V Addressable RGB",
+  "controller": "None",
+  "static_pressure": 2.97,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Lian Li UNI FAN AL120 V2 120mm PWM Addressable RGB 77.3 CFM Black 1-Pack",
+    "manufacturer": "Lian Li",
+    "part_numbers": [],
+    "series": "UNI FAN AL",
+    "variant": "V2",
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

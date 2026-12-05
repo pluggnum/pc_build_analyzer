@@ -1,0 +1,17 @@
+{
+  "opendb_id": "47156c83-af6a-4732-bc81-5a21254c4a0b",
+  "connectivity": ["Wireless 2.4GHz"],
+  "lighting": [],
+  "metadata": {
+    "name": "ThundeRobot ML4",
+    "manufacturer": "ThundeRobot",
+    "part_numbers": [],
+    "series": "ML4"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

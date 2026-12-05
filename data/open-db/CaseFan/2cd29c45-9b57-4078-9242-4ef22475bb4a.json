@@ -1,0 +1,32 @@
+{
+  "opendb_id": "2cd29c45-9b57-4078-9242-4ef22475bb4a",
+  "size": 120,
+  "color": ["WHITE"],
+  "lighting": ["ARGB"],
+  "quantity": 1,
+  "min_airflow": 47.65,
+  "max_airflow": null,
+  "min_noise_level": 20,
+  "max_noise_level": null,
+  "pwm": true,
+  "led": "Addressable RGB",
+  "connector": "4-pin PWM + 3-pin 5V Addressable RGB",
+  "controller": "None",
+  "static_pressure": 0.89,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Cooler Master CF120 120mm White ARGB PWM 1-Pack",
+    "manufacturer": "Cooler Master",
+    "part_numbers": [],
+    "series": "CF120",
+    "variant": "Default",
+    "manufacturer_color": "White"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

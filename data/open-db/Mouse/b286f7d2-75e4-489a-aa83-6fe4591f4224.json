@@ -1,0 +1,22 @@
+{
+  "opendb_id": "b286f7d2-75e4-489a-aa83-6fe4591f4224",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Lenovo ThinkPad X1 Bluetooth Laser Mouse",
+    "manufacturer": "Lenovo",
+    "part_numbers": ["4X30K40903"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "4X30K40903",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

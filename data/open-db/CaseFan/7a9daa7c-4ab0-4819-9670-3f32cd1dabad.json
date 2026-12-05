@@ -1,0 +1,30 @@
+{
+  "opendb_id": "7a9daa7c-4ab0-4819-9670-3f32cd1dabad",
+  "size": 120,
+  "color": ["BLACK", "GREEN"],
+  "quantity": 1,
+  "min_airflow": 57.67,
+  "max_airflow": null,
+  "min_noise_level": 24.7,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "Green",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": 0.96,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Apevia C 120mm Black / Green Green LED",
+    "manufacturer": "Apevia",
+    "part_numbers": [],
+    "series": "C",
+    "variant": "120mm Black / Green"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

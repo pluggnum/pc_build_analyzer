@@ -1,0 +1,32 @@
+{
+  "opendb_id": "8d38d96c-62ac-4b13-82cc-33f1850ccae2",
+  "size": 140,
+  "color": ["BLACK"],
+  "lighting": ["ARGB"],
+  "quantity": 1,
+  "min_airflow": 41,
+  "max_airflow": null,
+  "min_noise_level": 19.5,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "Addressable RGB",
+  "connector": "3-pin + 3-pin 5V Addressable RGB",
+  "controller": "None",
+  "static_pressure": 1.02,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Fractal Design Aspect 14 140mm Black RGB 41 CFM",
+    "manufacturer": "Fractal Design",
+    "part_numbers": [],
+    "series": "Aspect",
+    "variant": "Default",
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

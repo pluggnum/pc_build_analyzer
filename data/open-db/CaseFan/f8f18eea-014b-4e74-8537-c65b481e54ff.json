@@ -1,0 +1,30 @@
+{
+  "opendb_id": "f8f18eea-014b-4e74-8537-c65b481e54ff",
+  "size": 120,
+  "color": ["WHITE"],
+  "quantity": 1,
+  "min_airflow": 69,
+  "max_airflow": null,
+  "min_noise_level": 28.1,
+  "max_noise_level": null,
+  "pwm": true,
+  "led": "Addressable RGB",
+  "connector": "4-pin PWM + 3-pin 5V Addressable RGB",
+  "controller": "None",
+  "static_pressure": 2.87,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Thermalright TL-B-S 120mm White PWM Addressable RGB 1-Pack",
+    "manufacturer": "Thermalright",
+    "part_numbers": [],
+    "series": "TL-B-S",
+    "variant": "120mm White"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

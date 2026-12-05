@@ -1,0 +1,27 @@
+{
+  "opendb_id": "69540400-a65a-4cf1-ac0f-494c2f994e36",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Corsair VOID 7.1 Channel Gaming Headset",
+    "manufacturer": "Corsair",
+    "part_numbers": [
+      "CA-9011145-NA                                                    CA-9011145-EU"
+    ]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "CA-9011145-NA                                                    CA-9011145-EU",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

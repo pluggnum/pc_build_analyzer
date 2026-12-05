@@ -1,0 +1,23 @@
+{
+  "opendb_id": "249440c2-3a44-4246-8fdc-3399fabe67c4",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "Microsoft 3TJ-00002 Wired Ergonomic Keyboard",
+    "manufacturer": "Microsoft",
+    "part_numbers": ["3TJ-00002"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "3TJ-00002",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

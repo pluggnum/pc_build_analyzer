@@ -1,0 +1,31 @@
+{
+  "opendb_id": "63fa45cb-461d-4220-bedc-a1d09a08860d",
+  "size": 140,
+  "color": ["WHITE"],
+  "lighting": ["None"],
+  "quantity": 1,
+  "min_airflow": null,
+  "max_airflow": null,
+  "min_noise_level": null,
+  "max_noise_level": null,
+  "pwm": true,
+  "led": "None",
+  "connector": "4-pin PWM",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Antec P14 140mm White PWM",
+    "manufacturer": "Antec",
+    "part_numbers": [],
+    "series": "P",
+    "manufacturer_color": "White"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

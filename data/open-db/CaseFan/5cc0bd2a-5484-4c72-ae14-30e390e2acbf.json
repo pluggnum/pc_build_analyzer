@@ -1,0 +1,30 @@
+{
+  "opendb_id": "5cc0bd2a-5484-4c72-ae14-30e390e2acbf",
+  "size": 120,
+  "color": ["BLACK", "WHITE"],
+  "quantity": 1,
+  "min_airflow": 50,
+  "max_airflow": null,
+  "min_noise_level": 29,
+  "max_noise_level": null,
+  "pwm": true,
+  "led": "RGB",
+  "connector": "4-pin PWM + 4-pin 12V RGB",
+  "controller": "None",
+  "static_pressure": 0.96,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "MagniumGear Skiron 120mm Black / White RGB PWM 50 CFM 1-Pack",
+    "manufacturer": "MagniumGear",
+    "part_numbers": [],
+    "series": "Skiron",
+    "variant": "120mm Black / White"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

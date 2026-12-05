@@ -1,0 +1,30 @@
+{
+  "opendb_id": "657b8817-106c-42a5-930c-a9bf140fe813",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Sony DR-310DP Closed White Headphones",
+    "manufacturer": "Sony",
+    "part_numbers": ["DR-310DP", "WHI"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "DR-310DP",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "WHI",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

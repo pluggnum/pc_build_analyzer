@@ -1,0 +1,32 @@
+{
+  "opendb_id": "da7512bc-3d68-4ec2-ba35-7563858b3017",
+  "size": 140,
+  "color": ["WHITE"],
+  "lighting": ["ARGB"],
+  "quantity": 1,
+  "min_airflow": 19.5,
+  "max_airflow": 89,
+  "min_noise_level": 5,
+  "max_noise_level": 33.8,
+  "pwm": true,
+  "led": "Addressable RGB",
+  "connector": "4-pin PWM + Proprietary RGB",
+  "controller": "USB",
+  "static_pressure": 2,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Corsair iCUE AF140 RGB ELITE 140mm White RGB PWM",
+    "manufacturer": "Corsair",
+    "part_numbers": [],
+    "series": "AF RGB ELITE",
+    "variant": "Default",
+    "manufacturer_color": "White"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "opendb_id": "9f89d22f-a016-4577-949e-1e60010f5229",
+  "size": 120,
+  "color": ["GREEN"],
+  "quantity": 1,
+  "min_airflow": 50.28,
+  "max_airflow": null,
+  "min_noise_level": 21.1,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "Green",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Apevia CF12SL-BGN 120mm Green",
+    "manufacturer": "Apevia",
+    "part_numbers": [],
+    "series": "CF12SL-BGN",
+    "variant": "120mm Green"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

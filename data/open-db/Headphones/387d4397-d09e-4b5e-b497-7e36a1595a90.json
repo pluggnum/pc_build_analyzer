@@ -1,0 +1,25 @@
+{
+  "opendb_id": "387d4397-d09e-4b5e-b497-7e36a1595a90",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "AKG K830BT Closed Wireless Headphones",
+    "manufacturer": "AKG",
+    "part_numbers": ["K830BT"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "K830BT",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

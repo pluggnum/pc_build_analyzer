@@ -1,0 +1,32 @@
+{
+  "opendb_id": "d35769ed-8604-4d0e-9698-cfd7664e1306",
+  "size": 120,
+  "color": ["WHITE"],
+  "lighting": ["None"],
+  "quantity": 1,
+  "min_airflow": 52.86,
+  "max_airflow": null,
+  "min_noise_level": 22.1,
+  "max_noise_level": null,
+  "pwm": true,
+  "led": "None",
+  "connector": "4-pin PWM",
+  "controller": "None",
+  "static_pressure": 1.53,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Thermalright TL-P12 120mm White PWM 52.86 CFM 1-Pack",
+    "manufacturer": "Thermalright",
+    "part_numbers": [],
+    "series": "TL-P12",
+    "variant": "Default",
+    "manufacturer_color": "White"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

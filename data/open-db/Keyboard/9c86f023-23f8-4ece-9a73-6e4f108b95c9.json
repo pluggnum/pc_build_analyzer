@@ -1,0 +1,23 @@
+{
+  "opendb_id": "9c86f023-23f8-4ece-9a73-6e4f108b95c9",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "RIOTORO Ghostwriter Classic Wired Gaming Keyboard",
+    "manufacturer": "RIOTORO",
+    "part_numbers": ["KR610"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "KR610",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

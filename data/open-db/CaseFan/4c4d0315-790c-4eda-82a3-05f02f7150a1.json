@@ -1,0 +1,30 @@
+{
+  "opendb_id": "4c4d0315-790c-4eda-82a3-05f02f7150a1",
+  "size": 140,
+  "color": ["BLACK"],
+  "lighting": ["ARGB"],
+  "quantity": 1,
+  "max_airflow": 77.37,
+  "min_noise_level": 30.5,
+  "pwm": true,
+  "led": "Addressable RGB",
+  "connector": "4-pin PWM + 3-pin 5V Addressable RGB",
+  "controller": "5V Addressable RGB",
+  "static_pressure": 2.3,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "CT140 RGB 1 Pack",
+    "manufacturer": "Thermaltake",
+    "part_numbers": [],
+    "series": "CT",
+    "variant": "Default",
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

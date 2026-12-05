@@ -1,0 +1,62 @@
+{
+  "opendb_id": "aeed9904-39a9-4f4d-bb2a-7626ef6fa953",
+  "weight": 325,
+  "chipset_manufacturer": "NVIDIA",
+  "chipset": "GeForce RTX 3050 6 GB",
+  "core_count": 2304,
+  "core_base_clock": 1040,
+  "core_boost_clock": 1470,
+  "memory": 6,
+  "memory_type": "GDDR6",
+  "effective_memory_clock": 1470,
+  "memory_bus": 96,
+  "tdp": 70,
+  "interface": "PCIe x16",
+  "frame_sync": "G-Sync",
+  "color": ["BLACK"],
+  "lighting": ["None"],
+  "length": 205,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2,
+  "cooling": "2 Fans",
+  "power_connectors": {
+    "pcie_6_pin": 0,
+    "pcie_8_pin": 0,
+    "pcie_12VHPWR": 0,
+    "pcie_12V_2x6": 0
+  },
+  "video_outputs": {
+    "hdmi_2_1": 2,
+    "hdmi_2_0": 0,
+    "displayport_2_1": 0,
+    "displayport_2_1a": 0,
+    "displayport_1_4a": 1,
+    "dvi_d": 0,
+    "vga": 0
+  },
+  "metadata": {
+    "name": "MSI GeForce RTX 3050 Gaming 6GB",
+    "manufacturer": "MSI",
+    "part_numbers": ["RTX 3050 GAMING 6G", "GeForce RTX 3050 GAMING 6G"],
+    "series": "GAMING",
+    "releaseYear": 2024,
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "GeForce RTX 3050 GAMING 6G",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "RTX 3050 GAMING 6G",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

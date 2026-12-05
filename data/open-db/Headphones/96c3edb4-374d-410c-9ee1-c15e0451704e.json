@@ -1,0 +1,27 @@
+{
+  "opendb_id": "96c3edb4-374d-410c-9ee1-c15e0451704e",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Corsair H1500 7.1 Channel Closed Gaming Headset",
+    "manufacturer": "Corsair",
+    "part_numbers": [
+      "CA-9011128-NA                                                    CA-9011128-EU"
+    ]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "CA-9011128-NA                                                    CA-9011128-EU",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

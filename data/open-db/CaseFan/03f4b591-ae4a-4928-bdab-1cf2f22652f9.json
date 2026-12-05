@@ -1,0 +1,30 @@
+{
+  "opendb_id": "03f4b591-ae4a-4928-bdab-1cf2f22652f9",
+  "size": 120,
+  "color": ["BLACK", "GREY"],
+  "quantity": 1,
+  "min_airflow": 24.2,
+  "max_airflow": 96.8,
+  "min_noise_level": 13.5,
+  "max_noise_level": 39.5,
+  "pwm": true,
+  "led": "None",
+  "connector": "4-pin PWM",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Scythe Grand Flex 120mm Black / Gray 96.8 CFM PWM",
+    "manufacturer": "SCYTHE",
+    "part_numbers": [],
+    "series": "Grand",
+    "variant": "120mm Black / Gray"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "opendb_id": "539bcbec-0d8a-437a-b292-bc27ad2c5a54",
+  "size": 120,
+  "color": ["BLACK"],
+  "quantity": 1,
+  "min_airflow": 38,
+  "max_airflow": null,
+  "min_noise_level": 11,
+  "max_noise_level": null,
+  "pwm": true,
+  "led": "None",
+  "connector": "4-pin PWM",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Cooler Master Silencio FP 120mm Black PWM 1-Pack",
+    "manufacturer": "Cooler Master",
+    "part_numbers": [],
+    "series": "Silencio",
+    "variant": "120mm Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

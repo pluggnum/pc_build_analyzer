@@ -1,0 +1,27 @@
+{
+  "opendb_id": "7fa8f3ec-9f27-4449-821e-c0850ecf5378",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Corsair H2100 7.1 Channel Closed-Back Headset",
+    "manufacturer": "Corsair",
+    "part_numbers": [
+      "CA-9011127-NA                                                    CA-9011127-EU"
+    ]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "CA-9011127-NA                                                    CA-9011127-EU",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

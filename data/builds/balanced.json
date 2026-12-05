@@ -1,0 +1,20 @@
+{
+  "_names": {
+    "cpu": "AMD Ryzen 5 7600",
+    "motherboard": "MSI PRO B650M-P",
+    "ram": "GOODRAM IRDM DDR5-6000 32GB (2x16GB) CL36",
+    "gpu": "MSI GAMING GeForce RTX 4060 Ti 8 GB",
+    "psu": "EVGA SuperNOVA 650 G+",
+    "storage": "SABRENT Rocket NVMe 4.0 SSD 1TB",
+    "case": "Montech TG3 ATX Mid Tower Black",
+    "cooler": "NZXT T120 Black"
+  },
+  "cpu": "6b03b443-7b22-491c-b301-7e2a285359df",
+  "motherboard": "011e1664-de3e-4923-9e24-1ba2dbb138e6",
+  "ram": ["2ef15a8f-7756-4e97-acb8-cfa88646ef4b"],
+  "gpu": "744e2224-973f-448c-a8e6-c550c53e98a9",
+  "psu": "14d2c507-c0de-4cad-83f8-f114a7dddf68",
+  "storage": ["8b0eaa63-006e-4c5c-b9aa-d4b0b29ebea1"],
+  "case": "86816bd7-32e5-4493-a219-c70e72d4dec6",
+  "cooler": "4711e542-d394-4e7c-9043-2fbe45afc6cc"
+}

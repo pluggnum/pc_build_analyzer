@@ -1,0 +1,31 @@
+{
+  "opendb_id": "050cae4e-6271-4636-9136-c9cfa743b790",
+  "size": 120,
+  "color": ["WHITE"],
+  "lighting": ["ARGB"],
+  "quantity": 1,
+  "min_airflow": 55.31,
+  "max_airflow": 61.46,
+  "min_noise_level": 14.2,
+  "max_noise_level": 29.5,
+  "pwm": true,
+  "led": "Addressable RGB",
+  "connector": "4-pin PWM + 3-pin 5V Addressable RGB",
+  "controller": "None",
+  "static_pressure": 1.07,
+  "flow_direction": "Reverse",
+  "isOEM": false,
+  "metadata": {
+    "name": "Antec P12R 120mm White PWM ARGB",
+    "manufacturer": "Antec",
+    "part_numbers": [],
+    "series": "P",
+    "manufacturer_color": "White"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

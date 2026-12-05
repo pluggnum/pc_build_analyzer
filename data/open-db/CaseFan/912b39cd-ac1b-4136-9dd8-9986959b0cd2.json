@@ -1,0 +1,30 @@
+{
+  "opendb_id": "912b39cd-ac1b-4136-9dd8-9986959b0cd2",
+  "size": 80,
+  "color": ["BLUE"],
+  "quantity": 1,
+  "min_airflow": 21.71,
+  "max_airflow": null,
+  "min_noise_level": 20,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "Multicolor",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Logisys LT80UVBL 80mm UV Blue",
+    "manufacturer": "Logisys",
+    "part_numbers": [],
+    "series": "LT80UVBL",
+    "variant": "80mm UV Blue"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

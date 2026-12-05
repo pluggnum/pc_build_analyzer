@@ -1,0 +1,25 @@
+{
+  "opendb_id": "ecbaa27c-d1c5-4f77-807c-345f77e66bee",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Panasonic RP-DH1250-S Closed Back Headphones",
+    "manufacturer": "Panasonic",
+    "part_numbers": ["RP-DH1250-S"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "RP-DH1250-S",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

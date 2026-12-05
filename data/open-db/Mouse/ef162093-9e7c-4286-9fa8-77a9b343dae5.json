@@ -1,0 +1,32 @@
+{
+  "opendb_id": "ef162093-9e7c-4286-9fa8-77a9b343dae5",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Mad Catz M.M.O. 7 Wired Laser Mouse",
+    "manufacturer": "Mad Catz",
+    "part_numbers": ["MCB437130013", "04", "1"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "04",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "1",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MCB437130013",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

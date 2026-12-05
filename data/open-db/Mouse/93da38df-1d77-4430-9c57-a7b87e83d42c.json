@@ -1,0 +1,18 @@
+{
+  "opendb_id": "93da38df-1d77-4430-9c57-a7b87e83d42c",
+  "connectivity": ["Wireless 2.4GHz"],
+  "lighting": [],
+  "metadata": {
+    "name": "EWEADN L1 Pro",
+    "manufacturer": "EWEADN",
+    "part_numbers": [],
+    "series": "L1",
+    "variant": "Pro"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

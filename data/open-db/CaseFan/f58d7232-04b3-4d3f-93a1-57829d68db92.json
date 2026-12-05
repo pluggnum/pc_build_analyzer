@@ -1,0 +1,32 @@
+{
+  "opendb_id": "f58d7232-04b3-4d3f-93a1-57829d68db92",
+  "size": 120,
+  "color": ["BLACK", "BLUE"],
+  "lighting": ["ARGB"],
+  "quantity": 1,
+  "min_airflow": 75.2,
+  "max_airflow": null,
+  "min_noise_level": 30,
+  "max_noise_level": null,
+  "pwm": true,
+  "led": "Addressable RGB",
+  "connector": "4-pin PWM + 3-pin 5V Addressable RGB",
+  "controller": "None",
+  "static_pressure": 3.63,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Cooler Master MOBIUS 120P 120mm Black / Blue PWM ARGB 30TH ANNIVERSARY EDITION",
+    "manufacturer": "Cooler Master",
+    "part_numbers": [],
+    "series": "MOBIUS",
+    "variant": "30th Anniversary",
+    "manufacturer_color": "Black / Blue"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

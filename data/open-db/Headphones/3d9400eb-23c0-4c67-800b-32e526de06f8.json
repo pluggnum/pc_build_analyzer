@@ -1,0 +1,25 @@
+{
+  "opendb_id": "3d9400eb-23c0-4c67-800b-32e526de06f8",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Cyber Acoustics AC-401 Closed-Back Headphones",
+    "manufacturer": "Cyber Acoustics",
+    "part_numbers": ["AC-401"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "AC-401",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "opendb_id": "c38fe0d0-b5f8-486e-92be-fb412bf6fd7b",
+  "size": 140,
+  "color": ["BLACK"],
+  "lighting": [],
+  "quantity": 1,
+  "min_airflow": 42.92,
+  "max_airflow": 101,
+  "min_noise_level": 18,
+  "max_noise_level": 23,
+  "pwm": true,
+  "led": "None",
+  "connector": "4-pin PWM",
+  "controller": "None",
+  "static_pressure": 1.2,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "NZXT F140Q 140mm Black PWM (2022) 101 CFM",
+    "manufacturer": "NZXT",
+    "part_numbers": [],
+    "series": "F Q",
+    "variant": "Default",
+    "releaseYear": 2022,
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": [
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "1YF-000Z-000Z4",
+        "pricing_enabled": true,
+        "verified": false
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "1YF-000Z-000Z4",
+        "pricing_enabled": true,
+        "verified": false
+      }
+    ]
+  }
+}

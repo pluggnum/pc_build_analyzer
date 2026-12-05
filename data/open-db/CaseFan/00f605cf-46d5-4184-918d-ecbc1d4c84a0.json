@@ -1,0 +1,31 @@
+{
+  "opendb_id": "00f605cf-46d5-4184-918d-ecbc1d4c84a0",
+  "size": 120,
+  "color": ["BLACK"],
+  "lighting": ["ARGB"],
+  "quantity": 3,
+  "min_airflow": null,
+  "max_airflow": null,
+  "min_noise_level": null,
+  "max_noise_level": null,
+  "pwm": true,
+  "led": "Addressable RGB",
+  "connector": "4-pin PWM + Proprietary RGB",
+  "controller": "USB",
+  "static_pressure": 1.46,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Corsair iCUE SP120 RGB ELITE 120mm Addressable RGB PWM 47.7 CFM Black 3-Pack",
+    "manufacturer": "Corsair",
+    "part_numbers": [],
+    "series": "SP ELITE",
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

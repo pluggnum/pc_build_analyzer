@@ -1,0 +1,30 @@
+{
+  "opendb_id": "cc3e2b9a-d36f-449e-9a68-a1e751fc20e1",
+  "size": 140,
+  "color": ["BLUE"],
+  "quantity": 1,
+  "min_airflow": 87,
+  "max_airflow": null,
+  "min_noise_level": 18.1,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "None",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Prolimatech Vortex 140mm Blue 87 CFM 1-Pack",
+    "manufacturer": "Prolimatech",
+    "part_numbers": [],
+    "series": "Vortex",
+    "variant": "140mm Blue"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

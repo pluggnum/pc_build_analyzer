@@ -1,0 +1,25 @@
+{
+  "opendb_id": "c51e3e48-d235-4383-ab04-0ff838ed72b8",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Audio-Technica ATH-CKS55BK Closed-Back In-Ear Wired Headphones With Microphone",
+    "manufacturer": "Audio-Technica",
+    "part_numbers": ["ATH-CKS55BK"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "ATH-CKS55BK",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

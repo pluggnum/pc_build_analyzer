@@ -1,0 +1,30 @@
+{
+  "opendb_id": "92ac24bb-03c3-44e8-bed8-1d07a4213dbc",
+  "size": 120,
+  "color": [],
+  "quantity": 1,
+  "min_airflow": 40.18,
+  "max_airflow": null,
+  "min_noise_level": 16,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "Red",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "LEPA LPCP12N-R 120mm Transparent Red LED 40.18 CFM 1-Pack",
+    "manufacturer": "LEPA",
+    "part_numbers": [],
+    "series": "LPCP12N-R",
+    "variant": "120mm Transparent"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "opendb_id": "820ac004-3b1f-4b82-9578-01b0b6cf4bf3",
+  "weight": 286,
+  "dimensions_mm": {
+    "width": 700,
+    "depth": 300,
+    "height": 2
+  },
+  "surface_material": ["Fabric"],
+  "base_material": "Rubber",
+  "surface_type": "Soft",
+  "color": ["PURPLE"],
+  "lighting": ["None"],
+  "metadata": {
+    "name": "Logitech Desk Mat Studio Series - Lavender",
+    "manufacturer": "Logitech",
+    "part_numbers": ["bf5d7f87668f137b"],
+    "releaseYear": 2021,
+    "manufacturer_color": "Lavender"
+  },
+  "general_product_information": {
+    "manufacturer_url": "https://www.logitech.com/en-ph/shop/p/desk-mat-studio-series.956-000032"
+  },
+  "identifiers": {
+    "version": 2,
+    "identifiers": [
+      {
+        "type": "upc",
+        "value": "956-000032",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "ae",
+        "source_product_id": "B09K3HS69P",
+        "pricing_enabled": true,
+        "verified": true
+      }
+    ]
+  }
+}

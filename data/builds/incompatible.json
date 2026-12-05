@@ -1,0 +1,27 @@
+{
+  "_names": {
+    "cpu": "AMD Ryzen 5 7600 (AM5)",
+    "motherboard": "MSI B660 PRO M-P DDR4 (LGA1700, DDR4)",
+    "ram": "GOODRAM IRDM DDR5-6000 32GB (DDR5)",
+    "gpu": "ZOTAC GAMING GeForce RTX 4090 Trinity (356 мм, 450 Вт)",
+    "psu": "Antec VP ATX 450W",
+    "storage": "SABRENT Rocket NVMe 4.0 SSD 1TB",
+    "case": "Zalman Raven ATX Mid Tower (GPU до 295 мм, кулер до 150 мм)",
+    "cooler": "TRYX TURRIS Black (165 мм)"
+  },
+  "_expected_issues": [
+    "сокет CPU AM5 не равен сокету платы LGA1700",
+    "RAM DDR5 на плате DDR4",
+    "GPU 356 мм длиннее лимита корпуса 295 мм",
+    "кулер 165 мм выше лимита корпуса 150 мм",
+    "потребление около 565 Вт при БП 450 Вт"
+  ],
+  "cpu": "6b03b443-7b22-491c-b301-7e2a285359df",
+  "motherboard": "4e60b344-dc71-4622-8a2c-dcd137f7ec19",
+  "ram": ["2ef15a8f-7756-4e97-acb8-cfa88646ef4b"],
+  "gpu": "d6ee95ae-3baa-40a7-b298-dd30f8d9c2bd",
+  "psu": "e0c41e1e-4920-4f1f-aa82-07688851f75d",
+  "storage": ["8b0eaa63-006e-4c5c-b9aa-d4b0b29ebea1"],
+  "case": "467fbf34-9001-4db7-a3bf-25d84ccd28e7",
+  "cooler": "07a46316-403a-48b3-8611-d415f3acd5c9"
+}

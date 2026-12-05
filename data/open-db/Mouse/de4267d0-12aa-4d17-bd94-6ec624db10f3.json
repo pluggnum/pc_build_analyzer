@@ -1,0 +1,18 @@
+{
+  "opendb_id": "de4267d0-12aa-4d17-bd94-6ec624db10f3",
+  "connectivity": ["Wireless 2.4GHz"],
+  "lighting": [],
+  "metadata": {
+    "name": "EWEADN X23 Max",
+    "manufacturer": "EWEADN",
+    "part_numbers": [],
+    "series": "X23",
+    "variant": "Max"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "opendb_id": "8ad1ab0f-622e-4a72-bd66-02be27825f49",
+  "wattage": 850,
+  "form_factor": "ATX",
+  "efficiency_rating": "80+ Gold",
+  "modular": "Full",
+  "color": ["WHITE"],
+  "lighting": [],
+  "length": 160,
+  "fanless": false,
+  "connectors": {
+    "atx_24_pin": 1,
+    "eps_8_pin": 2,
+    "pcie_12vhpwr": 0,
+    "pcie_6_plus_2_pin": 6,
+    "sata": 8,
+    "molex_4_pin": 6,
+    "floppy_4_pin": 0
+  },
+  "metadata": {
+    "name": "Asus ROG-STRIX-850G-GUNDAM-EDITION White 850W Fully Modular 80+ Gold",
+    "manufacturer": "Asus",
+    "part_numbers": ["rog-strix-850g-gundam-edition", "90YE00A6-B0NA00"],
+    "series": "ROG",
+    "variant": "Gundam Edition"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "90YE00A6-B0NA00",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "rog-strix-850g-gundam-edition",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

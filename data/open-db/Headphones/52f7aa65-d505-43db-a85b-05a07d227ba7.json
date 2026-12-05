@@ -1,0 +1,25 @@
+{
+  "opendb_id": "52f7aa65-d505-43db-a85b-05a07d227ba7",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Sennheiser HD 239 Closed Headphones",
+    "manufacturer": "Sennheiser",
+    "part_numbers": ["HD 239"]
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "HD 239",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}
