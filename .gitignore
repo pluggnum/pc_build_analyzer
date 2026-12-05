@@ -1,0 +1,13 @@
+# Кэш тестов и временные файлы
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Логи и конфиги окружения
+*.log
+.envgit commit -m "Add .gitignore to exclude large data files and caches"
+
+
+# Отчёты
+coverage.txt
+found_*.txt
