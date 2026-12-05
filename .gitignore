@@ -1,12 +1,26 @@
-# Кэш тестов и временные файлы
-.pytest_cache/
+# Python
 __pycache__/
 *.pyc
+*.egg-info/
+build/
+dist/
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# Кэши инструментов
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.cache/
+
+# Артефакты утилит и отчётов (не в git)
+reports/
 
 # Логи и конфиги окружения
 *.log
 .env
-
-# Отчёты
-coverage.txt
-found_*.txt
