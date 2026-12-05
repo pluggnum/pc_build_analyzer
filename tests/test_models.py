@@ -1,5 +1,7 @@
 """Контракты после изменений 05.12.2026 (A4-01)."""
 
+import pytest
+
 from src.models import (
     CPU,
     GPU,
@@ -7,25 +9,61 @@ from src.models import (
     RAM,
     AnalysisResult,
     Build,
+    CompatReport,
+    Issue,
     Motherboard,
+    Severity,
     Storage,
 )
 
 
-def test_new_fields_have_safe_defaults():
+def test_new_fields_default_to_none_meaning_no_data():
+    # None = «нет данных», а не «нет» (решение после ревью A4-01)
     cpu = CPU(id="c")
-    assert cpu.has_igpu is False and cpu.boost_ghz is None
+    assert cpu.has_igpu is None and cpu.boost_ghz is None
     assert cpu.perf_single is None and cpu.perf_multi is None
     gpu = GPU(id="g")
-    assert gpu.chipset == "" and gpu.vram_gb is None
-    assert gpu.pcie_8pin == 0 and gpu.needs_12vhpwr is False
+    assert gpu.chipset is None and gpu.vram_gb is None
+    assert gpu.pcie_8pin is None and gpu.needs_12vhpwr is None
     mb = Motherboard(id="m")
     assert mb.chipset is None and mb.m2_slots is None
     assert RAM(id="r").cas_latency is None
     psu = PSU(id="p")
-    assert psu.pcie_8pin == 0 and psu.has_12vhpwr is False
+    assert psu.pcie_8pin is None and psu.has_12vhpwr is None
     st = Storage(id="s")
-    assert st.form_factor is None and st.nvme is False
+    assert st.form_factor is None and st.nvme is None
+
+
+def test_explicit_false_and_zero_are_kept():
+    assert CPU(id="c", has_igpu=False).has_igpu is False
+    assert PSU(id="p", pcie_8pin=0).pcie_8pin == 0
+
+
+def _issue(sev: Severity) -> Issue:
+    return Issue(sev, "CODE", "msg")
+
+
+@pytest.mark.parametrize(
+    ("severities", "status", "ok"),
+    [
+        ([], "ok", True),
+        ([Severity.INFO], "ok", True),
+        ([Severity.WARNING], "warning", True),
+        ([Severity.INFO, Severity.WARNING], "warning", True),
+        ([Severity.ERROR], "error", False),
+        ([Severity.WARNING, Severity.ERROR, Severity.INFO], "error", False),
+    ],
+)
+def test_compat_report_status_and_ok(severities, status, ok):
+    r = CompatReport(issues=[_issue(s) for s in severities], power_draw_w=400)
+    assert r.status == status
+    assert r.ok is ok
+    assert r.power_draw_w == 400
+
+
+def test_compat_report_defaults():
+    r = CompatReport()
+    assert r.issues == [] and r.power_draw_w is None
 
 
 def test_cpu_perf_score_is_alias_of_perf_single():
