@@ -1,0 +1,29 @@
+{
+  "_names": {
+    "cpu": "AMD Ryzen 9 9950X",
+    "motherboard": "Asus X870E ProArt CREATOR WIFI AM5 DDR5 ATX",
+    "ram": "Kingston FURY Beast Black DDR5-5600 CL40 32GB (2x16GB) + Kingston FURY Beast Black DDR5-5600 CL40 32GB (2x16GB)",
+    "gpu": "GIGABYTE GeForce RTX 5070 Ti GAMING OC 16G",
+    "psu": "Deepcool PN850D Black 850W Non-Modular 80+ Gold Certified ATX",
+    "storage": "Samsung 990 Pro 2TB SSD M.2-2280 PCIe 4.0 x4 NVMe + Samsung 990 Pro 2TB SSD M.2-2280 PCIe 4.0 x4 NVMe",
+    "case": "Silverstone FARA 511Z ATX Mid Tower Black Tempered Glass Side Panel",
+    "cooler": "ID-Cooling FROZN A620 PRO SE"
+  },
+  "_expected_codes": [],
+  "_scenario": "workstation",
+  "_note": "Рабочая станция: Ryzen 9 9950X, 64 ГБ DDR5 (2 комплекта по 2×16), RTX 5070 Ti, два NVMe. Ошибок быть не должно.",
+  "cpu": "ee2ac384-a2d9-4324-88af-d4765e604bcf",
+  "motherboard": "559dd16f-e58d-4214-bc52-df59fd890ded",
+  "ram": [
+    "59ceb0dc-0b8b-4aa8-868f-e8d60ae8466d",
+    "59ceb0dc-0b8b-4aa8-868f-e8d60ae8466d"
+  ],
+  "gpu": "bae0e6c1-bedc-4bae-ae25-0951e43cfe0b",
+  "psu": "4fc09dac-7be9-438c-af25-13a41d6a364e",
+  "storage": [
+    "18e3b4f5-7f63-4cf9-a266-141344d2cd82",
+    "18e3b4f5-7f63-4cf9-a266-141344d2cd82"
+  ],
+  "case": "dcb0469d-7e72-4b6f-a7a6-5fb53da3ba79",
+  "cooler": "f25ed339-c1b9-4bac-b918-b69d7c990867"
+}

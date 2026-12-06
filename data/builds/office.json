@@ -1,0 +1,25 @@
+{
+  "_names": {
+    "cpu": "AMD Ryzen 5 5600GT",
+    "motherboard": "ASUS PRIME B550M-K",
+    "ram": "Kingston FURY Beast 16GB (2x8GB) DDR4 3200 CL16 Black",
+    "psu": "Deepcool PF450 Black 230V ATX 450W Non-Modular 80+",
+    "storage": "Kingston NV3 500GB SSD M.2-2280 PCIe 4.0 X4 NVMe",
+    "case": "MSI MAG PANO M100R PZ Micro ATX Mid Tower Black Tempered Glass",
+    "cooler": "Deepcool AG400 Air 150mm Black / Silver"
+  },
+  "_expected_codes": [],
+  "_scenario": "office",
+  "_note": "Офис: APU без видеокарты, 16 ГБ DDR4, NVMe. Ошибок быть не должно.",
+  "cpu": "b9d94d66-3b82-42bc-ab7a-e2e14c2e94a7",
+  "motherboard": "4a13a1c0-15ed-46a9-9a60-6b88699bfde5",
+  "ram": [
+    "1693ade8-baa6-4635-86ec-ef3af308cbe4"
+  ],
+  "psu": "b1cc596d-5cf5-45a1-9d85-fc46e22f6e6e",
+  "storage": [
+    "6c2b000c-b6fa-471a-abe6-0a059f5f173d"
+  ],
+  "case": "a5343ff8-1984-4861-8e2e-22f599628010",
+  "cooler": "fb655074-42f7-4940-bac9-ce9fb00c804f"
+}

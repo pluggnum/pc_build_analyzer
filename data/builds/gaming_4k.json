@@ -1,0 +1,27 @@
+{
+  "_names": {
+    "cpu": "AMD Ryzen 7 9800X3D",
+    "motherboard": "ASUS PRIME X870-P",
+    "ram": "Kingston FURY Beast RGB White DDR5-6000 CL36 32GB (2x16GB)",
+    "gpu": "ASUS ProArt GeForce RTX 5080 16GB GDDR7 OC Edition",
+    "psu": "Deepcool PN850D Black 850W Non-Modular 80+ Gold Certified ATX",
+    "storage": "Samsung 990 Pro 2TB SSD M.2-2280 PCIe 4.0 x4 NVMe",
+    "case": "MSI MPG VELOX 100R ATX Mid Tower Black Tempered Glass",
+    "cooler": "Deepcool AK400 Performance CPU Cooler"
+  },
+  "_expected_codes": [],
+  "_scenario": "gaming_4k",
+  "_note": "Игры 4K: Ryzen 7 9800X3D + RTX 5080, БП с 12V-2x6. Ошибок быть не должно.",
+  "cpu": "7ab840c3-8c52-4ced-a65c-7b0922ca479e",
+  "motherboard": "7dd67ac0-df01-4c9a-83e8-dacabc3c1ef4",
+  "ram": [
+    "36982782-f8d6-4299-a143-c440fff28b03"
+  ],
+  "gpu": "d376adb0-99d5-46fc-8353-b359ce20ba78",
+  "psu": "4fc09dac-7be9-438c-af25-13a41d6a364e",
+  "storage": [
+    "18e3b4f5-7f63-4cf9-a266-141344d2cd82"
+  ],
+  "case": "8d7c3017-cb5c-4ed4-8c59-73aa3152ed42",
+  "cooler": "55036bf4-06d3-4b03-b08f-6e2abbd0d9b4"
+}

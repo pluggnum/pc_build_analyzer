@@ -1,0 +1,28 @@
+{
+  "_names": {
+    "cpu": "AMD Ryzen 5 5600",
+    "motherboard": "ASUS PRIME B550M-K",
+    "ram": "Kingston FURY Beast 16GB (2x8GB) DDR4 3200 CL16 Black",
+    "gpu": "Gigabyte Radeon RX 9070 XT GAMING OC 16G GDDR6",
+    "psu": "Deepcool PF650 Black 230V ATX 650W Non-Modular 80+ Certified",
+    "storage": "Kingston NV3 PCIe 4.0 NVMe SSD 2280 1TB",
+    "case": "Zalman CUBIX-G Micro-ATX PC Case Black",
+    "cooler": "Deepcool AG400 Air 150mm Black / Silver"
+  },
+  "_expected_codes": [
+    "GPU_LENGTH"
+  ],
+  "_note": "gaming_1080p в корпусе Zalman CUBIX-G (до 280 мм) с RX 9070 XT Gigabyte Gaming OC (288 мм, 3×8-pin, БП 650 Вт с 4 разъёмами). Ровно одна ошибка. Корпус без цены: KNS его не продаёт.",
+  "cpu": "04984638-674b-4384-8866-a7b20d55f8b4",
+  "motherboard": "4a13a1c0-15ed-46a9-9a60-6b88699bfde5",
+  "ram": [
+    "1693ade8-baa6-4635-86ec-ef3af308cbe4"
+  ],
+  "gpu": "c8beb2d1-0917-4057-8aa0-26024e48df6d",
+  "psu": "004c110f-4e42-4037-b095-de793ee31610",
+  "storage": [
+    "036ace82-80b8-4408-bde3-359bc999ee80"
+  ],
+  "case": "5205c32c-295d-4170-9661-da759c3cfbaf",
+  "cooler": "fb655074-42f7-4940-bac9-ce9fb00c804f"
+}

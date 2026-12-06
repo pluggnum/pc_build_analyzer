@@ -1,12 +1,15 @@
 from __future__ import annotations
+
 import json
 import re
 import sys
 from pathlib import Path
-from src.models import Build, Issue, Severity
+
 from src.loader import opendb
 from src.loader.errors import LoaderError
-from src.loader.overrides import load_overrides, apply_overrides
+from src.loader.overrides import apply_overrides, load_overrides, load_prices
+from src.loader.perf import load_perf_index
+from src.models import Build, Issue, Severity
 
 CATEGORIES = {
     "cpu": ("cpu", opendb.parse_cpu),
@@ -19,7 +22,7 @@ CATEGORIES = {
     "cooler": ("cpucooler", opendb.parse_cooler),
 }
 LIST_KEYS = ("ram", "storage")
-_ID_RE = re.compile(r"^[A-Za-z0-9._\-]+$")   # защита от ../ в id
+_ID_RE = re.compile(r"^[A-Za-z0-9._\-]+$")  # защита от ../ в id
 
 
 def category_dir(root: Path, cat_dir: str) -> Path:
@@ -71,8 +74,15 @@ def _find_component(catalog_root: Path, cat_dir: str, opendb_id) -> dict:
     return _read_json(file_path)
 
 
-def load_build(catalog_root, overrides_path, build_path) -> Build:
+def load_build(
+    catalog_root, overrides_path, build_path, perf_index_path=None, prices_path=None
+) -> Build:
+    """Сборка из JSON. perf_index.json и prices.json по умолчанию ищутся рядом
+    с overrides_path; если их нет, индексы и цены не проставляются."""
     catalog_root = find_catalog_root(catalog_root)
+    ov_dir = Path(overrides_path).parent
+    perf = load_perf_index(perf_index_path or ov_dir / "perf_index.json")
+    prices = load_prices(prices_path or ov_dir / "prices.json")
     if not catalog_root.is_dir():
         raise LoaderError(f"Каталог open-db не найден: {catalog_root}")
     overrides, ov_warnings = load_overrides(overrides_path)
@@ -82,11 +92,12 @@ def load_build(catalog_root, overrides_path, build_path) -> Build:
     build.load_warnings.extend(ov_warnings)
 
     for key, value in spec.items():
-        if key.startswith("_"):          # _names и прочие служебные
+        if key.startswith("_"):  # _names и прочие служебные
             continue
         if key not in CATEGORIES:
-            build.load_warnings.append(Issue(Severity.WARNING, "UNKNOWN_BUILD_KEY",
-                                             f"Неизвестный ключ в build: '{key}'"))
+            build.load_warnings.append(
+                Issue(Severity.WARNING, "UNKNOWN_BUILD_KEY", f"Неизвестный ключ в build: '{key}'")
+            )
             continue
         if not value:
             continue
@@ -102,6 +113,10 @@ def load_build(catalog_root, overrides_path, build_path) -> Build:
             data = _find_component(catalog_root, cat_dir, value)
             setattr(build, key, parser(data, value, build.load_warnings))
 
+    for comp in build._all():
+        perf.apply(comp)
+        if comp.id in prices:
+            comp.price = prices[comp.id]
     apply_overrides(build, overrides)
     return build
 
@@ -117,7 +132,10 @@ if __name__ == "__main__":
         sys.exit(2)
     print("Build загружен")
     print(f"CPU: {b.cpu.name if b.cpu else '—'} | GPU: {b.gpu.name if b.gpu else '—'}")
-    print(f"Цена: {b.total_price} {b.currency} (известно: {b.known_price}, без цены: {b.missing_prices})")
-    print(f"Потребление: {b.estimated_power_draw} Вт, RAM: {b.total_ram_gb} ГБ")
+    print(
+        f"Цена: {b.total_price} {b.currency} "
+        f"(известно: {b.known_price}, без цены: {b.missing_prices})"
+    )
+    print(f"RAM: {b.total_ram_gb} ГБ")
     for w in b.load_warnings:
         print(f"  [{w.severity.value}] {w.code}: {w.message}")
